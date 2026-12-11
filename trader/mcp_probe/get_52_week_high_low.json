@@ -1,0 +1,18 @@
+{
+  "tool": "get_52_week_high_low",
+  "arguments": {
+    "symbol": "RELIANCE"
+  },
+  "reply": {
+    "symbol": "RELIANCE",
+    "last_close": 1278.8,
+    "52w_high": 1611.8,
+    "52w_high_date": "2026-01-05",
+    "52w_low": 1152.2,
+    "52w_low_date": "2026-10-13",
+    "position_in_range_pct": 27.55,
+    "from_52w_high_pct": -20.66,
+    "from_52w_low_pct": 10.99,
+    "trading_days": 244
+  }
+}

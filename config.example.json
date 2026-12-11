@@ -1,0 +1,113 @@
+{
+  "liquidity": {
+    "min_avg_traded_value_cr": 10,
+    "min_price": 50
+  },
+  "trend": {
+    "max_below_52w_high_pct": 25,
+    "min_above_52w_low_pct": 30,
+    "rs_min_percentile": 70
+  },
+  "shortlist": {
+    "top": 10,
+    "targets_r": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "max_per_sector": 2,
+    "min_quality": 60,
+    "results_blackout_days": 7,
+    "weights": {
+      "rs": 30,
+      "quality": 30,
+      "earnings": 20,
+      "setup": 20
+    }
+  },
+  "risk": {
+    "risk_per_trade_pct": 1.0,
+    "max_position_pct": 20,
+    "max_open_risk_pct": 6.0,
+    "max_positions": 10,
+    "max_per_sector_positions": 2
+  },
+  "exit": {
+    "policy": "trail"
+  },
+  "backtest": {
+    "trail_atr": 3.0,
+    "hold_days": 30,
+    "cost_pct_round_trip": 0.25,
+    "slippage_pct_per_side": 0.1,
+    "delist_exit_haircut_pct": 10.0
+  },
+  "monitor": {
+    "giveback_pct": 50,
+    "distribution_volume": 1.5,
+    "caution_flags_to_review": 2,
+    "trim_fraction": 0.33
+  },
+  "india": {
+    "circuit_days_block": 2,
+    "block_lists": [
+      "ASM",
+      "GSM"
+    ]
+  },
+  "patterns": {
+    "max_risk_pct": 12,
+    "breakout_vol_ratio": 1.5
+  },
+  "funds": {
+    "cash_reserve_pct": 10,
+    "max_invested_pct": 90,
+    "sizing_equity": "market"
+  },
+  "timemachine": {
+    "paths": 3000,
+    "block_days": 5,
+    "seed": 11,
+    "min_win_chance_pct": null
+  },
+  "events": {
+    "horizon_days": 45,
+    "near_sessions": 3
+  },
+  "tick_size": 0.05,
+  "validation": {
+    "min_trades_overall": 100,
+    "min_trades_oos": 30,
+    "min_oos_avg_r": 0.1,
+    "min_oos_profit_factor": 1.3,
+    "oos_confidence_z": 1.64,
+    "max_drawdown_pct": 25,
+    "ghost_pct": 5,
+    "ghost_r": -1.5,
+    "max_age_days": 45
+  },
+  "nse_mcp": {
+    "require_actions": true
+  },
+  "track": {
+    "pending_days": 10,
+    "min_weeks": 8,
+    "min_closed": 20,
+    "calibration_gap_pts": 15,
+    "min_forward_avg_r": 0.1
+  },
+  "telegram": {
+    "morning": "08:45",
+    "confirm": "09:30",
+    "evening": "18:30",
+    "evening_mode": "weekly",
+    "weekly": "10:00"
+  },
+  "screener_mcp": {
+    "enabled": true,
+    "url": "http://127.0.0.1:8000/mcp"
+  },
+  "fundamentals": {
+    "max_age_days": 100
+  }
+}

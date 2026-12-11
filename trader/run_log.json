@@ -1,0 +1,56 @@
+{
+  "mode": "daily",
+  "started": "2026-12-11T09:03:59+05:30",
+  "finished": "2026-12-11T09:04:04+05:30",
+  "market_open_warning": null,
+  "steps": [
+    {
+      "name": "holidays",
+      "cmd": "swing.py feeds holidays",
+      "seconds": 0.292877197265625,
+      "tail": [
+        "FAILED: https://www.nseindia.com/api/holiday-master?type=trading: HTTP Error 403: Forbidden"
+      ],
+      "status": "FAILED (exit code 1)"
+    },
+    {
+      "name": "regime",
+      "cmd": "swing.py scan regime",
+      "seconds": 0.31544017791748047,
+      "tail": [
+        "Market regime (^CRSLDX): risk-on",
+        "{'close': 24111.9, 'sma50': 22924.11, 'sma200': 22840.58, 'sma200_rising': True, 'as_of': '2026-12-10'}"
+      ],
+      "status": "ok"
+    },
+    {
+      "name": "freshness",
+      "cmd": "swing.py freshness",
+      "seconds": 0.06868457794189453,
+      "tail": [
+        "OK: Data is current (last session 2026-12-10)."
+      ],
+      "status": "ok"
+    },
+    {
+      "name": "deals",
+      "cmd": "swing.py insider fetch",
+      "seconds": 0.4152376651763916,
+      "tail": [
+        "bulk deals: 172 parsed, 0 skipped",
+        "block deals: 60 parsed, 0 skipped",
+        "deals.csv now holds 236 rows"
+      ],
+      "status": "ok"
+    },
+    {
+      "name": "delivery",
+      "cmd": "swing.py india delivery fetch",
+      "seconds": 3.5773401260375977,
+      "tail": [
+        "2026-12-10: 2788 rows added (delivery.csv holds 2788)"
+      ],
+      "status": "ok"
+    }
+  ]
+}

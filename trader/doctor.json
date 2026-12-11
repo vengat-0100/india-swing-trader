@@ -1,0 +1,89 @@
+{
+  "generated": "2026-12-11T00:02:15+05:30",
+  "checks": [
+    {
+      "name": "python",
+      "status": "PASS",
+      "message": "Python 3.12.3",
+      "fix": ""
+    },
+    {
+      "name": "writable",
+      "status": "PASS",
+      "message": "can write to /home/admin1/Documents/india-swing-trader/trader",
+      "fix": ""
+    },
+    {
+      "name": "prices",
+      "status": "PASS",
+      "message": "Yahoo Finance (RELIANCE.NS): 125 daily bars, last 2026-12-09",
+      "fix": ""
+    },
+    {
+      "name": "benchmark",
+      "status": "PASS",
+      "message": "Benchmark ^CRSLDX: 125 daily bars, last 2026-12-09",
+      "fix": ""
+    },
+    {
+      "name": "nse_mcp",
+      "status": "PASS",
+      "message": "NSE MCP history (RELIANCE): 23 bars, last 2026-12-10",
+      "fix": ""
+    },
+    {
+      "name": "universe",
+      "status": "PASS",
+      "message": "Nifty 500 list: 496 symbols",
+      "fix": ""
+    },
+    {
+      "name": "news",
+      "status": "PASS",
+      "message": "Google News RSS: 31 headlines",
+      "fix": ""
+    },
+    {
+      "name": "deals",
+      "status": "PASS",
+      "message": "NSE bulk-deal file reachable: 172 deals parsed (it may be empty on quiet days)",
+      "fix": ""
+    },
+    {
+      "name": "delivery",
+      "status": "PASS",
+      "message": "NSE delivery file for 2026-12-10: 2788 stocks",
+      "fix": ""
+    },
+    {
+      "name": "file",
+      "status": "INFO",
+      "message": "fundamentals.csv not found",
+      "fix": "needed for the fundamentals gate (`swing.py fundamentals fetch`, or export from Screener.in)"
+    },
+    {
+      "name": "file",
+      "status": "PASS",
+      "message": "events.csv present",
+      "fix": ""
+    },
+    {
+      "name": "file",
+      "status": "INFO",
+      "message": "holidays.csv not found",
+      "fix": "NSE holidays for exact time-exit dates"
+    },
+    {
+      "name": "file",
+      "status": "INFO",
+      "message": "surveillance.csv not found",
+      "fix": "ASM/GSM lists to exclude"
+    },
+    {
+      "name": "file",
+      "status": "PASS",
+      "message": "portfolio.json present",
+      "fix": ""
+    }
+  ]
+}

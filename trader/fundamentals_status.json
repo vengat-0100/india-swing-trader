@@ -1,0 +1,12 @@
+{
+  "max_age_days": 100,
+  "path": "trader/fundamentals.csv",
+  "exists": true,
+  "age_days": 0,
+  "rows": 97,
+  "missing": [],
+  "covered": 0,
+  "wanted": 0,
+  "status": "OK",
+  "text": "Fundamentals data is at most 0 days old and covers all 0 shortlist/holding stocks."
+}

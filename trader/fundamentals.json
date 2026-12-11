@@ -1,0 +1,7537 @@
+{
+  "generated": "2026-12-11T00:21:03+05:30",
+  "source_csv": "trader/fundamentals.csv",
+  "results": {
+    "ABDL": {
+      "score": 87.5,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 41.5,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 18.4,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.85,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 3.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 8.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 422.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.6454545454545455,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -1.96,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Allied Blenders & Distillers Ltd"
+    },
+    "ACE": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 88.2,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 31.6,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.07,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 26.3,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 15.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 38.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.0048192771084337,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Action Construction Equipment Ltd"
+    },
+    "ACMESOLAR": {
+      "score": 56.2,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Promoter holding down 12.0pp"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 8.91,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 3.3,
+          "pass": false
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 1.6,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 16.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 150.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 2.5080321285140563,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -12.01,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "ACME Solar Holdings Ltd"
+    },
+    "ACUTAAS": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 31.6,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.01,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 162.0,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 30.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 62.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.8202247191011236,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Acutaas Chemicals Ltd"
+    },
+    "ADANIPORTS": {
+      "score": 81.2,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 65.4,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 14.1,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.65,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 4.2,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 23.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 27.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.5925520262869661,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.14,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Adani Ports & Special Economic Zone Ltd"
+    },
+    "AEGISLOG": {
+      "score": 50.0,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 31.1,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 13.3,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.72,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 10.8,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": -1.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 25.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.8319783197831978,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -4.43,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Aegis Logistics Ltd"
+    },
+    "AEGISVOPAK": {
+      "score": 68.8,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 33.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 7.56,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.93,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 4.7,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 38.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 1472.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 2.0526315789473686,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Aegis Vopak Terminals Ltd"
+    },
+    "AETHER": {
+      "score": 62.5,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 73.7,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 11.9,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.26,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 17.2,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 21.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 20.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.6484018264840182,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.07,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Aether Industries Ltd"
+    },
+    "ANANDRATHI": {
+      "score": 87.5,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 31.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 59.2,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.05,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 34.5,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 31.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 33.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.707808564231738,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -1.76,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Anand Rathi Wealth Ltd"
+    },
+    "ANGELONE": {
+      "score": 37.5,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT -4.53)"
+      ],
+      "type": "general",
+      "earnings_score": 87.4,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 14.8,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 1.14,
+          "pass": false
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 3.9,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 20.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 1.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": -4.526775956284153,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.37,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Angel One Ltd"
+    },
+    "ANTHEM": {
+      "score": 93.8,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 38.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 30.4,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.01,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 118.7,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 26.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 21.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.4256756756756757,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -3.3,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Anthem Biosciences Ltd"
+    },
+    "ASAHIINDIA": {
+      "score": 56.2,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 11.5,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.54,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 3.2,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 7.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": -2.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.4550724637681158,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Asahi India Glass Ltd"
+    },
+    "ATHERENERG": {
+      "score": 88.9,
+      "coverage": 0.45,
+      "verdict": "FAIL",
+      "flags": [
+        "Weak interest cover (-5.3x)"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.22,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": -5.3,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.3945841392649903,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 1.11,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Ather Energy Ltd"
+    },
+    "AUROPHARMA": {
+      "score": 68.8,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 80.3,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 12.9,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.22,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 14.3,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 11.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 23.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.577504995717956,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.06,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Aurobindo Pharma Ltd"
+    },
+    "AZAD": {
+      "score": 50.0,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT -0.89)"
+      ],
+      "type": "general",
+      "earnings_score": 50.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 11.9,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.36,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 7.0,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 34.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 150.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": -0.8880597014925373,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.42,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Azad Engineering Ltd"
+    },
+    "BALRAMCHIN": {
+      "score": 56.2,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 74.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 9.27,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.33,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 8.3,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 10.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 10.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.5846560846560847,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.07,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Balrampur Chini Mills Ltd"
+    },
+    "BBOX": {
+      "score": 50.0,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT 0.39)"
+      ],
+      "type": "general",
+      "earnings_score": 74.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 21.6,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 1.1,
+          "pass": false
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 2.5,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 0.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 80.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.3853211009174312,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.29,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Black Box Ltd"
+    },
+    "BEML": {
+      "score": 43.8,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Latest quarter profit down 31% YoY"
+      ],
+      "type": "general",
+      "earnings_score": 50.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 7.66,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.22,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 5.4,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 4.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": -2.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.8368794326241135,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "BEML Ltd"
+    },
+    "BHEL": {
+      "score": 75.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 97.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 9.14,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.22,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 3.2,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 13.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 36.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 3.648125,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -5.0,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Bharat Heavy Electricals Ltd"
+    },
+    "BOSCHLTD": {
+      "score": 87.5,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 68.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 21.5,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.03,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 135.9,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 10.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 18.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.7843490804183195,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Bosch Ltd"
+    },
+    "CGCL": {
+      "score": 53.8,
+      "coverage": 0.65,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT -9.20)"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 11.7,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 48.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 67.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": -9.197049525816649,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.03,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Capri Global Capital Ltd"
+    },
+    "COFORGE": {
+      "score": 100.0,
+      "coverage": 0.75,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 92.4,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 23.5,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.27,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 12.9,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 27.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 33.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.0269340974212033,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Coforge Ltd"
+    },
+    "COHANCE": {
+      "score": 56.2,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Latest quarter profit down 97% YoY"
+      ],
+      "type": "general",
+      "earnings_score": 0.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 5.81,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.11,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 6.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 19.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": -23.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 2.453333333333333,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.01,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Cohance Lifesciences Ltd"
+    },
+    "CRAFTSMAN": {
+      "score": 68.8,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Promoter holding down 6.3pp"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 13.9,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.71,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 2.7,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 36.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 16.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.359375,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -6.29,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Craftsman Automation Ltd"
+    },
+    "CUPID": {
+      "score": 81.2,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 33.9,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.2,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 48.3,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 269.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 269.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.42592592592592593,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 2.13,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Cupid Ltd"
+    },
+    "CYIENT": {
+      "score": 43.8,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 50.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 12.3,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.54,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 11.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 7.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": -5.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.6997840172786176,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 1.47,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Cyient Ltd"
+    },
+    "DIVISLAB": {
+      "score": 75.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 22.0,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 142.2,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 11.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 13.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.0661993769470406,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.01,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Divis Laboratories Ltd"
+    },
+    "DLF": {
+      "score": 68.8,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 10.3,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 6.32,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.01,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 15.7,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 13.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 28.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.437599093997735,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "DLF Ltd"
+    },
+    "EMCURE": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 77.9,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 24.0,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.34,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 9.9,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 15.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 21.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.0031880977683316,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.06,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Emcure Pharmaceuticals Ltd"
+    },
+    "ENGINERSIN": {
+      "score": 56.2,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 50.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 30.4,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 179.8,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 6.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 26.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.46098265895953755,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Engineers India Ltd"
+    },
+    "ETERNAL": {
+      "score": 73.3,
+      "coverage": 0.75,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 2.48,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.18,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 2.6,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 97.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 31.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.726775956284153,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Eternal Ltd"
+    },
+    "FINCABLES": {
+      "score": 68.8,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT 0.07)"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 16.0,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 465.5,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 12.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 12.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.06862745098039216,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Finolex Cables Ltd"
+    },
+    "FLUOROCHEM": {
+      "score": 56.2,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 84.1,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 9.64,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.28,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 6.8,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": -4.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": -24.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.6742160278745644,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Gujarat Fluorochemicals Ltd"
+    },
+    "GABRIEL": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 61.7,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 25.6,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.6,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 25.0,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 52.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 52.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.369047619047619,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 11.29,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Gabriel India Ltd"
+    },
+    "GAIL": {
+      "score": 56.2,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 9.67,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.25,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 11.1,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": -1.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 10.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.4836454761276707,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.03,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "GAIL (India) Ltd"
+    },
+    "GESHIP": {
+      "score": 75.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 15.8,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.04,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 23.2,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": -2.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 0.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.9697587495752633,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.83,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Great Eastern Shipping Company Ltd"
+    },
+    "GLAND": {
+      "score": 81.2,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Promoter holding down 6.1pp"
+      ],
+      "type": "general",
+      "earnings_score": 96.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 15.1,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.02,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 45.4,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 21.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 8.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.0038948393378773,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -6.08,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Gland Pharma Ltd"
+    },
+    "GLENMARK": {
+      "score": 87.5,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Latest quarter profit down 57% YoY"
+      ],
+      "type": "general",
+      "earnings_score": 0.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 39.8,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.13,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 10.5,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 14.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 61.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 2.529368575624082,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.01,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Glenmark Pharmaceuticals Ltd"
+    },
+    "GRAPHITE": {
+      "score": 37.5,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 50.3,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 4.58,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.05,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 10.8,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": -4.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": -8.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.4853801169590643,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Graphite India Ltd"
+    },
+    "GROWW": {
+      "score": 80.0,
+      "coverage": 0.75,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT -0.01)"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 37.3,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.01,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 62.3,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 60.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 66.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": -0.010081613058089293,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Billionbrains Garage Ventures Ltd"
+    },
+    "HAL": {
+      "score": 87.5,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 45.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 32.0,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 507.3,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 7.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 16.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.1963580517770953,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Hindustan Aeronautics Ltd"
+    },
+    "HONASA": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 19.2,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.09,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 20.8,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 17.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 118.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.705,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.5,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Honasa Consumer Ltd"
+    },
+    "ICICIBANK": {
+      "score": 75.0,
+      "coverage": 0.6,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 53.8,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 7.18,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 17.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 17.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.1620581331123998,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "ICICI Bank Ltd"
+    },
+    "IGIL": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 93.1,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 69.2,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.09,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 75.5,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 38.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 33.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.8776371308016878,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "International Gemological Institute Limited"
+    },
+    "INDHOTEL": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 62.9,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 17.1,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.25,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 14.2,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 19.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 25.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.0996884735202492,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Indian Hotels Co Ltd"
+    },
+    "INOXINDIA": {
+      "score": 81.2,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 59.8,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 33.5,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.02,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 39.0,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 18.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 19.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.45348837209302323,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.27,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Inox India Ltd"
+    },
+    "ITCHOTELS": {
+      "score": 64.3,
+      "coverage": 0.7,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 11.2,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.01,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 21.4,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 7.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.3520097442143728,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "ITC Hotels Ltd"
+    },
+    "JYOTICNC": {
+      "score": 68.8,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT 0.16)"
+      ],
+      "type": "general",
+      "earnings_score": 37.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 21.3,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.44,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 7.7,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 31.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 157.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.16071428571428573,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Jyoti CNC Automation Ltd"
+    },
+    "KALYANKJIL": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 21.2,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.92,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 4.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 36.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 45.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.9762962962962963,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.08,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Kalyan Jewellers India Ltd"
+    },
+    "KARURVYSYA": {
+      "score": 50.0,
+      "coverage": 0.3,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT -0.22)"
+      ],
+      "type": "general",
+      "earnings_score": 67.7,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": -0.22071713147410357,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.15,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Karur Vysya Bank Ltd"
+    },
+    "KOTAKBANK": {
+      "score": 61.5,
+      "coverage": 0.65,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 57.1,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 6.98,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 18.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 9.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 2.16336582330983,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.01,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Kotak Mahindra Bank Ltd"
+    },
+    "KPRMILL": {
+      "score": 75.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 87.8,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 19.6,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.05,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 22.8,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 2.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 2.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.279445727482679,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "K P R Mill Ltd"
+    },
+    "LALPATHLAB": {
+      "score": 87.5,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 66.8,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 28.0,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.08,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 30.1,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 11.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 30.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.2470588235294118,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.28,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Dr Lal Pathlabs Ltd"
+    },
+    "LAURUSLABS": {
+      "score": 75.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 17.8,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.43,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 7.9,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 4.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 4.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.8247191011235955,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.13,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Laurus Labs Ltd"
+    },
+    "LENSKART": {
+      "score": 80.0,
+      "coverage": 0.75,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 8.08,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.37,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 4.8,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 33.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 112.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 3.3333333333333335,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Lenskart Solutions Ltd"
+    },
+    "LTTS": {
+      "score": 75.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 74.2,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 26.7,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.08,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 28.0,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 11.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 6.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.135831381733021,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.07,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "L&T Technology Services Ltd"
+    },
+    "MAHABANK": {
+      "score": 46.2,
+      "coverage": 0.65,
+      "verdict": "FAIL",
+      "flags": [
+        "Promoter holding down 6.0pp",
+        "Profit not backed by cash (CFO/PAT -1.62)"
+      ],
+      "type": "general",
+      "earnings_score": 69.4,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 6.03,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 23.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 39.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": -1.6155052016531282,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -6.0,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Bank of Maharashtra"
+    },
+    "MANKIND": {
+      "score": 81.2,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 72.3,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 13.5,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.31,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 4.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 18.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 17.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.610423116615067,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.05,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Mankind Pharma Ltd"
+    },
+    "MARICO": {
+      "score": 87.5,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 55.2,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 47.0,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.26,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 44.0,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 12.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 11.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.1494760066188638,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.1,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Marico Ltd"
+    },
+    "MCX": {
+      "score": 100.0,
+      "coverage": 0.7,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 71.4,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 65.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 108.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 2.2785285285285286,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Multi Commodity Exchange of India Ltd"
+    },
+    "MEDANTA": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 88.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 17.4,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.31,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 8.9,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 18.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 19.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.288808664259928,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.01,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Global Health Ltd"
+    },
+    "MOTHERSON": {
+      "score": 81.2,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 94.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 13.4,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.51,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 4.5,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 17.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 40.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 2.7616250611845325,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.02,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Samvardhana Motherson International Ltd"
+    },
+    "MOTILALOFS": {
+      "score": 43.8,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT -3.24)"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 12.7,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 1.73,
+          "pass": false
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 2.9,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 31.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 26.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": -3.2430555555555554,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.99,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Motilal Oswal Financial Services Ltd"
+    },
+    "NAVINFLUOR": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 21.0,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.28,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 8.4,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 17.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 21.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.3463855421686748,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.04,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Navin Fluorine International Ltd"
+    },
+    "NEULANDLAB": {
+      "score": 87.5,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Latest quarter profit down 46% YoY"
+      ],
+      "type": "general",
+      "earnings_score": 0.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 26.5,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.17,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 21.4,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 19.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 30.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.9532967032967034,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.38,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Neuland Laboratories Ltd"
+    },
+    "NYKAA": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 17.2,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.92,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 3.8,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 25.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 122.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 3.156862745098039,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.05,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "FSN E-Commerce Ventures Ltd"
+    },
+    "PAYTM": {
+      "score": 46.7,
+      "coverage": 0.75,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT -1.35)"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 4.96,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.02,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 31.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 2.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 34.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": -1.3460144927536233,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "One 97 Communications Ltd"
+    },
+    "PETRONET": {
+      "score": 62.5,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 50.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 22.6,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.09,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 22.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": -10.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 5.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.2139023766930743,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Petronet LNG Ltd"
+    },
+    "PHOENIXLTD": {
+      "score": 68.8,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 18.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 12.4,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.67,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 6.3,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 19.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 12.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.5581245985870262,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.01,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Phoenix Mills Ltd"
+    },
+    "PNB": {
+      "score": 76.9,
+      "coverage": 0.65,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 32.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 6.13,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 15.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 76.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.388151838414469,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Punjab National Bank"
+    },
+    "PPLPHARMA": {
+      "score": 31.2,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT -5.07)",
+        "Weak interest cover (0.5x)"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 2.52,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.72,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 0.5,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 8.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": -31.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": -5.070552147239264,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.05,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Piramal Pharma Ltd"
+    },
+    "PRESTIGE": {
+      "score": 50.0,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Latest quarter profit down 44% YoY"
+      ],
+      "type": "general",
+      "earnings_score": 0.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 10.4,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 1.01,
+          "pass": false
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 2.1,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 15.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 18.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 2.4697318007662834,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Prestige Estates Projects Ltd"
+    },
+    "PRIVISCL": {
+      "score": 93.8,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Promoter holding down 9.3pp"
+      ],
+      "type": "general",
+      "earnings_score": 54.9,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 22.3,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.63,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 6.1,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 17.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 144.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.7350157728706626,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -9.29,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Privi Speciality Chemicals Ltd"
+    },
+    "PTCIL": {
+      "score": 56.2,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT -0.68)"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 8.59,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.25,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 15.1,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 40.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 59.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": -0.6764705882352942,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -3.26,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "PTC Industries Ltd"
+    },
+    "PVRINOX": {
+      "score": 75.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 83.8,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 6.79,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.85,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 1.5,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 21.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 45.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 6.486486486486487,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.07,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "PVR Inox Ltd"
+    },
+    "PWL": {
+      "score": 53.3,
+      "coverage": 0.75,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT -34.71)",
+        "Weak interest cover (1.1x)"
+      ],
+      "type": "general",
+      "earnings_score": 86.4,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 3.99,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.21,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 1.1,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 74.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 23.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": -34.708333333333336,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Physicswallah Ltd"
+    },
+    "RADICO": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 83.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 24.2,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.11,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 13.4,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 24.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 41.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.2301324503311257,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.03,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Radico Khaitan Ltd"
+    },
+    "RBLBANK": {
+      "score": 61.5,
+      "coverage": 0.65,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 96.4,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 5.81,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 14.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": -2.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 8.621160409556314,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 59.88,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "RBL Bank Ltd"
+    },
+    "RKFORGE": {
+      "score": 43.8,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Weak interest cover (1.4x)"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 5.6,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.64,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 1.4,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 10.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": -32.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 11.666666666666666,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -2.2,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Ramkrishna Forgings Ltd"
+    },
+    "RUBICON": {
+      "score": 100.0,
+      "coverage": 0.75,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 28.4,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.35,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 8.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 65.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 155.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.8299595141700404,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Rubicon Research Ltd"
+    },
+    "SAILIFE": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 62.1,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 19.6,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.23,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 12.4,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 22.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 227.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.4584527220630372,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.45,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Sai Life Sciences Ltd"
+    },
+    "SANSERA": {
+      "score": 81.2,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 14.5,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.24,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 12.1,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 14.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 33.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.18348623853211,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -1.21,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Sansera Engineering Ltd"
+    },
+    "SHRIPISTON": {
+      "score": 93.8,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 64.1,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 20.8,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.32,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 13.1,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 20.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 25.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.1140819964349375,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -2.2,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "SPR Auto Technologies Ltd"
+    },
+    "SHYAMMETL": {
+      "score": 68.8,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 13.0,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.11,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 8.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 14.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 9.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.909433962264151,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Shyam Metalics & Energy Ltd"
+    },
+    "SOLARINDS": {
+      "score": 81.2,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Profit not backed by cash (CFO/PAT 0.36)"
+      ],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 38.1,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.23,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 18.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 12.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 30.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.35751295336787564,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Solar Industries India Ltd"
+    },
+    "SONACOMS": {
+      "score": 81.2,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 81.2,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 14.2,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.1,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 37.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 19.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 18.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.0476947535771066,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.11,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Sona BLW Precision Forgings Ltd"
+    },
+    "SYRMA": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 100.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 16.8,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.27,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 10.3,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 33.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 39.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.838150289017341,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -1.26,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Syrma SGS Technology Ltd"
+    },
+    "TECHM": {
+      "score": 75.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 65.1,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 23.1,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.07,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 20.5,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 2.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 1.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.2842280482729922,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.03,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Tech Mahindra Ltd"
+    },
+    "TORNTPHARM": {
+      "score": 81.2,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Promoter holding down 7.5pp"
+      ],
+      "type": "general",
+      "earnings_score": 50.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 15.2,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.77,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 8.5,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 13.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 22.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.4139382600561272,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -7.53,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Torrent Pharmaceuticals Ltd"
+    },
+    "TVSMOTOR": {
+      "score": 68.8,
+      "coverage": 0.8,
+      "verdict": "WATCH",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 96.3,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 17.4,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 3.48,
+          "pass": false
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 3.2,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 21.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 33.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.5860012554927809,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.0,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "TVS Motor Company Ltd"
+    },
+    "UNOMINDA": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 86.5,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 19.6,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.4,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 9.6,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 20.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 23.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.3395638629283488,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.09,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Uno Minda Ltd"
+    },
+    "URBANCO": {
+      "score": 25.0,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Weak interest cover (-13.6x)",
+        "Latest quarter profit down 208% YoY"
+      ],
+      "type": "general",
+      "earnings_score": 50.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": -7.82,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.07,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": -13.6,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 35.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 8.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.42127659574468085,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -3.06,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Urban Company Ltd"
+    },
+    "VIJAYA": {
+      "score": 100.0,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 87.2,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 20.5,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.48,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 8.1,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 21.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 26.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.5664739884393064,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -0.14,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Vijaya Diagnostic Centre Ltd"
+    },
+    "WELCORP": {
+      "score": 93.8,
+      "coverage": 0.8,
+      "verdict": "PASS",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 23.9,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 22.9,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.1,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 11.1,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 20.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 119.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.9777777777777779,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -2.31,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Welspun Corp Ltd"
+    },
+    "WELSPUNLIV": {
+      "score": 43.8,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 82.6,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 6.26,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.47,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 2.8,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 5.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 4.0,
+          "pass": false
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": true,
+          "pass": true
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 5.516431924882629,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": -2.47,
+          "pass": false
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Welspun Living Ltd"
+    },
+    "WOCKPHARMA": {
+      "score": 50.0,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [],
+      "type": "general",
+      "earnings_score": 47.8,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 7.55,
+          "pass": false
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.43,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 2.1,
+          "pass": false
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 8.0,
+          "pass": false
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 43.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 1.9597989949748744,
+          "pass": true
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.24,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Wockhardt Ltd"
+    },
+    "ZYDUSLIFE": {
+      "score": 68.8,
+      "coverage": 0.8,
+      "verdict": "FAIL",
+      "flags": [
+        "Latest quarter profit down 25% YoY"
+      ],
+      "type": "general",
+      "earnings_score": 50.0,
+      "rules": [
+        {
+          "rule": "ROCE >= 15%",
+          "points": 15,
+          "value": 21.1,
+          "pass": true
+        },
+        {
+          "rule": "Debt/equity <= 1.0",
+          "points": 10,
+          "value": 0.5,
+          "pass": true
+        },
+        {
+          "rule": "Interest cover >= 3x",
+          "points": 5,
+          "value": 16.1,
+          "pass": true
+        },
+        {
+          "rule": "3y sales growth >= 12%",
+          "points": 10,
+          "value": 16.0,
+          "pass": true
+        },
+        {
+          "rule": "3y profit growth >= 15%",
+          "points": 10,
+          "value": 32.0,
+          "pass": true
+        },
+        {
+          "rule": "Latest quarter sales and profit both growing YoY",
+          "points": 10,
+          "value": false,
+          "pass": false
+        },
+        {
+          "rule": "Cash from operations / profit >= 0.7",
+          "points": 15,
+          "value": 0.4131537861046058,
+          "pass": false
+        },
+        {
+          "rule": "Piotroski F-score >= 6",
+          "points": 10,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter pledge <= 15%",
+          "points": 5,
+          "value": null,
+          "pass": null
+        },
+        {
+          "rule": "Promoter holding not falling (>-2pp)",
+          "points": 5,
+          "value": 0.01,
+          "pass": true
+        },
+        {
+          "rule": "P/E within 1.5x of sector P/E",
+          "points": 5,
+          "value": null,
+          "pass": null
+        }
+      ],
+      "name": "Zydus Lifesciences Ltd"
+    }
+  }
+}

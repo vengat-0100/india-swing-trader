@@ -1,0 +1,3168 @@
+{
+  "generated": "2026-12-11T00:21:04+05:30",
+  "results": {
+    "CUPID": {
+      "detections": [
+        {
+          "pattern": "cup_with_handle",
+          "state": "weak_breakout",
+          "entry": 470.1,
+          "pivot": 469.95,
+          "stop": 425.53,
+          "risk_pct": 9.5,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.74,
+          "notes": "cup 18% deep over 35 bars, handle 10 bars, pivot 469.95"
+        },
+        {
+          "pattern": "base_breakout",
+          "state": "triggered_recent",
+          "entry": 470.1,
+          "pivot": 459.25,
+          "stop": 415.68,
+          "risk_pct": 11.6,
+          "risk_ok": true,
+          "quality": 65,
+          "vol_ratio": 0.74,
+          "notes": "triggered 1 session(s) ago; 40-day base 34% deep, pivot 459.25, volume 1.6x average",
+          "days_ago": 1
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "triggered_recent",
+          "entry": 470.1,
+          "pivot": 459.25,
+          "stop": 415.68,
+          "risk_pct": 11.6,
+          "risk_ok": true,
+          "quality": 75,
+          "vol_ratio": 0.74,
+          "notes": "triggered 1 session(s) ago; cup 16% deep over 70 bars, handle 6 bars, pivot 459.25",
+          "days_ago": 1
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "triggered_recent",
+        "entry": 470.1,
+        "pivot": 459.25,
+        "stop": 415.68,
+        "risk_pct": 11.6,
+        "risk_ok": true,
+        "quality": 75,
+        "vol_ratio": 0.74,
+        "notes": "triggered 1 session(s) ago; cup 16% deep over 70 bars, handle 6 bars, pivot 459.25",
+        "days_ago": 1
+      },
+      "as_of": "2026-12-10"
+    },
+    "SANSERA": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 5484.08,
+          "pivot": 5478.6,
+          "stop": 5041.12,
+          "risk_pct": 8.1,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.67,
+          "notes": "40-day base 29% deep, pivot 5478.60, volume 0.7x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 5484.08,
+          "pivot": 5478.6,
+          "stop": 5041.12,
+          "risk_pct": 8.1,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.67,
+          "notes": "cup 18% deep over 50 bars, handle 6 bars, pivot 5478.60"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 5484.08,
+        "pivot": 5478.6,
+        "stop": 5041.12,
+        "risk_pct": 8.1,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.67,
+        "notes": "cup 18% deep over 50 bars, handle 6 bars, pivot 5478.60"
+      },
+      "as_of": "2026-12-10"
+    },
+    "LAURUSLABS": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 2779.38,
+          "pivot": 2776.6,
+          "stop": 2575.3,
+          "risk_pct": 7.3,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.69,
+          "notes": "40-day base 30% deep, pivot 2776.60, volume 0.7x average"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 2779.38,
+        "pivot": 2776.6,
+        "stop": 2575.3,
+        "risk_pct": 7.3,
+        "risk_ok": true,
+        "quality": 60,
+        "vol_ratio": 0.69,
+        "notes": "40-day base 30% deep, pivot 2776.60, volume 0.7x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "ATHERENERG": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 2065.66,
+          "pivot": 2063.6,
+          "stop": 1900.21,
+          "risk_pct": 8.0,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.42,
+          "notes": "40-day base 35% deep, pivot 2063.60, volume 0.4x average"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 2065.66,
+          "pivot": 2063.6,
+          "stop": 1900.21,
+          "risk_pct": 8.0,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.42,
+          "notes": "pole +24%, flag 9% tight, pivot 2063.60"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 2065.66,
+          "pivot": 2063.6,
+          "stop": 1900.21,
+          "risk_pct": 8.0,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.42,
+          "notes": "cup 23% deep over 70 bars, handle 6 bars, pivot 2063.60"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 2065.66,
+        "pivot": 2063.6,
+        "stop": 1900.21,
+        "risk_pct": 8.0,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.42,
+        "notes": "cup 23% deep over 70 bars, handle 6 bars, pivot 2063.60"
+      },
+      "as_of": "2026-12-10"
+    },
+    "BBOX": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 1149.85,
+          "pivot": 1148.7,
+          "stop": 1000.66,
+          "risk_pct": 13.0,
+          "risk_ok": false,
+          "quality": 60,
+          "vol_ratio": 1.55,
+          "notes": "40-day base 33% deep, pivot 1148.70, volume 1.5x average"
+        }
+      ],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "RUBICON": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 2033.33,
+          "pivot": 2031.3,
+          "stop": 1836.23,
+          "risk_pct": 9.7,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.51,
+          "notes": "40-day base 32% deep, pivot 2031.30, volume 0.5x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 2033.33,
+          "pivot": 2031.3,
+          "stop": 1883.49,
+          "risk_pct": 7.4,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.51,
+          "notes": "cup 24% deep over 50 bars, handle 6 bars, pivot 2031.30"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 2033.33,
+        "pivot": 2031.3,
+        "stop": 1883.49,
+        "risk_pct": 7.4,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.51,
+        "notes": "cup 24% deep over 50 bars, handle 6 bars, pivot 2031.30"
+      },
+      "as_of": "2026-12-10"
+    },
+    "ACUTAAS": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 4386.68,
+          "pivot": 4382.3,
+          "stop": 4043.91,
+          "risk_pct": 7.8,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.5,
+          "notes": "40-day base 30% deep, pivot 4382.30, volume 0.5x average"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 4386.68,
+        "pivot": 4382.3,
+        "stop": 4043.91,
+        "risk_pct": 7.8,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.5,
+        "notes": "40-day base 30% deep, pivot 4382.30, volume 0.5x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "WELCORP": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 2389.69,
+          "pivot": 2387.3,
+          "stop": 2266.43,
+          "risk_pct": 5.2,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.31,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 2389.69,
+        "pivot": 2387.3,
+        "stop": 2266.43,
+        "risk_pct": 5.2,
+        "risk_ok": true,
+        "quality": 60,
+        "vol_ratio": 0.31,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+      },
+      "as_of": "2026-12-10"
+    },
+    "WELSPUNLIV": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 294.19,
+          "pivot": 293.9,
+          "stop": 277.5,
+          "risk_pct": 5.7,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.23,
+          "notes": "40-day base 30% deep, pivot 293.90, volume 0.2x average"
+        },
+        {
+          "pattern": "vcp",
+          "state": "setup",
+          "entry": 294.19,
+          "pivot": 293.9,
+          "stop": 277.5,
+          "risk_pct": 5.7,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.23,
+          "notes": "ranges tightening 23% -> 14% -> 6%, volume drying up"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 294.19,
+          "pivot": 293.9,
+          "stop": 274.68,
+          "risk_pct": 6.6,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.23,
+          "notes": "pole +39%, flag 6% tight, pivot 293.90"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 294.19,
+          "pivot": 293.9,
+          "stop": 278.33,
+          "risk_pct": 5.4,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.23,
+          "notes": "cup 17% deep over 50 bars, handle 6 bars, pivot 293.90"
+        }
+      ],
+      "best": {
+        "pattern": "vcp",
+        "state": "setup",
+        "entry": 294.19,
+        "pivot": 293.9,
+        "stop": 277.5,
+        "risk_pct": 5.7,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.23,
+        "notes": "ranges tightening 23% -> 14% -> 6%, volume drying up"
+      },
+      "as_of": "2026-12-10"
+    },
+    "SAILIFE": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "weak_breakout",
+          "entry": 2031.9,
+          "pivot": 2031.3,
+          "stop": 1889.64,
+          "risk_pct": 7.0,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 1.1,
+          "notes": "40-day base 33% deep, pivot 2031.30, volume 1.1x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "weak_breakout",
+          "entry": 2031.9,
+          "pivot": 2031.3,
+          "stop": 1889.64,
+          "risk_pct": 7.0,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 1.1,
+          "notes": "cup 18% deep over 50 bars, handle 10 bars, pivot 2031.30"
+        },
+        {
+          "pattern": "pullback",
+          "state": "triggered_recent",
+          "entry": 2031.9,
+          "pivot": 1995.0,
+          "stop": 1820.84,
+          "risk_pct": 10.4,
+          "risk_ok": true,
+          "quality": 75,
+          "vol_ratio": 1.1,
+          "notes": "triggered 2 session(s) ago; pulled back to the 21 EMA in an uptrend, volume light",
+          "days_ago": 2
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "triggered_recent",
+        "entry": 2031.9,
+        "pivot": 1995.0,
+        "stop": 1820.84,
+        "risk_pct": 10.4,
+        "risk_ok": true,
+        "quality": 75,
+        "vol_ratio": 1.1,
+        "notes": "triggered 2 session(s) ago; pulled back to the 21 EMA in an uptrend, volume light",
+        "days_ago": 2
+      },
+      "as_of": "2026-12-10"
+    },
+    "DIVISLAB": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 13002.99,
+          "pivot": 12990.0,
+          "stop": 12245.71,
+          "risk_pct": 5.8,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.63,
+          "notes": "40-day base 32% deep, pivot 12990.00, volume 0.6x average"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 13002.99,
+        "pivot": 12990.0,
+        "stop": 12245.71,
+        "risk_pct": 5.8,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.63,
+        "notes": "40-day base 32% deep, pivot 12990.00, volume 0.6x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "NAVINFLUOR": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "triggered_recent",
+          "entry": 11450.0,
+          "pivot": 11414.0,
+          "stop": 10585.07,
+          "risk_pct": 7.6,
+          "risk_ok": true,
+          "quality": 65,
+          "vol_ratio": 0.66,
+          "notes": "triggered 1 session(s) ago; 40-day base 34% deep, pivot 11414.00, volume 2.0x average",
+          "days_ago": 1
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "triggered_recent",
+          "entry": 11450.0,
+          "pivot": 11414.0,
+          "stop": 10585.07,
+          "risk_pct": 7.6,
+          "risk_ok": true,
+          "quality": 75,
+          "vol_ratio": 0.66,
+          "notes": "triggered 1 session(s) ago; cup 13% deep over 50 bars, handle 6 bars, pivot 11414.00",
+          "days_ago": 1
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "triggered_recent",
+        "entry": 11450.0,
+        "pivot": 11414.0,
+        "stop": 10585.07,
+        "risk_pct": 7.6,
+        "risk_ok": true,
+        "quality": 75,
+        "vol_ratio": 0.66,
+        "notes": "triggered 1 session(s) ago; cup 13% deep over 50 bars, handle 6 bars, pivot 11414.00",
+        "days_ago": 1
+      },
+      "as_of": "2026-12-10"
+    },
+    "AETHER": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "triggered_recent",
+          "entry": 1921.2,
+          "pivot": 1945.5,
+          "stop": 1744.61,
+          "risk_pct": 9.2,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.57,
+          "notes": "triggered 2 session(s) ago; 40-day base 29% deep, pivot 1945.50, volume 1.6x average",
+          "days_ago": 2
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "triggered_recent",
+          "entry": 1921.2,
+          "pivot": 1945.5,
+          "stop": 1761.31,
+          "risk_pct": 8.3,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.57,
+          "notes": "triggered 2 session(s) ago; cup 24% deep over 35 bars, handle 6 bars, pivot 1945.50",
+          "days_ago": 2
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "triggered_recent",
+        "entry": 1921.2,
+        "pivot": 1945.5,
+        "stop": 1761.31,
+        "risk_pct": 8.3,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.57,
+        "notes": "triggered 2 session(s) ago; cup 24% deep over 35 bars, handle 6 bars, pivot 1945.50",
+        "days_ago": 2
+      },
+      "as_of": "2026-12-10"
+    },
+    "MCX": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 4183.08,
+          "pivot": 4178.9,
+          "stop": 3836.2,
+          "risk_pct": 8.3,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.78,
+          "notes": "40-day base 29% deep, pivot 4178.90, volume 0.8x average"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 4183.08,
+          "pivot": 4178.9,
+          "stop": 3817.65,
+          "risk_pct": 8.7,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.78,
+          "notes": "pole +23%, flag 8% tight, pivot 4178.90"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 4183.08,
+          "pivot": 4178.9,
+          "stop": 3893.87,
+          "risk_pct": 6.9,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.78,
+          "notes": "cup 14% deep over 50 bars, handle 6 bars, pivot 4178.90"
+        },
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 4100.0,
+          "pivot": 3481.4,
+          "stop": 3141.87,
+          "risk_pct": 23.4,
+          "risk_ok": false,
+          "quality": 70,
+          "vol_ratio": 0.78,
+          "notes": "lows 3056.60 and 3178.00 (4.0% apart), middle peak 3481.40"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 4183.08,
+        "pivot": 4178.9,
+        "stop": 3836.2,
+        "risk_pct": 8.3,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.78,
+        "notes": "40-day base 29% deep, pivot 4178.90, volume 0.8x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "SONACOMS": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 994.99,
+          "pivot": 994.0,
+          "stop": 929.29,
+          "risk_pct": 6.6,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.3,
+          "notes": "40-day base 25% deep, pivot 994.00, volume 0.3x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 994.99,
+          "pivot": 994.0,
+          "stop": 931.53,
+          "risk_pct": 6.4,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.3,
+          "notes": "cup 12% deep over 70 bars, handle 6 bars, pivot 994.00"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 994.99,
+        "pivot": 994.0,
+        "stop": 931.53,
+        "risk_pct": 6.4,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.3,
+        "notes": "cup 12% deep over 70 bars, handle 6 bars, pivot 994.00"
+      },
+      "as_of": "2026-12-10"
+    },
+    "PVRINOX": {
+      "detections": [
+        {
+          "pattern": "vcp",
+          "state": "setup",
+          "entry": 1720.42,
+          "pivot": 1718.7,
+          "stop": 1629.0,
+          "risk_pct": 5.3,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.49,
+          "notes": "ranges tightening 15% -> 9% -> 5%, volume drying up"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 1720.42,
+          "pivot": 1718.7,
+          "stop": 1614.76,
+          "risk_pct": 6.1,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.49,
+          "notes": "pole +25%, flag 5% tight, pivot 1718.70"
+        }
+      ],
+      "best": {
+        "pattern": "vcp",
+        "state": "setup",
+        "entry": 1720.42,
+        "pivot": 1718.7,
+        "stop": 1629.0,
+        "risk_pct": 5.3,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.49,
+        "notes": "ranges tightening 15% -> 9% -> 5%, volume drying up"
+      },
+      "as_of": "2026-12-10"
+    },
+    "SYRMA": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "IGIL": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 491.39,
+          "pivot": 490.9,
+          "stop": 450.96,
+          "risk_pct": 8.2,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.98,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 491.39,
+        "pivot": 490.9,
+        "stop": 450.96,
+        "risk_pct": 8.2,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.98,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+      },
+      "as_of": "2026-12-10"
+    },
+    "MAHABANK": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 106.68,
+          "pivot": 106.57,
+          "stop": 97.1,
+          "risk_pct": 9.0,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 1.18,
+          "notes": "40-day base 32% deep, pivot 106.57, volume 1.2x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 106.68,
+          "pivot": 106.57,
+          "stop": 97.1,
+          "risk_pct": 9.0,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.18,
+          "notes": "cup 14% deep over 50 bars, handle 6 bars, pivot 106.57"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "triggered_recent",
+          "entry": 105.44,
+          "pivot": 102.65,
+          "stop": 93.18,
+          "risk_pct": 11.6,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 1.18,
+          "notes": "triggered 1 session(s) ago; pole +32%, flag 9% tight, pivot 102.65",
+          "days_ago": 1
+        }
+      ],
+      "best": {
+        "pattern": "high_tight_flag",
+        "state": "triggered_recent",
+        "entry": 105.44,
+        "pivot": 102.65,
+        "stop": 93.18,
+        "risk_pct": 11.6,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 1.18,
+        "notes": "triggered 1 session(s) ago; pole +32%, flag 9% tight, pivot 102.65",
+        "days_ago": 1
+      },
+      "as_of": "2026-12-10"
+    },
+    "HONASA": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 561.56,
+          "pivot": 561.0,
+          "stop": 514.04,
+          "risk_pct": 8.5,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.26,
+          "notes": "40-day base 26% deep, pivot 561.00, volume 0.3x average"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 561.56,
+          "pivot": 561.0,
+          "stop": 514.04,
+          "risk_pct": 8.5,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.26,
+          "notes": "pole +28%, flag 9% tight, pivot 561.00"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 561.56,
+          "pivot": 561.0,
+          "stop": 527.75,
+          "risk_pct": 6.0,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.26,
+          "notes": "cup 16% deep over 70 bars, handle 6 bars, pivot 561.00"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 561.56,
+        "pivot": 561.0,
+        "stop": 527.75,
+        "risk_pct": 6.0,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.26,
+        "notes": "cup 16% deep over 70 bars, handle 6 bars, pivot 561.00"
+      },
+      "as_of": "2026-12-10"
+    },
+    "GLAND": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "INOXINDIA": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "AEGISLOG": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "ABDL": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 855.75,
+          "pivot": 854.9,
+          "stop": 817.75,
+          "risk_pct": 4.4,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.33,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 855.75,
+        "pivot": 854.9,
+        "stop": 817.75,
+        "risk_pct": 4.4,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.33,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+      },
+      "as_of": "2026-12-10"
+    },
+    "SHYAMMETL": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "triggered_recent",
+          "entry": 1347.7,
+          "pivot": 1366.2,
+          "stop": 1310.35,
+          "risk_pct": 2.8,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.27,
+          "notes": "triggered 2 session(s) ago; pulled back to the 21 EMA in an uptrend, volume light",
+          "days_ago": 2
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "triggered_recent",
+        "entry": 1347.7,
+        "pivot": 1366.2,
+        "stop": 1310.35,
+        "risk_pct": 2.8,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.27,
+        "notes": "triggered 2 session(s) ago; pulled back to the 21 EMA in an uptrend, volume light",
+        "days_ago": 2
+      },
+      "as_of": "2026-12-10"
+    },
+    "CRAFTSMAN": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "weak_breakout",
+          "entry": 12739.0,
+          "pivot": 12720.0,
+          "stop": 11741.0,
+          "risk_pct": 7.8,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.34,
+          "notes": "40-day base 21% deep, pivot 12720.00, volume 0.3x average"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "weak_breakout",
+          "entry": 12739.0,
+          "pivot": 12720.0,
+          "stop": 11721.61,
+          "risk_pct": 8.0,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.34,
+          "notes": "pole +21%, flag 8% tight, pivot 12720.00"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "weak_breakout",
+          "entry": 12739.0,
+          "pivot": 12720.0,
+          "stop": 12001.16,
+          "risk_pct": 5.8,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.34,
+          "notes": "cup 17% deep over 70 bars, handle 6 bars, pivot 12720.00"
+        },
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 12739.0,
+          "pivot": 11353.0,
+          "stop": 10354.61,
+          "risk_pct": 18.7,
+          "risk_ok": false,
+          "quality": 80,
+          "vol_ratio": 0.34,
+          "notes": "lows 9980.00 and 10130.00 (1.5% apart), middle peak 11353.00"
+        }
+      ],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "FLUOROCHEM": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 5684.68,
+          "pivot": 5679.0,
+          "stop": 5212.34,
+          "risk_pct": 8.3,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 1.14,
+          "notes": "40-day base 28% deep, pivot 5679.00, volume 1.1x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 5684.68,
+          "pivot": 5679.0,
+          "stop": 5212.34,
+          "risk_pct": 8.3,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.14,
+          "notes": "cup 16% deep over 70 bars, handle 6 bars, pivot 5679.00"
+        },
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 5536.8,
+          "pivot": 4680.0,
+          "stop": 4213.34,
+          "risk_pct": 23.9,
+          "risk_ok": false,
+          "quality": 70,
+          "vol_ratio": 1.14,
+          "notes": "lows 4225.40 and 4185.20 (1.0% apart), middle peak 4680.00"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 5684.68,
+        "pivot": 5679.0,
+        "stop": 5212.34,
+        "risk_pct": 8.3,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 1.14,
+        "notes": "cup 16% deep over 70 bars, handle 6 bars, pivot 5679.00"
+      },
+      "as_of": "2026-12-10"
+    },
+    "KALYANKJIL": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 730.08,
+          "pivot": 729.35,
+          "stop": 655.76,
+          "risk_pct": 10.2,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.74,
+          "notes": "40-day base 33% deep, pivot 729.35, volume 0.7x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 730.08,
+          "pivot": 729.35,
+          "stop": 661.49,
+          "risk_pct": 9.4,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.74,
+          "notes": "cup 23% deep over 70 bars, handle 6 bars, pivot 729.35"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 730.08,
+        "pivot": 729.35,
+        "stop": 661.49,
+        "risk_pct": 9.4,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.74,
+        "notes": "cup 23% deep over 70 bars, handle 6 bars, pivot 729.35"
+      },
+      "as_of": "2026-12-10"
+    },
+    "ANGELONE": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "ACMESOLAR": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "BOSCHLTD": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 57382.32,
+          "pivot": 57325.0,
+          "stop": 53984.82,
+          "risk_pct": 5.9,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 1.01,
+          "notes": "40-day base 24% deep, pivot 57325.00, volume 1.0x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 57382.32,
+          "pivot": 57325.0,
+          "stop": 53984.82,
+          "risk_pct": 5.9,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.01,
+          "notes": "cup 15% deep over 70 bars, handle 6 bars, pivot 57325.00"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 57382.32,
+        "pivot": 57325.0,
+        "stop": 53984.82,
+        "risk_pct": 5.9,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 1.01,
+        "notes": "cup 15% deep over 70 bars, handle 6 bars, pivot 57325.00"
+      },
+      "as_of": "2026-12-10"
+    },
+    "RKFORGE": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 830.83,
+          "pivot": 830.0,
+          "stop": 777.15,
+          "risk_pct": 6.5,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.92,
+          "notes": "40-day base 31% deep, pivot 830.00, volume 0.9x average"
+        },
+        {
+          "pattern": "vcp",
+          "state": "setup",
+          "entry": 830.83,
+          "pivot": 830.0,
+          "stop": 777.15,
+          "risk_pct": 6.5,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.92,
+          "notes": "ranges tightening 20% -> 9% -> 8%, volume drying up"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 830.83,
+          "pivot": 830.0,
+          "stop": 770.69,
+          "risk_pct": 7.2,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.92,
+          "notes": "pole +31%, flag 6% tight, pivot 830.00"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 830.83,
+          "pivot": 830.0,
+          "stop": 775.54,
+          "risk_pct": 6.7,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.92,
+          "notes": "cup 23% deep over 50 bars, handle 6 bars, pivot 830.00"
+        },
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 825.4,
+          "pivot": 741.0,
+          "stop": 676.36,
+          "risk_pct": 18.1,
+          "risk_ok": false,
+          "quality": 70,
+          "vol_ratio": 0.92,
+          "notes": "lows 659.10 and 661.65 (0.4% apart), middle peak 741.00"
+        }
+      ],
+      "best": {
+        "pattern": "vcp",
+        "state": "setup",
+        "entry": 830.83,
+        "pivot": 830.0,
+        "stop": 777.15,
+        "risk_pct": 6.5,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.92,
+        "notes": "ranges tightening 20% -> 9% -> 8%, volume drying up"
+      },
+      "as_of": "2026-12-10"
+    },
+    "GLENMARK": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 3065.76,
+          "pivot": 3062.7,
+          "stop": 2852.27,
+          "risk_pct": 7.0,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.89,
+          "notes": "40-day base 31% deep, pivot 3062.70, volume 0.9x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 3065.76,
+          "pivot": 3062.7,
+          "stop": 2864.56,
+          "risk_pct": 6.6,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.89,
+          "notes": "cup 15% deep over 50 bars, handle 6 bars, pivot 3062.70"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 3065.76,
+        "pivot": 3062.7,
+        "stop": 2864.56,
+        "risk_pct": 6.6,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.89,
+        "notes": "cup 15% deep over 50 bars, handle 6 bars, pivot 3062.70"
+      },
+      "as_of": "2026-12-10"
+    },
+    "ETERNAL": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "weak_breakout",
+          "entry": 406.65,
+          "pivot": 405.65,
+          "stop": 378.57,
+          "risk_pct": 6.9,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 1.35,
+          "notes": "40-day base 26% deep, pivot 405.65, volume 1.4x average"
+        },
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 410.41,
+          "pivot": 410.0,
+          "stop": 372.94,
+          "risk_pct": 9.1,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.35,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume normal"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "weak_breakout",
+          "entry": 406.65,
+          "pivot": 405.65,
+          "stop": 378.57,
+          "risk_pct": 6.9,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.35,
+          "notes": "cup 12% deep over 50 bars, handle 6 bars, pivot 405.65"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 410.41,
+        "pivot": 410.0,
+        "stop": 372.94,
+        "risk_pct": 9.1,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 1.35,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume normal"
+      },
+      "as_of": "2026-12-10"
+    },
+    "ANANDRATHI": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 2480.88,
+          "pivot": 2478.4,
+          "stop": 2407.5,
+          "risk_pct": 3.0,
+          "risk_ok": true,
+          "quality": 90,
+          "vol_ratio": 0.38,
+          "notes": "40-day base 19% deep, pivot 2478.40, volume 0.4x average"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 2480.88,
+        "pivot": 2478.4,
+        "stop": 2407.5,
+        "risk_pct": 3.0,
+        "risk_ok": true,
+        "quality": 90,
+        "vol_ratio": 0.38,
+        "notes": "40-day base 19% deep, pivot 2478.40, volume 0.4x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "WOCKPHARMA": {
+      "detections": [
+        {
+          "pattern": "double_bottom",
+          "state": "weak_breakout",
+          "entry": 2376.4,
+          "pivot": 2360.0,
+          "stop": 2103.73,
+          "risk_pct": 11.5,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.01,
+          "notes": "lows 1833.30 and 1804.20 (1.6% apart), middle peak 2360.00"
+        },
+        {
+          "pattern": "double_bottom",
+          "state": "triggered_recent",
+          "entry": 2376.4,
+          "pivot": 2360.0,
+          "stop": 2086.7,
+          "risk_pct": 12.2,
+          "risk_ok": false,
+          "quality": 75,
+          "vol_ratio": 1.01,
+          "notes": "triggered 2 session(s) ago; lows 1833.30 and 1804.20 (1.6% apart), middle peak 2360.00",
+          "days_ago": 2
+        }
+      ],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "GROWW": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "EMCURE": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 2234.33,
+          "pivot": 2232.1,
+          "stop": 2158.08,
+          "risk_pct": 3.4,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.37,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 2234.33,
+        "pivot": 2232.1,
+        "stop": 2158.08,
+        "risk_pct": 3.4,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.37,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+      },
+      "as_of": "2026-12-10"
+    },
+    "LENSKART": {
+      "detections": [
+        {
+          "pattern": "double_bottom",
+          "state": "setup",
+          "entry": 725.72,
+          "pivot": 725.0,
+          "stop": 672.97,
+          "risk_pct": 7.3,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.51,
+          "notes": "lows 635.75 and 648.15 (2.0% apart), middle peak 725.00"
+        }
+      ],
+      "best": {
+        "pattern": "double_bottom",
+        "state": "setup",
+        "entry": 725.72,
+        "pivot": 725.0,
+        "stop": 672.97,
+        "risk_pct": 7.3,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.51,
+        "notes": "lows 635.75 and 648.15 (2.0% apart), middle peak 725.00"
+      },
+      "as_of": "2026-12-10"
+    },
+    "MOTILALOFS": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 1292.19,
+          "pivot": 1290.9,
+          "stop": 1200.7,
+          "risk_pct": 7.1,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.89,
+          "notes": "40-day base 31% deep, pivot 1290.90, volume 0.9x average"
+        },
+        {
+          "pattern": "vcp",
+          "state": "setup",
+          "entry": 1292.19,
+          "pivot": 1290.9,
+          "stop": 1200.7,
+          "risk_pct": 7.1,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.89,
+          "notes": "ranges tightening 22% -> 10% -> 7%, volume not dry"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 1292.19,
+          "pivot": 1290.9,
+          "stop": 1192.99,
+          "risk_pct": 7.7,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.89,
+          "notes": "pole +37%, flag 7% tight, pivot 1290.90"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 1292.19,
+          "pivot": 1290.9,
+          "stop": 1192.99,
+          "risk_pct": 7.7,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.89,
+          "notes": "cup 19% deep over 50 bars, handle 6 bars, pivot 1290.90"
+        },
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 1283.0,
+          "pivot": 1090.25,
+          "stop": 992.34,
+          "risk_pct": 22.7,
+          "risk_ok": false,
+          "quality": 60,
+          "vol_ratio": 0.89,
+          "notes": "lows 963.80 and 941.40 (2.3% apart), middle peak 1090.25"
+        }
+      ],
+      "best": {
+        "pattern": "vcp",
+        "state": "setup",
+        "entry": 1292.19,
+        "pivot": 1290.9,
+        "stop": 1200.7,
+        "risk_pct": 7.1,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.89,
+        "notes": "ranges tightening 22% -> 10% -> 7%, volume not dry"
+      },
+      "as_of": "2026-12-10"
+    },
+    "GESHIP": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 1722.22,
+          "pivot": 1720.5,
+          "stop": 1601.56,
+          "risk_pct": 7.0,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.86,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 1722.22,
+        "pivot": 1720.5,
+        "stop": 1601.56,
+        "risk_pct": 7.0,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.86,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+      },
+      "as_of": "2026-12-10"
+    },
+    "ENGINERSIN": {
+      "detections": [
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 320.07,
+          "pivot": 319.75,
+          "stop": 288.71,
+          "risk_pct": 9.8,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.18,
+          "notes": "pole +31%, flag 9% tight, pivot 319.75"
+        }
+      ],
+      "best": {
+        "pattern": "high_tight_flag",
+        "state": "setup",
+        "entry": 320.07,
+        "pivot": 319.75,
+        "stop": 288.71,
+        "risk_pct": 9.8,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 1.18,
+        "notes": "pole +31%, flag 9% tight, pivot 319.75"
+      },
+      "as_of": "2026-12-10"
+    },
+    "AUROPHARMA": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "GRAPHITE": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 839.74,
+          "pivot": 838.9,
+          "stop": 786.15,
+          "risk_pct": 6.4,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 1.92,
+          "notes": "40-day base 19% deep, pivot 838.90, volume 1.9x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 839.74,
+          "pivot": 838.9,
+          "stop": 804.89,
+          "risk_pct": 4.1,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 1.92,
+          "notes": "cup 21% deep over 50 bars, handle 6 bars, pivot 838.90"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 839.74,
+        "pivot": 838.9,
+        "stop": 786.15,
+        "risk_pct": 6.4,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 1.92,
+        "notes": "40-day base 19% deep, pivot 838.90, volume 1.9x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "ANTHEM": {
+      "detections": [
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 1025.6,
+          "pivot": 898.65,
+          "stop": 812.92,
+          "risk_pct": 20.7,
+          "risk_ok": false,
+          "quality": 80,
+          "vol_ratio": 0.86,
+          "notes": "lows 830.60 and 823.05 (0.9% apart), middle peak 898.65"
+        }
+      ],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "VIJAYA": {
+      "detections": [
+        {
+          "pattern": "double_bottom",
+          "state": "setup",
+          "entry": 1595.19,
+          "pivot": 1593.6,
+          "stop": 1451.46,
+          "risk_pct": 9.0,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.22,
+          "notes": "lows 1380.00 and 1381.40 (0.1% apart), middle peak 1593.60"
+        }
+      ],
+      "best": {
+        "pattern": "double_bottom",
+        "state": "setup",
+        "entry": 1595.19,
+        "pivot": 1593.6,
+        "stop": 1451.46,
+        "risk_pct": 9.0,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.22,
+        "notes": "lows 1380.00 and 1381.40 (0.1% apart), middle peak 1593.60"
+      },
+      "as_of": "2026-12-10"
+    },
+    "COHANCE": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 585.74,
+          "pivot": 585.15,
+          "stop": 520.29,
+          "risk_pct": 11.2,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.69,
+          "notes": "40-day base 27% deep, pivot 585.15, volume 0.7x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 585.74,
+          "pivot": 585.15,
+          "stop": 520.29,
+          "risk_pct": 11.2,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.69,
+          "notes": "cup 12% deep over 35 bars, handle 6 bars, pivot 585.15"
+        },
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 570.45,
+          "pivot": 493.05,
+          "stop": 428.19,
+          "risk_pct": 24.9,
+          "risk_ok": false,
+          "quality": 80,
+          "vol_ratio": 0.69,
+          "notes": "lows 416.20 and 425.00 (2.1% apart), middle peak 493.05"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 585.74,
+        "pivot": 585.15,
+        "stop": 520.29,
+        "risk_pct": 11.2,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.69,
+        "notes": "cup 12% deep over 35 bars, handle 6 bars, pivot 585.15"
+      },
+      "as_of": "2026-12-10"
+    },
+    "PPLPHARMA": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 261.03,
+          "pivot": 260.77,
+          "stop": 238.77,
+          "risk_pct": 8.5,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.31,
+          "notes": "40-day base 29% deep, pivot 260.77, volume 0.3x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 261.03,
+          "pivot": 260.77,
+          "stop": 244.6,
+          "risk_pct": 6.3,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.31,
+          "notes": "cup 20% deep over 70 bars, handle 6 bars, pivot 260.77"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 261.03,
+        "pivot": 260.77,
+        "stop": 244.6,
+        "risk_pct": 6.3,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.31,
+        "notes": "cup 20% deep over 70 bars, handle 6 bars, pivot 260.77"
+      },
+      "as_of": "2026-12-10"
+    },
+    "BHEL": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "ACE": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 1369.37,
+          "pivot": 1368.0,
+          "stop": 1288.0,
+          "risk_pct": 5.9,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.47,
+          "notes": "40-day base 28% deep, pivot 1368.00, volume 0.5x average"
+        },
+        {
+          "pattern": "vcp",
+          "state": "setup",
+          "entry": 1369.37,
+          "pivot": 1368.0,
+          "stop": 1288.0,
+          "risk_pct": 5.9,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.47,
+          "notes": "ranges tightening 17% -> 11% -> 6%, volume not dry"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 1369.37,
+          "pivot": 1368.0,
+          "stop": 1277.78,
+          "risk_pct": 6.7,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.47,
+          "notes": "pole +32%, flag 6% tight, pivot 1368.00"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 1369.37,
+          "pivot": 1368.0,
+          "stop": 1296.68,
+          "risk_pct": 5.3,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.47,
+          "notes": "cup 23% deep over 50 bars, handle 6 bars, pivot 1368.00"
+        }
+      ],
+      "best": {
+        "pattern": "high_tight_flag",
+        "state": "setup",
+        "entry": 1369.37,
+        "pivot": 1368.0,
+        "stop": 1277.78,
+        "risk_pct": 6.7,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.47,
+        "notes": "pole +32%, flag 6% tight, pivot 1368.00"
+      },
+      "as_of": "2026-12-10"
+    },
+    "CYIENT": {
+      "detections": [
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 1409.7,
+          "pivot": 1277.0,
+          "stop": 1142.96,
+          "risk_pct": 18.9,
+          "risk_ok": false,
+          "quality": 70,
+          "vol_ratio": 0.45,
+          "notes": "lows 1030.30 and 1065.80 (3.4% apart), middle peak 1277.00"
+        }
+      ],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "RADICO": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 4813.41,
+          "pivot": 4808.6,
+          "stop": 4532.0,
+          "risk_pct": 5.8,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.99,
+          "notes": "40-day base 16% deep, pivot 4808.60, volume 1.0x average"
+        },
+        {
+          "pattern": "vcp",
+          "state": "setup",
+          "entry": 4813.41,
+          "pivot": 4808.6,
+          "stop": 4532.0,
+          "risk_pct": 5.8,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.99,
+          "notes": "ranges tightening 11% -> 7% -> 6%, volume not dry"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 4813.41,
+          "pivot": 4808.6,
+          "stop": 4519.24,
+          "risk_pct": 6.1,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.99,
+          "notes": "cup 13% deep over 50 bars, handle 6 bars, pivot 4808.60"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 4813.41,
+        "pivot": 4808.6,
+        "stop": 4532.0,
+        "risk_pct": 5.8,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.99,
+        "notes": "40-day base 16% deep, pivot 4808.60, volume 1.0x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "PNB": {
+      "detections": [
+        {
+          "pattern": "vcp",
+          "state": "setup",
+          "entry": 154.89,
+          "pivot": 154.74,
+          "stop": 144.73,
+          "risk_pct": 6.6,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 1.0,
+          "notes": "ranges tightening 14% -> 12% -> 7%, volume not dry"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 154.89,
+          "pivot": 154.74,
+          "stop": 143.61,
+          "risk_pct": 7.3,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.0,
+          "notes": "pole +31%, flag 6% tight, pivot 154.74"
+        }
+      ],
+      "best": {
+        "pattern": "high_tight_flag",
+        "state": "setup",
+        "entry": 154.89,
+        "pivot": 154.74,
+        "stop": 143.61,
+        "risk_pct": 7.3,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 1.0,
+        "notes": "pole +31%, flag 6% tight, pivot 154.74"
+      },
+      "as_of": "2026-12-10"
+    },
+    "AZAD": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 2794.79,
+          "pivot": 2792.0,
+          "stop": 2551.55,
+          "risk_pct": 8.7,
+          "risk_ok": true,
+          "quality": 65,
+          "vol_ratio": 0.51,
+          "notes": "pulled back to the 50 EMA in an uptrend, volume light"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 2794.79,
+        "pivot": 2792.0,
+        "stop": 2551.55,
+        "risk_pct": 8.7,
+        "risk_ok": true,
+        "quality": 65,
+        "vol_ratio": 0.51,
+        "notes": "pulled back to the 50 EMA in an uptrend, volume light"
+      },
+      "as_of": "2026-12-10"
+    },
+    "INDHOTEL": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "FINCABLES": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 1219.82,
+          "pivot": 1218.6,
+          "stop": 1157.32,
+          "risk_pct": 5.1,
+          "risk_ok": true,
+          "quality": 50,
+          "vol_ratio": 0.53,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume normal"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 1219.82,
+        "pivot": 1218.6,
+        "stop": 1157.32,
+        "risk_pct": 5.1,
+        "risk_ok": true,
+        "quality": 50,
+        "vol_ratio": 0.53,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume normal"
+      },
+      "as_of": "2026-12-10"
+    },
+    "COFORGE": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 2282.28,
+          "pivot": 2280.0,
+          "stop": 2051.86,
+          "risk_pct": 10.1,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.76,
+          "notes": "40-day base 21% deep, pivot 2280.00, volume 0.8x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 2282.28,
+          "pivot": 2280.0,
+          "stop": 2051.86,
+          "risk_pct": 10.1,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.76,
+          "notes": "cup 15% deep over 70 bars, handle 15 bars, pivot 2280.00"
+        },
+        {
+          "pattern": "pullback",
+          "state": "triggered_recent",
+          "entry": 2235.0,
+          "pivot": 2252.0,
+          "stop": 2047.68,
+          "risk_pct": 8.4,
+          "risk_ok": true,
+          "quality": 75,
+          "vol_ratio": 0.76,
+          "notes": "triggered 2 session(s) ago; pulled back to the 21 EMA in an uptrend, volume light",
+          "days_ago": 2
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "triggered_recent",
+        "entry": 2235.0,
+        "pivot": 2252.0,
+        "stop": 2047.68,
+        "risk_pct": 8.4,
+        "risk_ok": true,
+        "quality": 75,
+        "vol_ratio": 0.76,
+        "notes": "triggered 2 session(s) ago; pulled back to the 21 EMA in an uptrend, volume light",
+        "days_ago": 2
+      },
+      "as_of": "2026-12-10"
+    },
+    "URBANCO": {
+      "detections": [
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 187.01,
+          "pivot": 174.46,
+          "stop": 151.44,
+          "risk_pct": 19.0,
+          "risk_ok": false,
+          "quality": 80,
+          "vol_ratio": 0.36,
+          "notes": "lows 151.31 and 150.51 (0.5% apart), middle peak 174.46"
+        }
+      ],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "JYOTICNC": {
+      "detections": [
+        {
+          "pattern": "double_bottom",
+          "state": "weak_breakout",
+          "entry": 1165.3,
+          "pivot": 1134.6,
+          "stop": 1023.23,
+          "risk_pct": 12.2,
+          "risk_ok": false,
+          "quality": 70,
+          "vol_ratio": 0.42,
+          "notes": "lows 928.60 and 897.45 (3.4% apart), middle peak 1134.60"
+        }
+      ],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "NYKAA": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "triggered_recent",
+          "entry": 370.1,
+          "pivot": 371.25,
+          "stop": 349.3,
+          "risk_pct": 5.6,
+          "risk_ok": true,
+          "quality": 75,
+          "vol_ratio": 0.79,
+          "notes": "triggered 1 session(s) ago; 40-day base 16% deep, pivot 371.25, volume 1.9x average",
+          "days_ago": 1
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "triggered_recent",
+        "entry": 370.1,
+        "pivot": 371.25,
+        "stop": 349.3,
+        "risk_pct": 5.6,
+        "risk_ok": true,
+        "quality": 75,
+        "vol_ratio": 0.79,
+        "notes": "triggered 1 session(s) ago; 40-day base 16% deep, pivot 371.25, volume 1.9x average",
+        "days_ago": 1
+      },
+      "as_of": "2026-12-10"
+    },
+    "SHRIPISTON": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "BEML": {
+      "detections": [
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 2410.4,
+          "pivot": 2163.0,
+          "stop": 1884.65,
+          "risk_pct": 21.8,
+          "risk_ok": false,
+          "quality": 70,
+          "vol_ratio": 0.79,
+          "notes": "lows 1861.50 and 1913.10 (2.8% apart), middle peak 2163.00"
+        },
+        {
+          "pattern": "base_breakout",
+          "state": "triggered_recent",
+          "entry": 2410.4,
+          "pivot": 2449.9,
+          "stop": 2189.38,
+          "risk_pct": 9.2,
+          "risk_ok": true,
+          "quality": 65,
+          "vol_ratio": 0.79,
+          "notes": "triggered 2 session(s) ago; 40-day base 26% deep, pivot 2449.90, volume 7.1x average",
+          "days_ago": 2
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "triggered_recent",
+          "entry": 2410.4,
+          "pivot": 2449.9,
+          "stop": 2304.25,
+          "risk_pct": 4.4,
+          "risk_ok": true,
+          "quality": 75,
+          "vol_ratio": 0.79,
+          "notes": "triggered 2 session(s) ago; cup 16% deep over 50 bars, handle 6 bars, pivot 2449.90",
+          "days_ago": 2
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "triggered_recent",
+        "entry": 2410.4,
+        "pivot": 2449.9,
+        "stop": 2304.25,
+        "risk_pct": 4.4,
+        "risk_ok": true,
+        "quality": 75,
+        "vol_ratio": 0.79,
+        "notes": "triggered 2 session(s) ago; cup 16% deep over 50 bars, handle 6 bars, pivot 2449.90",
+        "days_ago": 2
+      },
+      "as_of": "2026-12-10"
+    },
+    "PHOENIXLTD": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 2296.69,
+          "pivot": 2294.4,
+          "stop": 2170.04,
+          "risk_pct": 5.5,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.84,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 2296.69,
+        "pivot": 2294.4,
+        "stop": 2170.04,
+        "risk_pct": 5.5,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.84,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+      },
+      "as_of": "2026-12-10"
+    },
+    "GABRIEL": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 1517.32,
+          "pivot": 1515.8,
+          "stop": 1428.66,
+          "risk_pct": 5.8,
+          "risk_ok": true,
+          "quality": 65,
+          "vol_ratio": 0.38,
+          "notes": "pulled back to the 50 EMA in an uptrend, volume light"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 1517.32,
+        "pivot": 1515.8,
+        "stop": 1428.66,
+        "risk_pct": 5.8,
+        "risk_ok": true,
+        "quality": 65,
+        "vol_ratio": 0.38,
+        "notes": "pulled back to the 50 EMA in an uptrend, volume light"
+      },
+      "as_of": "2026-12-10"
+    },
+    "BALRAMCHIN": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 704.6,
+          "pivot": 703.9,
+          "stop": 667.56,
+          "risk_pct": 5.3,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.3,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume normal"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 704.6,
+        "pivot": 703.9,
+        "stop": 667.56,
+        "risk_pct": 5.3,
+        "risk_ok": true,
+        "quality": 60,
+        "vol_ratio": 0.3,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume normal"
+      },
+      "as_of": "2026-12-10"
+    },
+    "TECHM": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 973.77,
+          "pivot": 972.8,
+          "stop": 891.32,
+          "risk_pct": 8.5,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 1.03,
+          "notes": "40-day base 26% deep, pivot 972.80, volume 1.0x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 973.77,
+          "pivot": 972.8,
+          "stop": 891.32,
+          "risk_pct": 8.5,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.03,
+          "notes": "cup 13% deep over 70 bars, handle 6 bars, pivot 972.80"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 973.77,
+        "pivot": 972.8,
+        "stop": 891.32,
+        "risk_pct": 8.5,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 1.03,
+        "notes": "cup 13% deep over 70 bars, handle 6 bars, pivot 972.80"
+      },
+      "as_of": "2026-12-10"
+    },
+    "PETRONET": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 348.0,
+          "pivot": 347.65,
+          "stop": 328.86,
+          "risk_pct": 5.5,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.87,
+          "notes": "40-day base 20% deep, pivot 347.65, volume 0.9x average"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 348.0,
+        "pivot": 347.65,
+        "stop": 328.86,
+        "risk_pct": 5.5,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.87,
+        "notes": "40-day base 20% deep, pivot 347.65, volume 0.9x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "MARICO": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 951.45,
+          "pivot": 950.5,
+          "stop": 915.2,
+          "risk_pct": 3.8,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.31,
+          "notes": "40-day base 20% deep, pivot 950.50, volume 1.3x average"
+        },
+        {
+          "pattern": "vcp",
+          "state": "setup",
+          "entry": 951.45,
+          "pivot": 950.5,
+          "stop": 915.2,
+          "risk_pct": 3.8,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.31,
+          "notes": "ranges tightening 18% -> 5% -> 4%, volume not dry"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 951.45,
+          "pivot": 950.5,
+          "stop": 910.87,
+          "risk_pct": 4.3,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.31,
+          "notes": "pole +23%, flag 4% tight, pivot 950.50"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 951.45,
+          "pivot": 950.5,
+          "stop": 918.87,
+          "risk_pct": 3.4,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.31,
+          "notes": "cup 12% deep over 70 bars, handle 6 bars, pivot 950.50"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 951.45,
+        "pivot": 950.5,
+        "stop": 915.2,
+        "risk_pct": 3.8,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 1.31,
+        "notes": "40-day base 20% deep, pivot 950.50, volume 1.3x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "ASAHIINDIA": {
+      "detections": [
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 1208.4,
+          "pivot": 994.9,
+          "stop": 907.87,
+          "risk_pct": 24.9,
+          "risk_ok": false,
+          "quality": 60,
+          "vol_ratio": 0.52,
+          "notes": "lows 920.00 and 904.95 (1.6% apart), middle peak 994.90"
+        },
+        {
+          "pattern": "base_breakout",
+          "state": "triggered_recent",
+          "entry": 1208.4,
+          "pivot": 1208.9,
+          "stop": 1150.05,
+          "risk_pct": 4.8,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.52,
+          "notes": "triggered 2 session(s) ago; 40-day base 28% deep, pivot 1208.90, volume 1.8x average",
+          "days_ago": 2
+        },
+        {
+          "pattern": "vcp",
+          "state": "triggered_recent",
+          "entry": 1208.4,
+          "pivot": 1208.9,
+          "stop": 1150.05,
+          "risk_pct": 4.8,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.52,
+          "notes": "triggered 2 session(s) ago; ranges tightening 16% -> 14% -> 8%, volume drying up",
+          "days_ago": 2
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "triggered_recent",
+          "entry": 1208.4,
+          "pivot": 1208.9,
+          "stop": 1141.3,
+          "risk_pct": 5.6,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.52,
+          "notes": "triggered 2 session(s) ago; pole +37%, flag 5% tight, pivot 1208.90",
+          "days_ago": 2
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "triggered_recent",
+          "entry": 1208.4,
+          "pivot": 1208.9,
+          "stop": 1146.25,
+          "risk_pct": 5.1,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.52,
+          "notes": "triggered 2 session(s) ago; cup 12% deep over 50 bars, handle 6 bars, pivot 1208.90",
+          "days_ago": 2
+        }
+      ],
+      "best": {
+        "pattern": "high_tight_flag",
+        "state": "triggered_recent",
+        "entry": 1208.4,
+        "pivot": 1208.9,
+        "stop": 1141.3,
+        "risk_pct": 5.6,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.52,
+        "notes": "triggered 2 session(s) ago; pole +37%, flag 5% tight, pivot 1208.90",
+        "days_ago": 2
+      },
+      "as_of": "2026-12-10"
+    },
+    "LTTS": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 4614.61,
+          "pivot": 4610.0,
+          "stop": 4298.54,
+          "risk_pct": 6.8,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.23,
+          "notes": "40-day base 29% deep, pivot 4610.00, volume 0.2x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 4614.61,
+          "pivot": 4610.0,
+          "stop": 4298.54,
+          "risk_pct": 6.8,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.23,
+          "notes": "cup 17% deep over 70 bars, handle 6 bars, pivot 4610.00"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 4614.61,
+        "pivot": 4610.0,
+        "stop": 4298.54,
+        "risk_pct": 6.8,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.23,
+        "notes": "cup 17% deep over 70 bars, handle 6 bars, pivot 4610.00"
+      },
+      "as_of": "2026-12-10"
+    },
+    "KOTAKBANK": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "MANKIND": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 2792.49,
+          "pivot": 2789.7,
+          "stop": 2673.3,
+          "risk_pct": 4.3,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.53,
+          "notes": "40-day base 21% deep, pivot 2789.70, volume 0.5x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 2792.49,
+          "pivot": 2789.7,
+          "stop": 2682.65,
+          "risk_pct": 3.9,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.53,
+          "notes": "cup 14% deep over 50 bars, handle 6 bars, pivot 2789.70"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 2792.49,
+        "pivot": 2789.7,
+        "stop": 2673.3,
+        "risk_pct": 4.3,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.53,
+        "notes": "40-day base 21% deep, pivot 2789.70, volume 0.5x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "PAYTM": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "PWL": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 150.37,
+          "pivot": 150.22,
+          "stop": 135.66,
+          "risk_pct": 9.8,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.64,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume normal"
+        },
+        {
+          "pattern": "base_breakout",
+          "state": "triggered_recent",
+          "entry": 146.13,
+          "pivot": 144.9,
+          "stop": 130.86,
+          "risk_pct": 10.4,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.64,
+          "notes": "triggered 1 session(s) ago; 40-day base 19% deep, pivot 144.90, volume 6.2x average",
+          "days_ago": 1
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "triggered_recent",
+          "entry": 146.13,
+          "pivot": 141.97,
+          "stop": 132.93,
+          "risk_pct": 9.0,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.64,
+          "notes": "triggered 1 session(s) ago; cup 19% deep over 50 bars, handle 6 bars, pivot 141.97",
+          "days_ago": 1
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "triggered_recent",
+        "entry": 146.13,
+        "pivot": 144.9,
+        "stop": 130.86,
+        "risk_pct": 10.4,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.64,
+        "notes": "triggered 1 session(s) ago; 40-day base 19% deep, pivot 144.90, volume 6.2x average",
+        "days_ago": 1
+      },
+      "as_of": "2026-12-10"
+    },
+    "ZYDUSLIFE": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 1267.87,
+          "pivot": 1266.6,
+          "stop": 1187.76,
+          "risk_pct": 6.3,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.18,
+          "notes": "40-day base 14% deep, pivot 1266.60, volume 1.2x average"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 1267.87,
+        "pivot": 1266.6,
+        "stop": 1187.76,
+        "risk_pct": 6.3,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 1.18,
+        "notes": "40-day base 14% deep, pivot 1266.60, volume 1.2x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "SOLARINDS": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "LALPATHLAB": {
+      "detections": [
+        {
+          "pattern": "vcp",
+          "state": "setup",
+          "entry": 2075.27,
+          "pivot": 2073.2,
+          "stop": 1978.8,
+          "risk_pct": 4.6,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.66,
+          "notes": "ranges tightening 11% -> 7% -> 5%, volume not dry"
+        },
+        {
+          "pattern": "double_bottom",
+          "state": "setup",
+          "entry": 2040.64,
+          "pivot": 2038.6,
+          "stop": 1890.76,
+          "risk_pct": 7.3,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.66,
+          "notes": "lows 1855.70 and 1856.50 (0.0% apart), middle peak 2038.60"
+        }
+      ],
+      "best": {
+        "pattern": "double_bottom",
+        "state": "setup",
+        "entry": 2040.64,
+        "pivot": 2038.6,
+        "stop": 1890.76,
+        "risk_pct": 7.3,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.66,
+        "notes": "lows 1855.70 and 1856.50 (0.0% apart), middle peak 2038.60"
+      },
+      "as_of": "2026-12-10"
+    },
+    "PRIVISCL": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 3928.92,
+          "pivot": 3925.0,
+          "stop": 3695.16,
+          "risk_pct": 5.9,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.24,
+          "notes": "40-day base 20% deep, pivot 3925.00, volume 0.2x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 3928.92,
+          "pivot": 3925.0,
+          "stop": 3695.16,
+          "risk_pct": 5.9,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.24,
+          "notes": "cup 15% deep over 50 bars, handle 6 bars, pivot 3925.00"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 3928.92,
+        "pivot": 3925.0,
+        "stop": 3695.16,
+        "risk_pct": 5.9,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.24,
+        "notes": "40-day base 20% deep, pivot 3925.00, volume 0.2x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "ICICIBANK": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 1686.79,
+          "pivot": 1685.1,
+          "stop": 1584.9,
+          "risk_pct": 6.0,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.77,
+          "notes": "40-day base 21% deep, pivot 1685.10, volume 0.8x average"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 1686.79,
+          "pivot": 1685.1,
+          "stop": 1582.89,
+          "risk_pct": 6.2,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 0.77,
+          "notes": "pole +21%, flag 6% tight, pivot 1685.10"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 1686.79,
+          "pivot": 1685.1,
+          "stop": 1620.48,
+          "risk_pct": 3.9,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.77,
+          "notes": "cup 13% deep over 100 bars, handle 6 bars, pivot 1685.10"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 1686.79,
+        "pivot": 1685.1,
+        "stop": 1620.48,
+        "risk_pct": 3.9,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.77,
+        "notes": "cup 13% deep over 100 bars, handle 6 bars, pivot 1685.10"
+      },
+      "as_of": "2026-12-10"
+    },
+    "AEGISVOPAK": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 318.22,
+          "pivot": 317.9,
+          "stop": 290.11,
+          "risk_pct": 8.8,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 1.25,
+          "notes": "40-day base 31% deep, pivot 317.90, volume 1.2x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 318.22,
+          "pivot": 317.9,
+          "stop": 291.27,
+          "risk_pct": 8.5,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 1.25,
+          "notes": "cup 32% deep over 50 bars, handle 6 bars, pivot 317.90"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 318.22,
+        "pivot": 317.9,
+        "stop": 290.11,
+        "risk_pct": 8.8,
+        "risk_ok": true,
+        "quality": 60,
+        "vol_ratio": 1.25,
+        "notes": "40-day base 31% deep, pivot 317.90, volume 1.2x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "ADANIPORTS": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "MOTHERSON": {
+      "detections": [
+        {
+          "pattern": "double_bottom",
+          "state": "setup",
+          "entry": 169.66,
+          "pivot": 169.49,
+          "stop": 155.22,
+          "risk_pct": 8.5,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 2.74,
+          "notes": "lows 151.37 and 152.56 (0.8% apart), middle peak 169.49"
+        }
+      ],
+      "best": {
+        "pattern": "double_bottom",
+        "state": "setup",
+        "entry": 169.66,
+        "pivot": 169.49,
+        "stop": 155.22,
+        "risk_pct": 8.5,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 2.74,
+        "notes": "lows 151.37 and 152.56 (0.8% apart), middle peak 169.49"
+      },
+      "as_of": "2026-12-10"
+    },
+    "HAL": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 5579.07,
+          "pivot": 5573.5,
+          "stop": 5217.89,
+          "risk_pct": 6.5,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 2.06,
+          "notes": "40-day base 17% deep, pivot 5573.50, volume 2.1x average"
+        },
+        {
+          "pattern": "double_bottom",
+          "state": "extended",
+          "entry": 5475.0,
+          "pivot": 5119.0,
+          "stop": 4763.39,
+          "risk_pct": 13.0,
+          "risk_ok": false,
+          "quality": 80,
+          "vol_ratio": 2.06,
+          "notes": "lows 4549.30 and 4644.10 (2.1% apart), middle peak 5119.00"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 5579.07,
+        "pivot": 5573.5,
+        "stop": 5217.89,
+        "risk_pct": 6.5,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 2.06,
+        "notes": "40-day base 17% deep, pivot 5573.50, volume 2.1x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "PTCIL": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 24774.75,
+          "pivot": 24750.0,
+          "stop": 22106.61,
+          "risk_pct": 10.8,
+          "risk_ok": true,
+          "quality": 45,
+          "vol_ratio": 5.09,
+          "notes": "pulled back to the 50 EMA in an uptrend, volume normal"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 24774.75,
+        "pivot": 24750.0,
+        "stop": 22106.61,
+        "risk_pct": 10.8,
+        "risk_ok": true,
+        "quality": 45,
+        "vol_ratio": 5.09,
+        "notes": "pulled back to the 50 EMA in an uptrend, volume normal"
+      },
+      "as_of": "2026-12-10"
+    },
+    "NEULANDLAB": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "RBLBANK": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "ITCHOTELS": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 206.11,
+          "pivot": 205.9,
+          "stop": 189.76,
+          "risk_pct": 7.9,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 1.82,
+          "notes": "40-day base 26% deep, pivot 205.90, volume 1.8x average"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 206.11,
+          "pivot": 205.9,
+          "stop": 192.24,
+          "risk_pct": 6.7,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 1.82,
+          "notes": "cup 20% deep over 100 bars, handle 6 bars, pivot 205.90"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 206.11,
+        "pivot": 205.9,
+        "stop": 192.24,
+        "risk_pct": 6.7,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 1.82,
+        "notes": "cup 20% deep over 100 bars, handle 6 bars, pivot 205.90"
+      },
+      "as_of": "2026-12-10"
+    },
+    "DLF": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "KARURVYSYA": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "KPRMILL": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 1278.28,
+          "pivot": 1277.0,
+          "stop": 1178.71,
+          "risk_pct": 7.8,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 2.22,
+          "notes": "40-day base 22% deep, pivot 1277.00, volume 2.2x average"
+        },
+        {
+          "pattern": "vcp",
+          "state": "setup",
+          "entry": 1278.28,
+          "pivot": 1277.0,
+          "stop": 1178.71,
+          "risk_pct": 7.8,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 2.22,
+          "notes": "ranges tightening 16% -> 9% -> 8%, volume not dry"
+        },
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 1278.28,
+          "pivot": 1277.0,
+          "stop": 1178.71,
+          "risk_pct": 7.8,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 2.22,
+          "notes": "pole +24%, flag 8% tight, pivot 1277.00"
+        },
+        {
+          "pattern": "cup_with_handle",
+          "state": "setup",
+          "entry": 1278.28,
+          "pivot": 1277.0,
+          "stop": 1178.71,
+          "risk_pct": 7.8,
+          "risk_ok": true,
+          "quality": 70,
+          "vol_ratio": 2.22,
+          "notes": "cup 14% deep over 50 bars, handle 6 bars, pivot 1277.00"
+        }
+      ],
+      "best": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 1278.28,
+        "pivot": 1277.0,
+        "stop": 1178.71,
+        "risk_pct": 7.8,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 2.22,
+        "notes": "cup 14% deep over 50 bars, handle 6 bars, pivot 1277.00"
+      },
+      "as_of": "2026-12-10"
+    },
+    "TORNTPHARM": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "GAIL": {
+      "detections": [
+        {
+          "pattern": "base_breakout",
+          "state": "setup",
+          "entry": 203.2,
+          "pivot": 203.0,
+          "stop": 191.52,
+          "risk_pct": 5.7,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 1.78,
+          "notes": "40-day base 21% deep, pivot 203.00, volume 1.8x average"
+        }
+      ],
+      "best": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 203.2,
+        "pivot": 203.0,
+        "stop": 191.52,
+        "risk_pct": 5.7,
+        "risk_ok": true,
+        "quality": 60,
+        "vol_ratio": 1.78,
+        "notes": "40-day base 21% deep, pivot 203.00, volume 1.8x average"
+      },
+      "as_of": "2026-12-10"
+    },
+    "MEDANTA": {
+      "detections": [
+        {
+          "pattern": "high_tight_flag",
+          "state": "setup",
+          "entry": 1530.33,
+          "pivot": 1528.8,
+          "stop": 1397.67,
+          "risk_pct": 8.7,
+          "risk_ok": true,
+          "quality": 60,
+          "vol_ratio": 0.4,
+          "notes": "pole +24%, flag 8% tight, pivot 1528.80"
+        }
+      ],
+      "best": {
+        "pattern": "high_tight_flag",
+        "state": "setup",
+        "entry": 1530.33,
+        "pivot": 1528.8,
+        "stop": 1397.67,
+        "risk_pct": 8.7,
+        "risk_ok": true,
+        "quality": 60,
+        "vol_ratio": 0.4,
+        "notes": "pole +24%, flag 8% tight, pivot 1528.80"
+      },
+      "as_of": "2026-12-10"
+    },
+    "UNOMINDA": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "TVSMOTOR": {
+      "detections": [],
+      "best": null,
+      "as_of": "2026-12-10"
+    },
+    "CGCL": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "triggered",
+          "entry": 239.97,
+          "pivot": 232.39,
+          "stop": 213.02,
+          "risk_pct": 11.2,
+          "risk_ok": true,
+          "quality": 75,
+          "vol_ratio": 1.35,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "triggered",
+        "entry": 239.97,
+        "pivot": 232.39,
+        "stop": 213.02,
+        "risk_pct": 11.2,
+        "risk_ok": true,
+        "quality": 75,
+        "vol_ratio": 1.35,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+      },
+      "as_of": "2026-12-10"
+    },
+    "PRESTIGE": {
+      "detections": [
+        {
+          "pattern": "pullback",
+          "state": "setup",
+          "entry": 1789.29,
+          "pivot": 1787.5,
+          "stop": 1726.39,
+          "risk_pct": 3.5,
+          "risk_ok": true,
+          "quality": 80,
+          "vol_ratio": 0.54,
+          "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+        }
+      ],
+      "best": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 1789.29,
+        "pivot": 1787.5,
+        "stop": 1726.39,
+        "risk_pct": 3.5,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.54,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+      },
+      "as_of": "2026-12-10"
+    }
+  }
+}

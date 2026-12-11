@@ -1,0 +1,11 @@
+id,rec_date,symbol,sector,pattern,state,entry,stop,t1,t2,t3,score,win_chance_pct,expected_r,risk_verdict,vetted,regime,rules_status,status,fill_date,fill_price,exit_date,exit_price,exit_reason,r,mae_r,mfe_r,days,t1_hit,t2_hit,t3_hit,last_bar
+NYKAA|2026-12-11|base_breakout,2026-12-11,NYKAA,Consumer Services,base_breakout,triggered_recent,370.1,349.3,390.9,411.7,432.5,85.3,30.3,-0.19,GO,yes,risk-on,NOT_RUN,pending,,,,,,,0.0,0.0,,,,,
+HONASA|2026-12-11|cup_with_handle,2026-12-11,HONASA,Fast Moving Consumer Goods,cup_with_handle,setup,561.6,527.75,595.45,629.3,663.15,83.6,28.2,-0.21,GO,yes,risk-on,NOT_RUN,pending,,,,,,,0.0,0.0,,,,,
+ACE|2026-12-11|high_tight_flag,2026-12-11,ACE,Capital Goods,high_tight_flag,setup,1369.4,1277.75,1461.05,1552.7,1644.35,80.9,31.9,-0.16,GO,yes,risk-on,NOT_RUN,pending,,,,,,,0.0,0.0,,,,,
+VIJAYA|2026-12-11|double_bottom,2026-12-11,VIJAYA,Healthcare,double_bottom,setup,1595.2,1451.45,1738.95,1882.7,2026.45,78.8,35.8,-0.15,GO,yes,risk-on,NOT_RUN,pending,,,,,,,0.0,0.0,,,,,
+IGIL|2026-12-11|pullback,2026-12-11,IGIL,Services,pullback,setup,491.4,450.95,531.85,572.3,612.75,77.1,31.8,-0.1,GO,yes,risk-on,NOT_RUN,pending,,,,,,,0.0,0.0,,,,,
+NAVINFLUOR|2026-12-11|cup_with_handle,2026-12-11,NAVINFLUOR,Chemicals,cup_with_handle,triggered_recent,11450.0,10585.05,12314.95,13179.9,14044.85,76.5,31.7,-0.18,GO,yes,risk-on,NOT_RUN,pending,,,,,,,0.0,0.0,,,,,
+COFORGE|2026-12-11|pullback,2026-12-11,COFORGE,Information Technology,pullback,triggered_recent,2235.0,2047.65,2422.35,2609.7,2797.05,75.7,35.6,-0.1,REDUCE,yes,risk-on,NOT_RUN,pending,,,,,,,0.0,0.0,,,,,
+RUBICON|2026-12-11|cup_with_handle,2026-12-11,RUBICON,Healthcare,cup_with_handle,setup,2033.35,1883.45,2183.25,2333.15,2483.05,75.1,29.1,-0.11,NO-GO,yes,risk-on,NOT_RUN,pending,,,,,,,0.0,0.0,,,,,
+KALYANKJIL|2026-12-11|cup_with_handle,2026-12-11,KALYANKJIL,Consumer Durables,cup_with_handle,setup,730.1,661.45,798.75,867.4,936.05,73.3,33.8,0.03,NO-GO,yes,risk-on,NOT_RUN,pending,,,,,,,0.0,0.0,,,,,
+MCX|2026-12-11|base_breakout,2026-12-11,MCX,Financial Services,base_breakout,setup,4183.1,3836.2,4530.0,4876.9,5223.8,70.3,33.3,-0.14,NO-GO,yes,risk-on,NOT_RUN,pending,,,,,,,0.0,0.0,,,,,

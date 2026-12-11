@@ -1,0 +1,28 @@
+{
+  "tool": "cm_get_stock_quote",
+  "arguments": {
+    "symbol": "RELIANCE"
+  },
+  "reply": {
+    "updatedAt": "2026-12-10T18:30:26.969019638Z",
+    "stock": {
+      "type": "CM",
+      "symbol": "RELIANCE",
+      "series": "EQ",
+      "openPrice": 1320.6,
+      "highPrice": 1323.5,
+      "lowPrice": 1275.0,
+      "preClosePrice": 1324.9,
+      "lastTradedPrice": 1278.8,
+      "indicativeClosePrice": 0.0,
+      "change": -46.1,
+      "perChange": -3.48,
+      "volume": 20770090,
+      "value": 2685.46878655,
+      "fiftyTwoWeekHigh": 1611.8,
+      "fiftyTwoWeekLow": 1152.2,
+      "perChange30d": -3.44,
+      "latestTimestamp": "2026-12-10 16:00:28"
+    }
+  }
+}

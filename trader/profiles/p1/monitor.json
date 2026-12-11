@@ -1,0 +1,139 @@
+{
+  "generated": "2026-12-11T09:11:39+05:30",
+  "policy": "trail",
+  "positions": [
+    {
+      "symbol": "MOTILALOFS",
+      "action": "CHECK",
+      "note": "Missing or future entry_date: add it to portfolio.json to track the trailing stop.",
+      "flags": [],
+      "todo": "Missing or future entry_date: add it to portfolio.json to track the trailing stop.",
+      "rules_action": "CHECK"
+    },
+    {
+      "symbol": "NYKAA",
+      "shares": 17,
+      "entry": 359.95,
+      "initial_stop": 334.75,
+      "last_close": 370.1,
+      "as_of": "2026-12-10",
+      "sessions_held": 10,
+      "policy": "trail",
+      "r_multiple": 0.4,
+      "atr_at_entry": 9.9,
+      "peak_r": 0.85,
+      "partials_triggered": [],
+      "sell_shares": 0,
+      "action": "HOLD",
+      "trailing_stop": 351.7,
+      "note": "Stop for next session: 351.70 (5.2% below the last close), raised from the initial stop. 20 session(s) left before the time exit.",
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ],
+      "rules_action": "HOLD",
+      "flags": [],
+      "unrealised": 172.55,
+      "unrealised_pct": 2.8,
+      "todo": "Raise your stop to Rs 351.70 (now 334.75).",
+      "next_levels": {
+        "stop": 351.7,
+        "targets_ahead": [
+          "T1 Rs 385.15",
+          "T2 Rs 410.35",
+          "T3 Rs 435.55"
+        ],
+        "time_exit_about": "2027-01-11"
+      },
+      "sector": ""
+    },
+    {
+      "symbol": "HONASA",
+      "shares": 10,
+      "entry": 495.0,
+      "initial_stop": 460.35,
+      "last_close": 545.45,
+      "as_of": "2026-12-10",
+      "sessions_held": 14,
+      "policy": "trail",
+      "r_multiple": 1.46,
+      "atr_at_entry": 18.92,
+      "peak_r": 1.72,
+      "partials_triggered": [],
+      "sell_shares": 0,
+      "action": "HOLD",
+      "trailing_stop": 497.95,
+      "note": "Stop for next session: 497.95 (9.5% below the last close), raised from the initial stop. 16 session(s) left before the time exit.",
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ],
+      "rules_action": "HOLD",
+      "flags": [],
+      "unrealised": 504.5,
+      "unrealised_pct": 10.2,
+      "todo": "Raise your stop to Rs 497.95 (now 460.35).",
+      "next_levels": {
+        "stop": 497.95,
+        "targets_ahead": [
+          "T2 Rs 564.30",
+          "T3 Rs 598.95"
+        ],
+        "time_exit_about": "2027-01-05"
+      },
+      "sector": ""
+    }
+  ],
+  "summary": {
+    "positions": 3,
+    "by_action": {
+      "CHECK": 1,
+      "HOLD": 2
+    },
+    "unrealised_total": 677.05
+  }
+}

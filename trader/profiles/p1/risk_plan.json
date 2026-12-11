@@ -1,0 +1,302 @@
+{
+  "generated": "2026-12-11T00:21:21+05:30",
+  "portfolio": {
+    "capital": 100000.0,
+    "cash": 90000.0,
+    "positions": 0,
+    "open_risk_rs": 0,
+    "open_risk_pct": 0.0,
+    "max_open_risk_pct": 6.0,
+    "sector_exposure_pct": {}
+  },
+  "plan": [
+    {
+      "symbol": "NYKAA",
+      "entry": 370.1,
+      "stop": 349.3,
+      "sector": "Consumer Services",
+      "shares": 48,
+      "verdict": "GO",
+      "reasons": [],
+      "warnings": [
+        "Check the stock's price band/circuit limit and any surveillance (ASM/GSM) status on NSE before ordering."
+      ],
+      "stop_pct": 5.62,
+      "binding_limit": "risk budget",
+      "position_value": 17765,
+      "position_pct": 17.8,
+      "risk_rs": 998,
+      "risk_pct_of_capital": 1.0,
+      "round_trip_cost_rs": 55,
+      "gap_loss_rs": 1421,
+      "gap_loss_pct_of_capital": 1.42,
+      "levels": {
+        "T1": 390.9,
+        "T2": 411.7,
+        "T3": 432.5
+      },
+      "net_at_T2": {
+        "gross": 1996.8,
+        "costs": 57.48,
+        "tax": 387.86,
+        "net": 1551.46
+      },
+      "pattern": "base_breakout",
+      "state": "triggered_recent"
+    },
+    {
+      "symbol": "HONASA",
+      "entry": 561.6,
+      "stop": 527.75,
+      "sector": "Fast Moving Consumer Goods",
+      "shares": 29,
+      "verdict": "GO",
+      "reasons": [],
+      "warnings": [
+        "Check the stock's price band/circuit limit and any surveillance (ASM/GSM) status on NSE before ordering."
+      ],
+      "stop_pct": 6.03,
+      "binding_limit": "risk budget",
+      "position_value": 16286,
+      "position_pct": 16.3,
+      "risk_rs": 982,
+      "risk_pct_of_capital": 0.98,
+      "round_trip_cost_rs": 52,
+      "gap_loss_rs": 1303,
+      "gap_loss_pct_of_capital": 1.3,
+      "levels": {
+        "T1": 595.45,
+        "T2": 629.3,
+        "T3": 663.15
+      },
+      "net_at_T2": {
+        "gross": 1963.3,
+        "costs": 54.16,
+        "tax": 381.83,
+        "net": 1527.31
+      },
+      "pattern": "cup_with_handle",
+      "state": "setup"
+    },
+    {
+      "symbol": "ACE",
+      "entry": 1369.4,
+      "stop": 1277.75,
+      "sector": "Capital Goods",
+      "shares": 10,
+      "verdict": "GO",
+      "reasons": [],
+      "warnings": [
+        "Check the stock's price band/circuit limit and any surveillance (ASM/GSM) status on NSE before ordering."
+      ],
+      "stop_pct": 6.69,
+      "binding_limit": "risk budget",
+      "position_value": 13694,
+      "position_pct": 13.7,
+      "risk_rs": 917,
+      "risk_pct_of_capital": 0.92,
+      "round_trip_cost_rs": 46,
+      "gap_loss_rs": 1096,
+      "gap_loss_pct_of_capital": 1.1,
+      "levels": {
+        "T1": 1461.05,
+        "T2": 1552.7,
+        "T3": 1644.35
+      },
+      "net_at_T2": {
+        "gross": 1833.0,
+        "costs": 48.26,
+        "tax": 356.95,
+        "net": 1427.79
+      },
+      "pattern": "high_tight_flag",
+      "state": "setup"
+    },
+    {
+      "symbol": "VIJAYA",
+      "entry": 1595.2,
+      "stop": 1451.45,
+      "sector": "Healthcare",
+      "shares": 6,
+      "verdict": "GO",
+      "reasons": [],
+      "warnings": [
+        "Check the stock's price band/circuit limit and any surveillance (ASM/GSM) status on NSE before ordering."
+      ],
+      "stop_pct": 9.01,
+      "binding_limit": "risk budget",
+      "position_value": 9571,
+      "position_pct": 9.6,
+      "risk_rs": 862,
+      "risk_pct_of_capital": 0.86,
+      "round_trip_cost_rs": 37,
+      "gap_loss_rs": 766,
+      "gap_loss_pct_of_capital": 0.77,
+      "levels": {
+        "T1": 1738.95,
+        "T2": 1882.7,
+        "T3": 2026.45
+      },
+      "net_at_T2": {
+        "gross": 1725.0,
+        "costs": 38.99,
+        "tax": 337.2,
+        "net": 1348.81
+      },
+      "pattern": "double_bottom",
+      "state": "setup"
+    },
+    {
+      "symbol": "IGIL",
+      "entry": 491.4,
+      "stop": 450.95,
+      "sector": "Services",
+      "shares": 24,
+      "verdict": "GO",
+      "reasons": [],
+      "warnings": [
+        "Check the stock's price band/circuit limit and any surveillance (ASM/GSM) status on NSE before ordering."
+      ],
+      "stop_pct": 8.23,
+      "binding_limit": "risk budget",
+      "position_value": 11794,
+      "position_pct": 11.8,
+      "risk_rs": 971,
+      "risk_pct_of_capital": 0.97,
+      "round_trip_cost_rs": 42,
+      "gap_loss_rs": 943,
+      "gap_loss_pct_of_capital": 0.94,
+      "levels": {
+        "T1": 531.85,
+        "T2": 572.3,
+        "T3": 612.75
+      },
+      "net_at_T2": {
+        "gross": 1941.6,
+        "costs": 44.15,
+        "tax": 379.49,
+        "net": 1517.96
+      },
+      "pattern": "pullback",
+      "state": "setup"
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "entry": 11450.0,
+      "stop": 10585.05,
+      "sector": "Chemicals",
+      "shares": 1,
+      "verdict": "GO",
+      "reasons": [],
+      "warnings": [
+        "Check the stock's price band/circuit limit and any surveillance (ASM/GSM) status on NSE before ordering."
+      ],
+      "stop_pct": 7.55,
+      "binding_limit": "risk budget",
+      "position_value": 11450,
+      "position_pct": 11.4,
+      "risk_rs": 865,
+      "risk_pct_of_capital": 0.86,
+      "round_trip_cost_rs": 41,
+      "gap_loss_rs": 916,
+      "gap_loss_pct_of_capital": 0.92,
+      "levels": {
+        "T1": 12314.95,
+        "T2": 13179.9,
+        "T3": 14044.85
+      },
+      "net_at_T2": {
+        "gross": 1729.9,
+        "costs": 43.17,
+        "tax": 337.35,
+        "net": 1349.38
+      },
+      "pattern": "cup_with_handle",
+      "state": "triggered_recent"
+    },
+    {
+      "symbol": "COFORGE",
+      "entry": 2235.0,
+      "stop": 2047.65,
+      "sector": "Information Technology",
+      "shares": 2,
+      "verdict": "REDUCE",
+      "reasons": [
+        "Sized down from 5 to 2 shares by the portfolio heat limit."
+      ],
+      "warnings": [
+        "Check the stock's price band/circuit limit and any surveillance (ASM/GSM) status on NSE before ordering."
+      ],
+      "stop_pct": 8.38,
+      "binding_limit": "portfolio heat",
+      "position_value": 4470,
+      "position_pct": 4.5,
+      "risk_rs": 375,
+      "risk_pct_of_capital": 0.37,
+      "round_trip_cost_rs": 26,
+      "gap_loss_rs": 358,
+      "gap_loss_pct_of_capital": 0.36,
+      "levels": {
+        "T1": 2422.35,
+        "T2": 2609.7,
+        "T3": 2797.05
+      },
+      "net_at_T2": {
+        "gross": 749.4,
+        "costs": 26.64,
+        "tax": 144.55,
+        "net": 578.21
+      },
+      "pattern": "pullback",
+      "state": "triggered_recent"
+    },
+    {
+      "symbol": "RUBICON",
+      "entry": 2033.35,
+      "stop": 1883.45,
+      "sector": "Healthcare",
+      "shares": 0,
+      "verdict": "NO-GO",
+      "reasons": [
+        "No room to size this trade (limit: portfolio heat)."
+      ],
+      "warnings": [],
+      "stop_pct": 7.37,
+      "binding_limit": "portfolio heat",
+      "pattern": "cup_with_handle",
+      "state": "setup"
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "entry": 730.1,
+      "stop": 661.45,
+      "sector": "Consumer Durables",
+      "shares": 0,
+      "verdict": "NO-GO",
+      "reasons": [
+        "No room to size this trade (limit: portfolio heat)."
+      ],
+      "warnings": [],
+      "stop_pct": 9.4,
+      "binding_limit": "portfolio heat",
+      "pattern": "cup_with_handle",
+      "state": "setup"
+    },
+    {
+      "symbol": "MCX",
+      "entry": 4183.1,
+      "stop": 3836.2,
+      "sector": "Financial Services",
+      "shares": 0,
+      "verdict": "NO-GO",
+      "reasons": [
+        "No room to size this trade (limit: portfolio heat)."
+      ],
+      "warnings": [],
+      "stop_pct": 8.29,
+      "binding_limit": "portfolio heat",
+      "pattern": "base_breakout",
+      "state": "setup"
+    }
+  ]
+}

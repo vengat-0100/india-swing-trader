@@ -1,0 +1,18 @@
+{
+  "tool": "cm_get_data_status",
+  "arguments": {},
+  "reply": {
+    "indices": {
+      "gainers": {
+        "available": true,
+        "lastCrawled": "2026-12-10T18:28:17.468278238Z"
+      },
+      "loosers": {
+        "available": true,
+        "lastCrawled": "2026-12-10T18:28:17.989413089Z"
+      }
+    },
+    "crawlIntervalMinutes": 5,
+    "redisTtlMinutes": 15
+  }
+}

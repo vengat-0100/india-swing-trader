@@ -1,0 +1,86 @@
+{
+  "generated": "2026-12-11T00:21:17+05:30",
+  "days": 30,
+  "results": {
+    "ACE": {
+      "deals": 0,
+      "bought_cr": 0.0,
+      "sold_cr": 0.0,
+      "net_cr": 0.0,
+      "top_parties": [],
+      "flags": []
+    },
+    "COFORGE": {
+      "deals": 0,
+      "bought_cr": 0.0,
+      "sold_cr": 0.0,
+      "net_cr": 0.0,
+      "top_parties": [],
+      "flags": []
+    },
+    "HONASA": {
+      "deals": 0,
+      "bought_cr": 0.0,
+      "sold_cr": 0.0,
+      "net_cr": 0.0,
+      "top_parties": [],
+      "flags": []
+    },
+    "IGIL": {
+      "deals": 0,
+      "bought_cr": 0.0,
+      "sold_cr": 0.0,
+      "net_cr": 0.0,
+      "top_parties": [],
+      "flags": []
+    },
+    "KALYANKJIL": {
+      "deals": 0,
+      "bought_cr": 0.0,
+      "sold_cr": 0.0,
+      "net_cr": 0.0,
+      "top_parties": [],
+      "flags": []
+    },
+    "MCX": {
+      "deals": 0,
+      "bought_cr": 0.0,
+      "sold_cr": 0.0,
+      "net_cr": 0.0,
+      "top_parties": [],
+      "flags": []
+    },
+    "NAVINFLUOR": {
+      "deals": 0,
+      "bought_cr": 0.0,
+      "sold_cr": 0.0,
+      "net_cr": 0.0,
+      "top_parties": [],
+      "flags": []
+    },
+    "NYKAA": {
+      "deals": 0,
+      "bought_cr": 0.0,
+      "sold_cr": 0.0,
+      "net_cr": 0.0,
+      "top_parties": [],
+      "flags": []
+    },
+    "RUBICON": {
+      "deals": 0,
+      "bought_cr": 0.0,
+      "sold_cr": 0.0,
+      "net_cr": 0.0,
+      "top_parties": [],
+      "flags": []
+    },
+    "VIJAYA": {
+      "deals": 0,
+      "bought_cr": 0.0,
+      "sold_cr": 0.0,
+      "net_cr": 0.0,
+      "top_parties": [],
+      "flags": []
+    }
+  }
+}

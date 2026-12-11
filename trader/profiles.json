@@ -1,0 +1,15 @@
+{
+  "active": "p1",
+  "profiles": [
+    {
+      "id": "p1",
+      "name": "Vengadesh",
+      "created": "2026-12-11T08:48:32+05:30"
+    },
+    {
+      "id": "p2",
+      "name": "Sidhesh",
+      "created": "2026-12-11T08:48:32+05:30"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "starting_capital": 100000.0,
+  "deposits": 20000.0,
+  "withdrawals": 100000.0,
+  "money_put_in": 20000.0,
+  "cash": 3956.94,
+  "invested_at_cost": 15997.15,
+  "market_value": 16878.2,
+  "unrealised": 881.05,
+  "unrealised_pct": 5.51,
+  "realised_net_pre_tax": -26.93,
+  "tax_set_aside_estimate": 0.0,
+  "realised_after_tax": -26.93,
+  "closed_trades": 1,
+  "equity": 20835.14,
+  "total_pnl": 835.14,
+  "total_return_pct": 4.18,
+  "invested_pct": 81.0,
+  "cash_pct": 19.0,
+  "open_risk": 1119.86,
+  "open_risk_pct": 5.37,
+  "risk_room": 130.25,
+  "cash_reserve": 2083.51,
+  "deployable": 1873.43,
+  "sizing_capital": 20835.14,
+  "positions": [
+    {
+      "symbol": "MOTILALOFS",
+      "shares": 4,
+      "entry": 1232.0,
+      "last": 1283.0,
+      "value": 5132.0,
+      "pnl": 204.0,
+      "pnl_pct": 4.1,
+      "weight_pct": 24.6
+    },
+    {
+      "symbol": "NYKAA",
+      "shares": 17,
+      "entry": 359.95,
+      "last": 370.1,
+      "value": 6291.7,
+      "pnl": 172.55,
+      "pnl_pct": 2.8,
+      "weight_pct": 30.2
+    },
+    {
+      "symbol": "HONASA",
+      "shares": 10,
+      "entry": 495.0,
+      "last": 545.45,
+      "value": 5454.5,
+      "pnl": 504.5,
+      "pnl_pct": 10.2,
+      "weight_pct": 26.2
+    }
+  ],
+  "prices_missing": [],
+  "generated": "2026-12-11T09:11:39+05:30"
+}

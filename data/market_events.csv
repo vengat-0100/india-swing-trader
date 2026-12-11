@@ -1,0 +1,5 @@
+date,type,name,severity,status,source,note
+2026-12-04,rbi_policy,RBI MPC policy decision (meeting 2-4 Dec),high,confirmed,RBI press release 23 Mar 2026,Rate decision is announced at the end of the 3-day meeting
+2027-02-05,rbi_policy,RBI MPC policy decision (meeting 3-5 Feb),high,confirmed,RBI press release 23 Mar 2026,Rate decision is announced at the end of the 3-day meeting
+2027-02-01,union_budget,Union Budget 2027-28 (expected date),high,expected,PTI 23 Sep 2026: likely to be presented on 1 Feb,Not officially confirmed yet; the Budget has been presented on 1 Feb every year since 2017
+,election,Assembly elections in Uttar Pradesh / Punjab / Uttarakhand / Goa / Manipur (dates not announced),high,pending,Election Commission (reported Oct 2026): early 2027,Add the polling and counting days with: swing.py events add-market YYYY-MM-DD election_count "name"

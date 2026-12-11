@@ -1,0 +1,15 @@
+{
+  "tool": "get_market_breadth",
+  "arguments": {
+    "date": "2026-12-10"
+  },
+  "reply": {
+    "date": "2026-12-10",
+    "total_stocks": 3714,
+    "advances": 1238,
+    "declines": 2360,
+    "unchanged": 116,
+    "ad_ratio": 0.52,
+    "total_volume": 5067254299
+  }
+}

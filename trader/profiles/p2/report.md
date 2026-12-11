@@ -1,0 +1,172 @@
+# Swing trading report - Fri 11 Dec 2026, 09:03 IST
+
+**10 candidate(s) passed every check that ran, but 2 step(s) failed: read the warnings before buying.**
+
+WARNING: The NSE holiday list did not load: the time-exit dates are estimates.
+WARNING: Upcoming results dates were not checked: confirm each company's board-meeting date on NSE before buying.
+
+Rules status: RULES NOT VALIDATED: the backtest has not been run. Run `swing.py backtest validate` before risking real money (paper-trade meanwhile).
+
+Note: Forward paper-test: not started (picks are logged automatically by `swing.py weekly`).
+
+Market: risk-on | breadth 51% of liquid stocks above 200 DMA
+
+## Your funds
+- Account value Rs 20,000 (money put in Rs 20,000): profit/loss Rs 0 (+0.0%)
+- Invested 0.0% of the account (Rs 0 at cost) | cash Rs 20,000 | can deploy now Rs 18,000 (after a Rs 2,000 reserve)
+- Open positions Rs 0 (+0.0%) | closed trades Rs 0 after charges | tax to set aside (estimate) Rs 0
+- Open risk 0.00% of the account (room for Rs 1,200 more)
+
+## Do this now
+Nothing to do today.
+
+## Coming up (next 30 days)
+- 2026-12-29 (in 18 days): F&O monthly expiry (last Tuesday; previous session if a holiday)
+- 2027-01-25 (in 45 days): F&O monthly expiry (last Tuesday; previous session if a holiday)
+- 2027-02-01 (in 52 days): Union Budget 2027-28 (expected date) - expected
+- 2027-02-05 (in 56 days): RBI MPC policy decision (meeting 3-5 Feb)
+- Dates not announced yet: Assembly elections in Uttar Pradesh / Punjab / Uttarakhand / Goa / Manipur (dates not announced)
+
+## What to buy and when to sell
+
+### NYKAA (Consumer Services) - base breakout, triggering now - NOT SIZED
+- Why: Outperforming 84% of stocks over the past year; chart shows breaking out of a base (triggering now); business strength: ROCE 17%, cash flow 3.2x profit, debt/equity 0.9; quality score 100/100.
+- Entry: Rs 370.10 - buy near this price (confirm at the open)
+- Size: not sized | position Rs - | risk Rs -
+- Stop loss: Rs 349.30 (-5.6%)
+- Targets: T1 Rs 390.90 (+5.6%) | T2 Rs 411.70 (+11.2%) | T3 Rs 432.50 (+16.9%)
+- Odds: Win chance 30% cautious (no further trend assumed), 50% if its past trend repeats (trade replayed 3,000 times) | reach T1 45% / T2 21% / T3 9% | stopped out 80% | expected -0.19R | bad case -1.1R
+- When to sell: Exit everything if it closes at/below the stop (Rs 349.30); a gap below fills at the open. Otherwise trail the stop at 3.0 x ATR below the highest close (raise it after each close, never lower it). Time exit: close of session 30 (about 2027-01-27).
+- Event risk: MEDIUM: F&O monthly expiry (last Tuesday; previous session if a holiday) on 2026-12-29 (in 18 days)
+
+### HONASA (Fast Moving Consumer Goods) - cup with handle, about to trigger - NOT SIZED
+- Why: Outperforming 95% of stocks over the past year; chart shows a cup-with-handle base (about to trigger); business strength: ROCE 19%, cash flow 0.7x profit, debt/equity 0.1; quality score 100/100.
+- Entry: Rs 561.60 - buy only on a move above this price (strong close on volume)
+- Size: not sized | position Rs - | risk Rs -
+- Stop loss: Rs 527.75 (-6.0%)
+- Targets: T1 Rs 595.45 (+6.0%) | T2 Rs 629.30 (+12.1%) | T3 Rs 663.15 (+18.1%)
+- Odds: Win chance 28% cautious (no further trend assumed), 42% if its past trend repeats (trade replayed 3,000 times) | reach T1 46% / T2 26% / T3 14% | stopped out 83% | expected -0.21R | bad case -1.1R
+- When to sell: Exit everything if it closes at/below the stop (Rs 527.75); a gap below fills at the open. Otherwise trail the stop at 3.0 x ATR below the highest close (raise it after each close, never lower it). Time exit: close of session 30 (about 2027-01-27).
+- Event risk: MEDIUM: F&O monthly expiry (last Tuesday; previous session if a holiday) on 2026-12-29 (in 18 days)
+
+### ACE (Capital Goods) - high tight flag, about to trigger - NOT SIZED
+- Why: Outperforming 88% of stocks over the past year; chart shows a pause after a sharp run-up (about to trigger); business strength: ROCE 32%, cash flow 1.0x profit, debt/equity 0.1; quality score 100/100.
+- Entry: Rs 1369.40 - buy only on a move above this price (strong close on volume)
+- Size: not sized | position Rs - | risk Rs -
+- Stop loss: Rs 1277.75 (-6.7%)
+- Targets: T1 Rs 1461.05 (+6.7%) | T2 Rs 1552.70 (+13.4%) | T3 Rs 1644.35 (+20.1%)
+- Odds: Win chance 32% cautious (no further trend assumed), 32% if its past trend repeats (trade replayed 3,000 times) | reach T1 48% / T2 24% / T3 11% | stopped out 85% | expected -0.16R | bad case -1.1R
+- When to sell: Exit everything if it closes at/below the stop (Rs 1277.75); a gap below fills at the open. Otherwise trail the stop at 3.0 x ATR below the highest close (raise it after each close, never lower it). Time exit: close of session 30 (about 2027-01-27).
+- Event risk: MEDIUM: F&O monthly expiry (last Tuesday; previous session if a holiday) on 2026-12-29 (in 18 days)
+
+### VIJAYA (Healthcare) - double bottom, about to trigger - NOT SIZED
+- Why: Outperforming 89% of stocks over the past year; chart shows a double-bottom base (about to trigger); business strength: ROCE 20%, cash flow 1.6x profit, debt/equity 0.5; quality score 100/100.
+- Entry: Rs 1595.20 - buy only on a move above this price (strong close on volume)
+- Size: not sized | position Rs - | risk Rs -
+- Stop loss: Rs 1451.45 (-9.0%)
+- Targets: T1 Rs 1738.95 (+9.0%) | T2 Rs 1882.70 (+18.0%) | T3 Rs 2026.45 (+27.0%)
+- Odds: Win chance 36% cautious (no further trend assumed), 44% if its past trend repeats (trade replayed 3,000 times) | reach T1 46% / T2 20% / T3 7% | stopped out 76% | expected -0.15R | bad case -1.1R
+- When to sell: Exit everything if it closes at/below the stop (Rs 1451.45); a gap below fills at the open. Otherwise trail the stop at 3.0 x ATR below the highest close (raise it after each close, never lower it). Time exit: close of session 30 (about 2027-01-27).
+- Event risk: MEDIUM: F&O monthly expiry (last Tuesday; previous session if a holiday) on 2026-12-29 (in 18 days)
+
+### IGIL (Services) - pullback, about to trigger - NOT SIZED
+- Why: Outperforming 96% of stocks over the past year; chart shows a dip to its moving average inside an uptrend (about to trigger); business strength: ROCE 69%, cash flow 0.9x profit, debt/equity 0.1; quality score 100/100.
+- Entry: Rs 491.40 - buy only on a move above this price (strong close on volume)
+- Size: not sized | position Rs - | risk Rs -
+- Stop loss: Rs 450.95 (-8.2%)
+- Targets: T1 Rs 531.85 (+8.2%) | T2 Rs 572.30 (+16.5%) | T3 Rs 612.75 (+24.7%)
+- Odds: Win chance 32% cautious (no further trend assumed), 33% if its past trend repeats (trade replayed 3,000 times) | reach T1 47% / T2 26% / T3 12% | stopped out 72% | expected -0.10R | bad case -1.1R
+- When to sell: Exit everything if it closes at/below the stop (Rs 450.95); a gap below fills at the open. Otherwise trail the stop at 3.0 x ATR below the highest close (raise it after each close, never lower it). Time exit: close of session 30 (about 2027-01-27).
+- Event risk: MEDIUM: F&O monthly expiry (last Tuesday; previous session if a holiday) on 2026-12-29 (in 18 days)
+
+### NAVINFLUOR (Chemicals) - cup with handle, triggering now - NOT SIZED
+- Why: Outperforming 97% of stocks over the past year; chart shows a cup-with-handle base (triggering now); business strength: ROCE 21%, cash flow 1.3x profit, debt/equity 0.3; quality score 100/100.
+- Entry: Rs 11450.00 - buy near this price (confirm at the open)
+- Size: not sized | position Rs - | risk Rs -
+- Stop loss: Rs 10585.05 (-7.6%)
+- Targets: T1 Rs 12314.95 (+7.6%) | T2 Rs 13179.90 (+15.1%) | T3 Rs 14044.85 (+22.7%)
+- Odds: Win chance 32% cautious (no further trend assumed), 53% if its past trend repeats (trade replayed 3,000 times) | reach T1 41% / T2 17% / T3 6% | stopped out 83% | expected -0.18R | bad case -1.1R
+- History: On this stock this pattern worked 0% of 3 past times (average -0.63R).
+- When to sell: Exit everything if it closes at/below the stop (Rs 10585.05); a gap below fills at the open. Otherwise trail the stop at 3.0 x ATR below the highest close (raise it after each close, never lower it). Time exit: close of session 30 (about 2027-01-27).
+- Event risk: MEDIUM: F&O monthly expiry (last Tuesday; previous session if a holiday) on 2026-12-29 (in 18 days)
+
+### COFORGE (Information Technology) - pullback, triggering now - NOT SIZED
+- Why: Outperforming 85% of stocks over the past year; chart shows a dip to its moving average inside an uptrend (triggering now); business strength: ROCE 24%, cash flow 1.0x profit, debt/equity 0.3; quality score 100/100.
+- Entry: Rs 2235.00 - buy near this price (confirm at the open)
+- Size: not sized | position Rs - | risk Rs -
+- Stop loss: Rs 2047.65 (-8.4%)
+- Targets: T1 Rs 2422.35 (+8.4%) | T2 Rs 2609.70 (+16.8%) | T3 Rs 2797.05 (+25.1%)
+- Odds: Win chance 36% cautious (no further trend assumed), 42% if its past trend repeats (trade replayed 3,000 times) | reach T1 46% / T2 19% / T3 7% | stopped out 69% | expected -0.10R | bad case -1.1R
+- When to sell: Exit everything if it closes at/below the stop (Rs 2047.65); a gap below fills at the open. Otherwise trail the stop at 3.0 x ATR below the highest close (raise it after each close, never lower it). Time exit: close of session 30 (about 2027-01-27).
+- Event risk: MEDIUM: F&O monthly expiry (last Tuesday; previous session if a holiday) on 2026-12-29 (in 18 days)
+
+### RUBICON (Healthcare) - cup with handle, about to trigger - NOT SIZED
+- Why: Outperforming 98% of stocks over the past year; chart shows a cup-with-handle base (about to trigger); business strength: ROCE 28%, cash flow 0.8x profit, debt/equity 0.3; quality score 100/100.
+- Entry: Rs 2033.35 - buy only on a move above this price (strong close on volume)
+- Size: not sized | position Rs - | risk Rs -
+- Stop loss: Rs 1883.45 (-7.4%)
+- Targets: T1 Rs 2183.25 (+7.4%) | T2 Rs 2333.15 (+14.7%) | T3 Rs 2483.05 (+22.1%)
+- Odds: Win chance 29% cautious (no further trend assumed), 58% if its past trend repeats (trade replayed 3,000 times) | reach T1 44% / T2 25% / T3 14% | stopped out 88% | expected -0.11R | bad case -1.1R
+- When to sell: Exit everything if it closes at/below the stop (Rs 1883.45); a gap below fills at the open. Otherwise trail the stop at 3.0 x ATR below the highest close (raise it after each close, never lower it). Time exit: close of session 30 (about 2027-01-27).
+- Event risk: MEDIUM: F&O monthly expiry (last Tuesday; previous session if a holiday) on 2026-12-29 (in 18 days)
+
+### KALYANKJIL (Consumer Durables) - cup with handle, about to trigger - NOT SIZED
+- Why: Outperforming 93% of stocks over the past year; chart shows a cup-with-handle base (about to trigger); business strength: ROCE 21%, cash flow 1.0x profit, debt/equity 0.9; quality score 100/100.
+- Entry: Rs 730.10 - buy only on a move above this price (strong close on volume)
+- Size: not sized | position Rs - | risk Rs -
+- Stop loss: Rs 661.45 (-9.4%)
+- Targets: T1 Rs 798.75 (+9.4%) | T2 Rs 867.40 (+18.8%) | T3 Rs 936.05 (+28.2%)
+- Odds: Win chance 34% cautious (no further trend assumed), 36% if its past trend repeats (trade replayed 3,000 times) | reach T1 42% / T2 22% / T3 12% | stopped out 79% | expected +0.03R | bad case -1.1R
+- When to sell: Exit everything if it closes at/below the stop (Rs 661.45); a gap below fills at the open. Otherwise trail the stop at 3.0 x ATR below the highest close (raise it after each close, never lower it). Time exit: close of session 30 (about 2027-01-27).
+- Event risk: MEDIUM: F&O monthly expiry (last Tuesday; previous session if a holiday) on 2026-12-29 (in 18 days)
+
+### MCX (Financial Services) - base breakout, about to trigger - NOT SIZED
+- Why: Outperforming 96% of stocks over the past year; chart shows breaking out of a base (about to trigger); business strength: ROCE 71%, cash flow 2.3x profit, debt/equity 0.0; quality score 100/100.
+- Entry: Rs 4183.10 - buy only on a move above this price (strong close on volume)
+- Size: not sized | position Rs - | risk Rs -
+- Stop loss: Rs 3836.20 (-8.3%)
+- Targets: T1 Rs 4530.00 (+8.3%) | T2 Rs 4876.90 (+16.6%) | T3 Rs 5223.80 (+24.9%)
+- Odds: Win chance 33% cautious (no further trend assumed), 50% if its past trend repeats (trade replayed 3,000 times) | reach T1 44% / T2 19% / T3 7% | stopped out 82% | expected -0.14R | bad case -1.1R
+- History: On this stock this pattern worked 0% of 3 past times (average -0.64R).
+- When to sell: Exit everything if it closes at/below the stop (Rs 3836.20); a gap below fills at the open. Otherwise trail the stop at 3.0 x ATR below the highest close (raise it after each close, never lower it). Time exit: close of session 30 (about 2027-01-27).
+- Event risk: MEDIUM: F&O monthly expiry (last Tuesday; previous session if a holiday) on 2026-12-29 (in 18 days)
+
+## Your holdings (exit policy: trail)
+No open positions.
+
+## What this run did
+- universe: skipped (0s)
+- holidays: FAILED (exit code 1) (0s)
+- regime: ok (0s)
+- scan: ok (2s)
+- freshness: ok (0s)
+- track update: skipped (0s)
+- fundamentals fetch: ok (1001s)
+- fundamentals: ok (0s)
+- fundamentals status: ok (0s)
+- results dates: FAILED (exit code 1) (0s)
+- patterns: ok (1s)
+- shortlist: ok (0s)
+- time machine: ok (4s)
+- news: ok (7s)
+- deals: ok (0s)
+- insider check: ok (0s)
+- delivery: ok (4s)
+- funds: ok (0s)
+- risk plan: ok (0s)
+- track log: ok (0s)
+- monitor: skipped (0s)
+- alerts: skipped (0s)
+- live check: skipped (0s)
+
+## Your stock list at a glance
+Nothing to buy right now.
+
+## Read this
+- Research support, not investment advice. You decide and carry the risk.
+- Check the Rules status line above: rules count as proven only after `swing.py backtest validate` passes on real data. Targets are reference levels, the tested exit is a trailing stop.
+- Data comes from unofficial feeds (Yahoo Finance, NSE, Google News): check anything that looks wrong.
+- Stops do not protect against overnight gaps. Check circuit limits and ASM/GSM status on NSE before ordering.
+- Win chance comes from replaying the trade thousands of times on the stock's own past moves with its past trend removed: it is odds, not a promise, and assumes you are filled at the entry price.
+- Event dates marked expected or pending (Union Budget, elections) are not officially confirmed: check them. F&O expiry is computed from the NSE rule.
+- Nothing here places orders.

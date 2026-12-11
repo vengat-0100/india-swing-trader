@@ -1,0 +1,55 @@
+{
+  "tool": "get_top_by_volume",
+  "arguments": {
+    "date": "2026-12-10",
+    "n": 5
+  },
+  "reply": {
+    "date": "2026-12-10",
+    "requested_date": "2026-12-10",
+    "sort_by": "volume",
+    "count": 5,
+    "stocks": [
+      {
+        "close": 27.9,
+        "series": "EQ",
+        "pct_change": 10.45,
+        "volume": 382690623,
+        "symbol": "TRIDENT",
+        "traded_value": 10612775642.44
+      },
+      {
+        "close": 15.03,
+        "series": "EQ",
+        "pct_change": -2.97,
+        "volume": 319954295,
+        "symbol": "PCJEWELLER",
+        "traded_value": 4811875782.88
+      },
+      {
+        "close": 33.81,
+        "series": "EQ",
+        "pct_change": -0.47,
+        "volume": 227114582,
+        "symbol": "OLAELEC",
+        "traded_value": 7812974706.85
+      },
+      {
+        "close": 11.81,
+        "series": "EQ",
+        "pct_change": -0.08,
+        "volume": 215152638,
+        "symbol": "IDEA",
+        "traded_value": 2529914038.96
+      },
+      {
+        "close": 158.74,
+        "series": "EQ",
+        "pct_change": -2.16,
+        "volume": 125466628,
+        "symbol": "SAIL",
+        "traded_value": 19617388361.14
+      }
+    ]
+  }
+}

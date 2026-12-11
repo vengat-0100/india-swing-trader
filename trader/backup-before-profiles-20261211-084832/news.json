@@ -1,0 +1,785 @@
+{
+  "generated": "2026-12-11T00:21:16+05:30",
+  "results": {
+    "NYKAA": {
+      "summary": {
+        "headlines": 8,
+        "risk_flagged": 0,
+        "positive": 0
+      },
+      "flagged": [],
+      "headlines": [
+        {
+          "title": "NSE Controls 91% of Stock Trading: Why Can't BSE Break Its Dominance? - Trade Brains",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQekZreU1iWWxOYmUxTE1zWEVtbDh4WG84NlZjdXdzOEtCMzNXWi1ZWllmU3F4RkhWZkZkcHJjZV9OaGlZcUQ5NEd0cW56dTI4dHNmOFZ3Q0VrOVFVWXlINzlNYnE2WE9FNUM5UjEtc0dqeWN2a2JZdG53cjBPanMxTWFrMkZXMnZ1WWFNVlh6WHl2bmVqNVBIakh5NS1PVkxtTFpZdktCMW4?oc=5",
+          "date": "2026-12-10",
+          "source": "Trade Brains",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "FSN E-Commerce Ventures - Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOSFRlYnlWaHROUlMwQkoySGxCNTRnUUpHN05UVjROX09neWlHMEdWT2syVi02M0YxZndhMkVTcWxVVWJvRUN0WVZGZmd2ODZPa05CSWZvdy1JbkF5azVYbTktUkpCcmtyLUFxUWg0X3puek5WeXZCRWZkUDJfVHpTcVY1UmVuLTZSbkkyZ3dYeXd6MjhkWGhGaWF1LW44ZXUwdXlpTUZad2VydE9NMVE1UllNeG1pMERlZlBFNTdwYmotZDdJTkhDdU9YVmVMYmpmcFE2Mmt4R1NSOG1FRDNOWVB1a2d6cWlZSWlQUFh0UW5PbzlqNHdpdlV0X2dsTnZPVk9XTms2dFA0elNGcU5RYjljMjc3N3JRcWc?oc=5",
+          "date": "2026-12-09",
+          "source": "The Economic Times",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "FSN E-Commerce Ventures (NSE:NYKAA) December 2026 ESOP Share Allotment Explained - Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMmpyTDNTMG5kVGxNYlRGOTh1dGE1Vl9WcThKaU9OMEF2VDFQQ1JwUVRLQXZsUnRIRE9fSzVOMERhQWxGZ0ZDVkVUbHRIdjZSd0ZyNUhhc2VSU2MyVVhwSVJzMENRZDB3WVdqM2RPbVY3ZkNhY1NlUVdZTTZBXzRLenBpQW9DdlJzemlUR2YzcnFnREhSQkZjLVJsTFlGNHJJSGNiMEVmckZRTEZVQ3lnVkxkZ08zanFVTTQ0NzdZU3Y2dw?oc=5",
+          "date": "2026-12-09",
+          "source": "Kalkine Media",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Nykaa ESOP Allotment Dec 2026: 2,57,700 Shares Issued - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3lqVVFuOFdocUVVaEFaSGIwdGhCOHVvLThhMmgtUUMwYUxkNi14TnQ0WTdIbm5fMGFlRHRzMVhVLVMzanR5b1V3LUVhSzE1VDlUY2JXQklLbXNiMHl1UmVkX1ZzRjZMaFNTemFuLUp6NGhOMWE0dEpsb2hOZkNpTmx2a3d0YmYzckVXbnM4T3BrdmRxc21RVkFFMjNRTkUtMUZXcTBSRHU0TGVVRXV6aDJjT0xkRHdBZUNv?oc=5",
+          "date": "2026-12-09",
+          "source": "Kalkine India",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "NYKAA 52 Week High Streak: Consecutive High Analysis - Univest",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa3VSNjJQcTVhN3VhTkN5eDFrb0wzWEdhTFBURzlkaFFGRWpRajNsTG1GbVZDUXRXVXpLR0NYdDJCVV80cWwwYlIyYUJ2cEFJazI1dGxuazhHTTBPclNraWtnTnB6ZU03OFNwTUVmdHJvcUwwZGdJaWZEMjh1VjByTnNES1h4VU8ycS04aW5fcURkZHZMMmhV?oc=5",
+          "date": "2026-12-09",
+          "source": "Univest",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "FSN E-Commerce Ventures (NSE:NYKAA) Announces Allocation of 2,57,700 Shares via December 2026 ESOP - Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONVd1RnJSUDlobkx0SUlsZXEwTHhybE10YjBzT2JvNGZxeG9JX0JQMEpvNHBOcWgxcnNFRl9hYXR4YmRqVHFOREp2NEZnbHpJREhsaml6QVFid1A4QXROMFFrb1NSMHVpaWpUMHVDa2tPZnpZWUxzMU1tbU1NTVd3UmNsUFhvWEk3TEdqbmwtVmNwbUU0bFZSb29PUk5IT3ZUNDhsTDdoQ2RDZnAtcXMxbnFfeXVVLUtWQkFDS3pvOE1HaXZuLTdEbEVaR2c3d1dCTmNkUzBDOA?oc=5",
+          "date": "2026-12-09",
+          "source": "Kalkine Media",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Nykaa Share Price Update: FSN E-Commerce Ventures Gains - Univest",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR1lEQk05ZzVnMWFmY1pmdTRxLXhKY05IR2FuSGYzdVU0dHlLWmRodHpWeVREYUxvR1UtVzVBUDF3TnkyT3psLWtfMlpxRlhUSlBqZkpyRTdVblE2MEI2UDNHQ1ZncDlIbXBGNmVtLTBsck04UTlzaW5Ic3Ita1llSklnYXoyaE1BT1lTLQ?oc=5",
+          "date": "2026-12-07",
+          "source": "Univest",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Best Retail Stocks in India 2027: DMart, Trent, Nykaa and 6 More - Univest",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XdUpSN2Y0S05mQnJjb0NqT2VoZ1hiamd6Z09wVWVhV08zbmJvQmJKNmx0RmRzU0ZuUENlMU1vRHcwYzZSZnNaVmRDUU03QzcyX2VSQkRnYVF3YVlZSjk5LTlB?oc=5",
+          "date": "2026-12-04",
+          "source": "Univest",
+          "risk_words": [],
+          "good_words": []
+        }
+      ]
+    },
+    "HONASA": {
+      "summary": {
+        "headlines": 9,
+        "risk_flagged": 0,
+        "positive": 0
+      },
+      "flagged": [],
+      "headlines": [
+        {
+          "title": "AUGMONT ENTERPRISES LTD Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pOGJlSExaX3FzWnFkQURKdGFqUmRmalIwbE9SZUFTWlpUQS1IT2hXV1RPQ2xXbHJTNVB0c1lRU0tBZmJCUlBxV0Q5TnlaUUtxSWpvUmR3RnBROFBXYmh0MDB0Y3E3eTZaTUlCWm95Yw?oc=5",
+          "date": "2026-12-10",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Q-Line Biotech Ltd Share Price Today,, QLINE Share Price NSE, BSE - Business Today",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd21jbGVQTEJfakhmNFVQMUdWenVoS1R4NE5wSjFpVmRWVHNrdkFBaTIwRVB4SFJ2a0M4ZUFoUW1fdW5wUTFsUFFhSy01UHRCeGNJejNLQ2d6Q3BOMHpWeDhodERuTHluSHZmWjh3eGV3eFA0SDJndUk1bTVjdE9ibkplQzdIZw?oc=5",
+          "date": "2026-12-09",
+          "source": "Business Today",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Augmont Enterprises Ltd (AUGMONT) Share Price - Business Today",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYkNrUmFTU0pEbE1VWHFBSFJSX0k3TXpBVVYzRGtzaVlqclFEMVNEbExyWG1MUDdaWEZRVzhJYmZlWk4tank5dUJTcTVoM2ZTQ2p3OUhpV1lzMEotM0V5NUNVMktWUkM5M3JXb2t2OGdIZ2tMU2M5dHJ6NUtta0ZHWmdram1pbnJQdlhoQkdSNA?oc=5",
+          "date": "2026-12-09",
+          "source": "Business Today",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "PREMIER ENERGIES LIMITED Share Price - Live NSE: PREMIERENE Stock Price & Chart - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wMEhEdEZyYnNudkhHWGlURnVDbHVkWFJzUi1Fem5neTZEajV4bXlDTU13N19IbmxoVDR0X3FOb3lhd3k3VmpNNkhHQmdzaEttaU9LQ3k0ejNEc2k5YmpIZGo1THRjWkRJZV9EUE51S1c?oc=5",
+          "date": "2026-12-08",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Adhata Global Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wd0VDZGgxMExDT2FwYUg4czl2T3N3QmJ5S0FTWTloNTFITDVaQXVEZkdvZ0xfaFh2YVoyU2Z3R0xPcHVESm9pV0tsZ2RNWEtqbmtYTjY4Vmk4RldiV2ZPZmtuME9CZXdoaVVUaTJpTHVYX2tsanc?oc=5",
+          "date": "2026-12-08",
+          "source": "NDTV Profit",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Honasa Consumer Ltd. Share Price Today Near 52-Week High - Univest",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM0VnTnloeGpCXzNPWnNsWVJBc2Y3NnBiWXlfcW40M0JXbHVseE9tUmZHVU1IZFktRDFLOEVZMjNMeVBLTFQ1YnI5UkxMVzhKVFFHT0xSc09RTDJQSVNwM1RqQnprTkx5aUV1YmEyNlFnVUxIaG04X0RIRXpjQzRObkVudDkzcWdkczBXMQ?oc=5",
+          "date": "2026-12-04",
+          "source": "Univest",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Honasa Consumer Growth Recovery and Profitability - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOXRNWTl3RHVqLUY1R2RpZVhjTFBzRTU2cEJiWjA3b0pHbUJBUXhwdnhabHQyeDJEeFQwQlRtcmE0UEZ0NnhlOVR3dFRqOEY5RTdIZnZWYjBaOWxUM3NBdDVjeWRvdnZ1eEc5cmtTY2VYUVFXR2p4aWI0NDRwTm5QTmZFQW42dGpZemdCa05oNTN5d2t3RG5SRUxkcDF6YVpINl9ZNnVib3pYUDlPendxcHlhWllBMWtrLWEyYm91cEF6NEE0anZFdm1lMXBJZXhuMEtKTG56cllUSXlB?oc=5",
+          "date": "2026-12-04",
+          "source": "Kalkine India",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "C K K RETAIL MART LIMITED Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwd0VNYnIxbWkzcHhvQkNScko3LVR6UGFCcVNaYm9IbVcyOXBiMkp1bkxCa18xU0w5LVp3R2dJa1NOLU5sRVU5SHFWMGhXblhqR2hzZ1NqNHlhcnoza0xPUXlCNkpGWURxMktBMGNBSEhUdw?oc=5",
+          "date": "2026-12-04",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "PHOENIX OVERSEAS LIMITED Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GcUJkVzBYS2VmT0JiMEFSQW0xZHFiYmExU0V6T3NZYWI0ZlctRFdYT2hiaVk0RXc3ajVjSWFCdFBMMmRfd0JZdHE5Wk1nQWFrckVVVjJtQ2NFTnFRSHpWcTBob01SbDNsV3RDempMcWI?oc=5",
+          "date": "2026-12-04",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        }
+      ]
+    },
+    "ACE": {
+      "summary": {
+        "headlines": 6,
+        "risk_flagged": 0,
+        "positive": 0
+      },
+      "flagged": [],
+      "headlines": [
+        {
+          "title": "ACE Ltd to host Lunate Capital analyst meet on December 15, 2026 - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkdfZnhwN09aQjI0RllZdUtYMEl0UFM1Y0pyS01KVHhoOV9YUHJ6UTVET1RmSVl2ZkhoY0Z6Mm1KdWhJVU9udnU5ZmctSkdaVGtNb3FCcHA5R1hWUWtzOXl4OVNkQ3F5NVIwdHVCeGd1Y1lxU24xOHpCTkZReHNYcExHWV9SS1lJYnBvTGU3TGlvSGRIaWRYal80NkRRTlhqd09HbFJ2eVhMR1ZLWHBLR0JpTTE?oc=5",
+          "date": "2026-12-10",
+          "source": "scanx.trade",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Action Construction Equipment (NSE:ACE): What Is the Analyst Meet Scheduled for 15 December 2026? - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUTU2WnpEWWUyV25uTTZiV1dyR25IRjFWM3F5bTVGV1N6cXhDdkxnQWdVaUN6STl3RjI4TXd0bEx5bDRiaWNqeUlkc1Z1VE43YV9QRHpBTDlMd2xaaURXT0l2a0xTMGI2SUltVmFxTUJIaTlMZ1U2M0J5VG92cE93a2tOaTJyY1RpbmZNbkc2LWRVZEJMZ3AwUHRiaGRVMmx5RGxiOV9sbEcwbGR5TWtOVzkyTlVuMUQ3bXdPdXRFamhxNGgtNkZ4UnR1bWRxeGlUVFc5cWJKZw?oc=5",
+          "date": "2026-12-10",
+          "source": "Kalkine India",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Action Construction Equipment (NSE:ACE) Announces Analyst Meeting with Lunate Capital on 15 December 2026 - Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR05uazQ0N1N4YWgwSXIxOGs4cU0wanRRYXV3RUJmUkl3SlRIc2dUSWdnRHBoUWl5dUV3b2lrc1NVdjVEbU9UVzFIRHQzZUxBakVkZUJkY0lNX28wdVAwaHJhYTR6Y1BUYnVMbHdaaXptU1J2WERoazdvZlFpNC1HbmpTR3g4SmFFTHFYc0JoeE4yY0dvME83M2hHNXVmS3k4WkV5M2hERmhGYUxnY1RsSGViM1VkOG5na1pVc0NQNWJTVmIwRERVYm5aRERSWk1IVm13OEVKLWpWaEtNRDJFMGZtUQ?oc=5",
+          "date": "2026-12-10",
+          "source": "Kalkine Media",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Milestone Gears IPO Day 3: Subscription Status, Timeline & Key Issue Details - Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOMzIxbHlsNGhZNmVXeFhLdlhpclpMWVI1emw1Rk0ybHhpSlFxV21WZFMxbWV6cEx2aHEzR2VMMVAyMVFuVjhsYXlWYUVQUDlxQlFyajI0ajR5UWg2aHZJV1g2MmtsMEEwRHBkUlRSWTZqa1hvUzJGb2JVelE3NTVrZXY2SXUxTHBIRmNrcHZHQjhwbS0tS2VVcXZwNHk2WHFEbUh2eEVpMzU3WkRjY19qV1BndldwZ0czV1hlQ256bkoyb0NQcTFTQlMxdjh5Q3RCXzlhcTA5el9xb2cxN3FtOS03a09TMUVLSWtqV095eXluNHNVczVubjAzd3BpVjF6TmFqSXRMSlR1VUNEdGdBZkFLOU0tXzJ3VFJxZFlSeHI0U1VsaHkzMU90Zzg3MHBjbFdpT2hDY043NjRDaFdwaUwzb3JTQ3VPTU5EZGE1NA?oc=5",
+          "date": "2026-12-10",
+          "source": "Dailyhunt",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Milestone Gears IPO subscribed 50% so far on Day 3: Check allotment date and steps - Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNb1JLWkhrc0hTam1aZUpBTEhvV0pJeXMxZThNQVlBZndvd1lpS0FIVkVyQXdfTW0tejVTQTI5OG4wb3dQRTVKTVRFSThOb3pXQ3BXbzlNQlEza1M1WHFOV0JMOG1yWU8xMEMtVVBNNU9vSUNLZC0wVU1ZeVVRVGdqVzBVZWZnTjVCVFpLbkxuR0F0M01MbGNVVmdjSEdwMjZxZWw5bUlBV3ZzclVCTkdzLVdJT1hIUE8zcmhfa1ByTlZYamlwSXRDTmpBeTJYU0pOcXBiSGdBMnd2ZkUwTWJRZXBZMjhyNTIyYWd5VlJjeDdrTDlWWkN0V1FteV9MZ3JHVFN1NFh4U25NelAxYklQVGlXOV9Ceno5UC1FSFpEWnVQUTUwQlZPZDNRLWxnNE9STGVtUmtBcDRZazZHNW5mQWk5SXZTeUNJN2Nnb2tyMGRBNWFaN2ww?oc=5",
+          "date": "2026-12-10",
+          "source": "Dailyhunt",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "BEML Share Price Today - BEML on NSE/BSE - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tODNkTDJvZkt4YWdWTUxLTzN3MVE3ZXlENENsLVYwU1dMOVNaSlpzdDhvUk5xX0wyLWctOUFqdzV3NmxtbF9GX2ltMGE?oc=5",
+          "date": "2026-12-09",
+          "source": "scanx.trade",
+          "risk_words": [],
+          "good_words": []
+        }
+      ]
+    },
+    "VIJAYA": {
+      "summary": {
+        "headlines": 3,
+        "risk_flagged": 0,
+        "positive": 0
+      },
+      "flagged": [],
+      "headlines": [
+        {
+          "title": "Vijaya Diagnostic Centre NSE:VIJAYA RTA Address Change - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT3JzRm9IV2VsS3RjVm1GUDJuY2RIYTl5N0E1WmczU09NNzBEY1BETi1nZmphLWFoMFAxVHFsNTJWb2ZrN3dmanFKcFpfN245cUFLNm1yOThNSmhHblU0d1ZYZTBQclhYRjg0MnE5eU9LUmRjZk9hc3J1dkJHTW56S0ltUjdoWm1SMFlEcmFEcmdGc2VtSkxKa3AyQmhFX3otalExZUVBUkhqUlgzeUx0bEpLd1dJaWF0TUgycEtzVkdjOXFsemlQRHZRY0VXSHM?oc=5",
+          "date": "2026-12-08",
+          "source": "Kalkine India",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "S.J.S. Enterprises (NSE:SJS) to Host Institutional Investor Meetings on December 15, 2026 - Kalkine Media",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRVZOenRZNjNpV3RYYUNmZE4zMW1fWG1ZWm1SZTU0X1N0RElxRHY1LWFxQTJTOEdMS1JQamsxXzBBUDR6R0g5VHljN1gwYjlzUVlDRkRxcWlfNVBmdmJFNzJ1b1lnSVhxdExhODkyNExoQXozdGswTXd3c08zdEltUmVCRWJXYVduQTA5QktpcDFmb3EtcWJhV214SnoyZjAwekh2bzIxUVRTNDNaLVhvM1IyQjFoZDdEUzRKeGZVai1SWjR5SEc4OQ?oc=5",
+          "date": "2026-12-08",
+          "source": "Kalkine Media",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Vijaya Diagnostic Centre announces change in corporate office address of registrar and share transfer agent - Business Upturn",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSVVXRjdPbXFBNERVM1NvZktxTWVHTmpOaDVGbEhyMUhqbHpKRGUwcTYtbUhfSS1TQ3NmazQwNFhGWGxTVno0VHhqWUtGU3lhc19nM0lDMFNlcUV3VXZDeFBod3IwejY1RTBRQTlvalZ6WlRoRHdZTTRJQ2I1TGZXVl9lRHU3RG9jNEZCWDY4eDFCeU80ZE9yaFBoSjgzeTg2eHdIdUJaOEhNYXdzVy1haVZTa1BtUk55QUkyVU5VLVFXVGZZMDVkN1pFbmEzRGpHQllYeGlpMHdXNEVn?oc=5",
+          "date": "2026-12-08",
+          "source": "Business Upturn",
+          "risk_words": [],
+          "good_words": []
+        }
+      ]
+    },
+    "IGIL": {
+      "summary": {
+        "headlines": 10,
+        "risk_flagged": 0,
+        "positive": 0
+      },
+      "flagged": [],
+      "headlines": [
+        {
+          "title": "STEAMHOUSE INDIA LIMITED Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqTG5wMHlBQktyU2h3NUhBME12RG9WWmRPV1h4d0lNdTdlWHVaVHdTT3JjMjVFVDRLWURJMWU5T1RKbzFFaEY2U21kYWxjWnVMTDlFSVU2a0JqZlh6NHh5SXJJSWlpb194R3NUb2taS2s?oc=5",
+          "date": "2026-12-10",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "RENTOMOJO LIMITED Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xbVU0Mlp2MnRtQk94ajRRaXNLSmMwTGdJdUU3N2h0dngtdlZ1enAtcjNDSUgzVnZKcFNfT214TXJuMGJBODZPZW90MjFqOERfUWVSdkVVTXdvOVh4TGlNZFMyQnVrbG8?oc=5",
+          "date": "2026-12-10",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "RAYS OF BELIEF LIMITED Share Price - Live NSE: MOMSBELIEF Stock Price & Chart - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lMjNwVm1feGJLWEdRbUs3cEZBODVBd0RHWmF2QXY2WUliWmFaMUI2c0hZdzM5YzM3V0JRamNIYWd6UnJPLVBoQXppSVFyZWY3Nlh5MDdxRURsVm9Cbk50RWdPSnJyU1E5ckVmbHZR?oc=5",
+          "date": "2026-12-10",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "HORIZON INDUSTRIAL PRKS L Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhQWdmVVpteGNORktsYW5xSnlKZWdyeklCckdteURQbWlDbmF6WkhkZ1RQS1JYYWt5bG0yZkVBOXVwa1JPT3lnNldzNjV4c1o0NTdpTlVyRlhKZTNHcUpadncwdm15eGNCMzRKdFppQ3hTdw?oc=5",
+          "date": "2026-12-10",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "LEAP INDIA LIMITED Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXUzBDbHlYWm5Hb2h4dGVRaEpYME5Ib1RGVjB4XzV3bkhiYkpRbk9MQ1E2TktlaHNkNEpleWdTcEUySWp1bGc3cm5QMWw2elJvekhRUEgweG5mVVRzTHB0YWpFQ3dVcUpW?oc=5",
+          "date": "2026-12-09",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "SFC ENVIRONMENTAL TECH L Share Price - Live NSE: SFCTECH Stock Price & Chart - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50MThlNEJFTWM1bnQzeWJaZ2dvYXlqUVNueXFsbUM3cHh2S0xnMjVhUms1ZkN4Y1ZUVEJfOWNHbjE4Q0F1aTZmVkdURGhORlVhbE9EWkw2SzNWSWdaRll4N1AxWWhWdG5ZR2RxUUR0bW0?oc=5",
+          "date": "2026-12-09",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "International Gemological Institute Limited – Share Price, Fundamentals & Ratios - Multibagg AI",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaXNrWXlzT3g3X0plcEF5aXV4ZjBvMkFFWUl0bWg0VjBMQklkRnNGY0VHYWdDR1Z1SFI4TlJDVUJwR1FPMnNTeHY4elg2WlZjVm9vQXFUcWUxQjRLY09VRy1YaEJvWTNJRklKVFRydDdFdmVkOEZCb0FWSHJQNGpyYk5wdDQzajhlV3F0emF3?oc=5",
+          "date": "2026-12-07",
+          "source": "Multibagg AI",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "IGL Spirits Ltd Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2Uk1uY19xM1k1a2Y4bEU5UkFDUkN3ZzBzeFFpYU1ONkdIMXlURWFVQmk5dnhOUzlwRFhOMlN3UURmN2JpcEZBOUt0RjlnOEZQYUxrMXRtUmNGeW05N2VnZXFlVzJfNS1sNGs5anBXYzF3cW5zXzVGSDNaRk8?oc=5",
+          "date": "2026-12-05",
+          "source": "NDTV Profit",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "THINKING HATS ENTER SOL L Share Price - Live NSE: THESL Stock Price & Chart - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SUTg5R3pHaWR5djUwTVVTQk9aY19zdDZhS1NrTlZ2aEVOUnJBNkh1aWJnaWphRFdicWREUmJsdDdmbDE1b05WNWVyTXBEQU1NVVhCQkdjcDFwNDA1bFpxeEdPV1JqQnlsdWQxUkxPc1FHZw?oc=5",
+          "date": "2026-12-04",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "ELEVATE CAMPUSES LIMITED Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41OUx1QWVhUEJEbEZtUWpSOXg1LWJpWEtRLVk5M2FQM0VTZTJFbWVkWVA5NlpDTFZqeGNsSGlEcWRkYXNhV0NvTDlvU0gwSXpnVXUtTmxNUDZsSHhMTGdwR1ZFOGVZS0ZPRUpTQm4xVnA?oc=5",
+          "date": "2026-12-04",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        }
+      ]
+    },
+    "NAVINFLUOR": {
+      "summary": {
+        "headlines": 23,
+        "risk_flagged": 0,
+        "positive": 1
+      },
+      "flagged": [],
+      "headlines": [
+        {
+          "title": "PRASOL CHEMICALS LIMITED Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWjdXcXFnZVI5TW53M3RaamM0MGpQVmpFdndtUHZZN1Joa1VQcmhKb2lhcjR1dEV5czRiNjk2MXBsdHFrWk5WQTlCQnFDNDZZTldpYWxDZHQzUXh3MWVOWS14YU1BY2VWWUY5OTU0ODE?oc=5",
+          "date": "2026-12-10",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Federal Bank - Nuvama stock picks! Top 10 small, midcap names to bet on in 2027. See full list - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWUJ6cjI5MmlKZnMyamJTUjNRWjRBZV9EaU1PaXVoV2ZpVzZiT0VfUTRkSUIzendwc1p1UktHaE1SNkxFbnVyQlpOZ1BQbjRNZGpBVVlMY0lVdnJ4aFA2LXJvdHJ6OVFmbFByS2NFTnVYOTgtNlNQRjVNQnZVYWlKTjFKeHlFOEVkeUxlS21pRnJHOTg5QVI5eUQzUDR2SFZzVC0zVkpSMVNWWDhCQmsybFowRDcxY2thODBkNVpNWWRuZGxlSEtBbm8weUlnZUd2VHJKY3JQcHc4bGlmazhaTGZrcGVWaENkRlp4czdtQjNBQm8?oc=5",
+          "date": "2026-12-10",
+          "source": "The Economic Times",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Navin Fluorine Share Price - Live NSE: NAVINFLUOR Stock Price & Chart - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LeExaN3dTUC1OSlNmTnk4WndCcXJoRVVRUU4tMlBwNDJWZEVjZEhEczhESWlHaE1ZVHVrYXhnaXZFc1FCNUl0THRvWjBfZDdYbTJ3dWE2MkRBcnZZOUhISXJrSVA2dHo3bHI4YUtR?oc=5",
+          "date": "2026-12-09",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "ATUL Share Price Today - Atul on NSE/BSE - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sUm1fU1ZWU0hDNTlYbkdlM1J3UzVqQVdaeVRVWVRGQWVmZGJMRGlYUm84TXlud3lLb2szaE5IM2ZSWXdWQW5VdEtCTHM?oc=5",
+          "date": "2026-12-09",
+          "source": "scanx.trade",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "SHANTI INORGANICS LIMITED Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5cU9sMFJDNkZxMW1FdVZndUdPYVpGdTMtelZiZHlJSDBKejRhSUVDNTlBenp4dERkcHpuWUdnSlplSTI0S0RaUWdQLWVoajR6NGRkTGIwQW4xTDB3ZHEwNmUzdFVuVVEtdml1V0FZTDMwdw?oc=5",
+          "date": "2026-12-09",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Vellora Impact Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YcVFYNktVdWZEMUVkaU5HOGI3bE5zdFhMLTdvQ05IeVJZVDR3WEFWYXl1ZEpyQ3JBQUY2dWRTcU1yUk5teDRRbkUwVFN0b3dxaUlDLXZRRW03TVBkOTFUR3E0MXpScUZvMHNFcmYtUGo3UnE3UkNQWllHTQ?oc=5",
+          "date": "2026-12-09",
+          "source": "NDTV Profit",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Navin Fluorine Stock Split: Board To Consider Share Division on 11 December After 191% Five-Year Rally - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUHAyazZVemFjZEhwR0VJYWZ3dmlrVkZFaXRUN21xYVlWU25LSmlIUDRWRDViY0p6a2FhTGU5M0hDNUg5THZBZlQzZ3JHSjJvb3MzblhPdkVxMDNJWVAtMFRJQV94dnpIaXFST3N2bnhVbEpTbVNKbENHQ0FLYlRyOGh6akNfb21mNVo5OTFsYUlCU0xfUkJRUVVMNmZDMk51QUw1dGxZVS1JUGRxdFZSSWtFQTFkQ2RqQi1LOV9ZV1N1QVNYUWgzRWNEOUhpZGJLVUdZWEZ0QmFZWk1waVI4?oc=5",
+          "date": "2026-12-08",
+          "source": "Kotak Neo",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Navin Fluorine board to consider stock split on December 11 - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVzdxZXdxYUJvd3YzT05PaWIxcWN4cFlzTUM0cTI4blVLc3dUQkoxcnI1RE9Id0xwendRaHdmX0xOZy1EMl9YQTJNeE9YREVDa1lMUk5wZjFwUlVtaktNeDFrQUJfMV81czJFUWdOU3ZUeTZSWS1xVS0wbU50SEpHeTlOcjgxYWdIb21xdk5IRnRpS2E1YlNSU1F1NUZidnZFbmk3U3ZlSmJoeHB4aG84V2hMb3VlUy03U0NJR1ZmSWdQd9IBxwFBVV95cUxPekRzMl82VWJIN3Y3T3I4Nl8zYm5nZzlTWFpwWnVoaGlOQTRhU0JvbnVybEVMNjRDVVhRT0tMYXFzemhCb3RLRTZ0b3pxYUxfRVowaFhOSnlSV3pVSEs1THNOQ0wtM0R0dHBoN3VBT1FFanpjQk05bWJWaWJSU0h5VXViOTRIVE1vNEh5RUp4RGtKR0JnakpERmNzZ0JJMzRKcExwODFzUjE4MEdqdjhyRHVZb2lkakpZX1RpRW02Q0dmQzlWR2w0?oc=5",
+          "date": "2026-12-08",
+          "source": "Moneycontrol.com",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Navin Fluorine board to consider stock split on December 11 - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPR1JjY1YxUzN6Q1RmVmd2TWJFbjJ2RXlJNlNTU3dIVUtXZm9SRENvVzV6UFhPcDlhNnNITU5Lek1PQWFVWFJ1eU9tdGdYaXhDZ3loNUswNjNWck5CTTF3YlZ5akJCOEk0RDdfcTZBZ1M0aG91VzVBaXY0QlFpTVlGWTNjZXlRaERMcG5HQWkwSG1LSHlGeWRUUlpfRjd5R3c5ZU56MGVwY05BSDd5NmpYX1I2UEFPcEtLUkVjekNjdw?oc=5",
+          "date": "2026-12-08",
+          "source": "TradingView",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Navin Fluorine Board to Consider Equity Share Split on Dec 11 - scanx.trade",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOG1GbDV2bDdLQUFuak96eEV2UUo2MWt2ZDVxbGVKb211ZmxRejdSWVh4cld6MTl2a3A5R19IV3FoOUVQeWctRVRWQTI3bGVzTmcyWUNMSGE1TTZjd0VlcXBsZ0N3bk1wUVliMlBJLWRmR1FMRUlJT3dscVZqa29GamkwMG5hUEZ3SjJqNkFZcFpTV1B0czdHUVdFWFNiM2MxNHZvUjdVdDFtdnpfODZmcXhIVWlxVmdyNWp4alhB?oc=5",
+          "date": "2026-12-08",
+          "source": "scanx.trade",
+          "risk_words": [],
+          "good_words": []
+        }
+      ]
+    },
+    "COFORGE": {
+      "summary": {
+        "headlines": 52,
+        "risk_flagged": 0,
+        "positive": 1
+      },
+      "flagged": [],
+      "headlines": [
+        {
+          "title": "Coforge stock rating: Brokerages bullish, eye AI demand, margin expansion to drive growth; check target... - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNd0RpNDRlNkRVQW9qQmpVVTJ5bWFhUkU2WjdCaGhxUTdwMkk3V3NiNkc4VDBPSWlHdWthbW83LXRNbEc1VGw5N2xMRjdfSnFQdDJZSUp3UjZ5ZDFJQUJ0UTdKbWRiQUFlRWdFcHBFOC1lVWZoLWhoVVB2X0FOYURnMnVlMU4tN3lUN2VqOGkxMGhBRDNfem5jMzRHcmptcUJUdUpKTlpNTVJkbVlTY1p2UlN3eFRQSmlVNUUyUE9pMG80QzVldncySVM0eDhtd3k2aGowbzNqVlVMbTlXRnp4UHhDeWp3alVuUE16Y1RxQ1ZOS2NPaGRaZVhQZkFsdDMx0gGGAkFVX3lxTFB0MzZiMEtaNlVfZlVwNy1rTzlxaUNsd2JYc3VxVlpneVZkXzdxTzVOWlV1ZUpJby1heEFhRThnajlkU0RlcXNHUC1RWUdJMHl1bW1XTHJscGVwYThsTEpvMkM1NVk4NW5iWFNWVDh1dlZIdk1aZjNqclNZTnhPa3lsQXJ0VVpEQ3RQajMyOWJBOThtTVRxaDA2V2tZeVFzaGl6bFRUMXlOQTh1VTV0V1Ewc0FzZzVYUkE2MEZhVjBkVENYMC1ZMll0X1ZCcjN5UFNlbGdIMkNsSFpqMWF6Zy03cDF6bDBuX1QxTzlWal90aGlJbWNTYms3X0JpZnRESFFMOWJVR0E?oc=5",
+          "date": "2026-12-10",
+          "source": "Moneycontrol.com",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Coforge shares slip over 3%: Key takeaways from company's AI strategy call; what analysts say - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV3piQzlpVEV5S1UwV25HWkFiWlA1VFFUUFd6ZVdiNGRTenZ2R0Y3NFkwaGZ5aGhYVW5vb0FpdmZLOW9uNnJoQlRVRVg1OGpZeGRBV0w2RlJPVlpTekVSUU9BcDBHYVBvaUowalA0bjN5S1F0ZzBHMFFtT1JxVDZmcXdfUXZxU3RQU1pLZENFQUlWcU9oTlJqR21iS21udzVFcUdwYUJLSWs1STAwZ0NQM0h2WnlwVVFqelpMNi1TYUk2aWtLM1gxY2dGeUtEYXI5WGFtN2g4WnlNQUtFWXJVWmZtdw?oc=5",
+          "date": "2026-12-10",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Coforge shares fall 3% amid Fed hike, Jefferies' concerns over AI revenue - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU09nMnNRWEFIWkRFbVJ3dGlmcWZOZHh0VGFkNnZlTmlkcDE2bjFtVW9FelJlVE0zTHJ1empIcmpvTk8xcEEtNnExSElvWS1OQzFnclM2Q3o5WDVwRE80NjFFbk5hSUVsR2dLS2FWaXc1MUFnUmxRVmpsS3c3LVBVajdibVQ2VTVSc0RPTk83dW5icHhEdWttaVdvcUNjaF9WVUx3VWtUSzY5ME9YYTRNdElKRm5ZUHpKNk90T19zM2JoTVczWmpXaGt1dmh4WHlZbFhn0gHYAUFVX3lxTE1Uc25UZzhybUYzXzZETzdDODJYcWF6ZFhfTnIyeVJNRHpMWkY1QlRTOHZGMUxyc1hkMEhGeGlVdFZUdk5DM29XVVpRREJrSWc3X2JMcVZ6QzZnV2dsX1VDM1lZRzBCWlczNzF3YmRZOTFLcjB5N2NXeUU0M0xjYkhmZk1EQjl4SHdhRTFwVUF4MHd5U0JqbEJFVTdialM1N1lBTXlsQWlZYTZNUkdzamhyZHIydEJrYUtfaHhWRVB6R0lWei1GZjFtVnBMY0RZcy1CMlVreWFSbA?oc=5",
+          "date": "2026-12-10",
+          "source": "Business Standard",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "HAL, Eternal, Coforge, Nykaa: 20 stocks in NIFTY 500 hit 52-week high on December 10 - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb09vdmxXbDBXSElhUDY3WGlBUF9ic0cwcDgxRFRNX3lmUnhOQ3F3U2tiVjJqa2tkdXpNZjdIVzFmOW1OSkpXTzd0UTN6cWQ0clNBV1pFZFZDZnVGVWxnc1FiUE43cERnd3BYOEpaeXdSczl0R1VNR2JRV1RzSVNwVElLbl9NOWJ3NVgyUEQ3aHpvMzVJLWxKc2pLWHV5LXJkM214VFBjdC05Vm4yck5Mc0RDeU14Z0F0VnNscDVWb0dIZWJqRnlvS2FKR1pST3ZCUjFiSmpn?oc=5",
+          "date": "2026-12-10",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Milestone Gears IPO booked 40% so far on Day 3; QIB portion fully subscribed - Moneycontrol.com",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM1BoWThoMVA2ZkVVQjEyU1l4akJhQ1pSSTl3MFBGTV94WmY2cDd2T09rM1ljMm43S3NmNnhZa1laeG43NXA1UU11MGhFb2xkTi1LN0FUQ2V3cVd5dXFWWElpX09OREw3WVE4V0lzRW1PUG5MY2FMQmhrQ3F6UlhOdW9wM1V5TkkzeGZOanhLOG5YUHRkOVo4SHp5b1FUUkt4Ti1iY2NCYU1KZEpTbzZhS3RzUWtya253NXdHVi0xRkpFcXplRDI5b0VILWtjeDNmdHBuMVNR0gHWAUFVX3lxTFAzUGhZOGgxUDZmRVVCMTJTWXhqQmFDWlJJOXcwUEZNX3haZjZwN3ZPT2szWWMybjdLc2Y2eFlrWVp4bjc1cDVRTXUwaEVvbGROLUs3QVRDZXdxV3l1cVZYSWlfT05ETDdZUThXSXNFbU9QbkxjYUxCaGtDcXpSWE51b3AzVXlOSTN4Zk5qeEs4blhQdGQ5WjhIenlvUVRSS3hOLWJjY0JhTUpkSlNvNmFLdHNRa3Jrbnc1d0dWLTFGSkVxemVEMjlvRUgta2N4M2Z0cG4xU1E?oc=5",
+          "date": "2026-12-10",
+          "source": "Moneycontrol.com",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Coforge AI Efficiency and Operating Margin Targets - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbXFuMUg0WUM0MUpyNmxkWFBmY1h0ajBkeW1rSmU3VzE0MGhCOHlQRC16NXAwbm03a09qZXdkOEx5Z2pzeG84Q2hqZUlXNnJjUHRqcy1BZHBQSDlPMUdFbEZpa0lHNXFlOG9fRTdQeFpMampoNGZRMjhLRjV3MUJKNnNPTXJfcmJWLUl0UnBwMVFYWHhiRlF4TmhSVWZsdElOSUZNRlJXMy1Ea3gtUzJ4bG1YY3UxZl9uSzdwZnFJMjFKbEFyMTdtcQ?oc=5",
+          "date": "2026-12-10",
+          "source": "Kalkine India",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Coforge AI Platforms and Exit Quarter Margin Target - Kalkine India",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbmxyc2cyOWxDdE12X0tqTVZqVEt1eUltb2xlZ2lMMDBsRE9rcEZBZVJwYlFULWNKU19qSXRuZlhTQWxROGVZV1JtT0Z0ZktkLTczNmFtRVVPOEtubjRob1h2ODhqUVhqczhibUo3d2E5TWN3RjVKci1lZ3dmeEtITUZkaHBiVXdSWlRUNGcyckRWUEgtRmJxeVNoZXQtNW5kRE9qaFlEV0JXUUhPdjNPV2U0TkFrU2hLVUV4aEpwdkZZb1dsYk92ckRWUGYyTmM?oc=5",
+          "date": "2026-12-10",
+          "source": "Kalkine India",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Coforge shares: Morgan Stanley keeps Overweight with ₹2,300 target - Business Upturn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTkza2xnY3VmT3dobF9LU1h5aFQxWmRoMFlxY2Rjc3dQNDk3VlpXWGpfUEJRSEJyQzJXUHBUYmNJN3liTzN1bkE5emExTHM4REsycWZwQ013ZnhPX25maldEMEJMSnJLV1FDWHhFbHpIa3JzbHgtLXR5ZWY3ZmFSdlZHRnpVajhyOVNKRGRLUXdQQlNscHhycHQ0NHJIcmlTR3FFcThfX3JFZEY2Vm9sRlY5SElmODNlSEJXWFJHLUpubm1C?oc=5",
+          "date": "2026-12-10",
+          "source": "Business Upturn",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Coforge shares: Jefferies keeps Buy but its ₹2,230 target is below the close - Business Upturn",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSE5EeV9LU2VYcEdFc2dEc2Y4QmZUbk9wbHB5aXBUdnFvNF94a3JlTWlDSU5nREZoMm5rRkNmbTFvWWZNM1p0TG9IVVVjLVRoMU8waURQQU5jdVpBT0NnMFdUVHRxMl9TZlJBRVFxT0FGeDdzREx4aDYwNGljLVhnTklmRkhLUjZIeHpPeFVCd3VRTUo4ZWpvNGhhSXlQVFNRMkJGcXBmNXk4R2hlVm94NkJQZ2ZfbDEwbHNJVXp1b0pxZjhXZkYwOVF3?oc=5",
+          "date": "2026-12-10",
+          "source": "Business Upturn",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Coforge shares: HSBC keeps Buy with ₹2,600 target - Business Upturn",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPanN5ZWVSdDBJTW1WR2gtSlVfXzFFNzBYTjlZcHpLRFpBZDJHUy1rZXJpQTNQVjhXVVJWTmk4NVgtWGxwY3NLbGg3X2FwUDBCV1c1V3ZlbzVzQjZtOUI3ckxXU05jRW5ReUR2X3JNTmRTMDFqR2RBMVlkQUVRTC1zaWsyUWRya3hGdGNLTHF0eFowOUJnN0xqOGs3VkhxQlBtQlNkV1A0NWNMcmtFTTQ3MDl2aElEV3A4blhKOVhkcWt2cDhSYmZR?oc=5",
+          "date": "2026-12-10",
+          "source": "Business Upturn",
+          "risk_words": [],
+          "good_words": []
+        }
+      ]
+    },
+    "RUBICON": {
+      "summary": {
+        "headlines": 9,
+        "risk_flagged": 0,
+        "positive": 0
+      },
+      "flagged": [],
+      "headlines": [
+        {
+          "title": "Encube Ethicals 45% listing gains. What's next? - Dalal Street Investment Journal",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU2Z0bERSNERkV1BDR1VKTUJhNVlBbDNldzZmeVp6U2R5a2ZhXzBrSldwM1kzNEQ1REVJaXV4MTI2UlRVRnJfcXp1RmhSMy1KZFBveFdBNWNtQXJxSG9kRzNHQ19rQXJ2ZS1DNzBpakUzdHY3Ym9IZVo4UV9ZX2YxczFPekg5S1AxSlktX1M5ZThENDY3dklB?oc=5",
+          "date": "2026-12-10",
+          "source": "Dalal Street Investment Journal",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Rubicon Research Limited (RUBICON.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oY3ZnbnRRT0tPa3JNR1g4b0puYVVBdnpsblJULWtoMlZuekMwb193dUJpNVFDalJ0X1dDWFhuLXFoVGdBZTQ3cTZ0X293SzRWZFBrQTZUTEZZdw?oc=5",
+          "date": "2026-12-09",
+          "source": "Yahoo! Finance Canada",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Nifty 500 index hits over 2-yr high as foreign money chases Indian stocks - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNkM2Z09ZZGdIb1VMbHhlLVRGMldldkpzV0lBa2NZaW1jVUVEUFdranJITkZYLXFrU0JCUFJZbXZGZjJYLW5MRlQyV094VXduV044ZGphNzlKcWJ0bXdER1JPSE5QNjc5ZGo3QVVWYlJ3UE5lb0puWTN4OXhZSWpMQzR1bEVvN2xZYmtab1dyTjJDeThubktSZkdBcUI0TUJXR3dYTUp6YnJQZ2k0WWZCVXZWWmtsZ2pEb0lzN0c2cWxLeFFVcTJKLXNsWkdxNHZsX0NUcnM5SzBEUdIB3wFBVV95cUxQVThhSDFDQTg5UGQ0ODR3Sl9jdGlDRkVLYm9CTzJCVFVMR09qaFJiMzVyc29QNjZzMXYtTzhKWkxWYjZKVWQyWXFiNU5icDI4LTc4UmpmcEV1VnA1cTF1WWRSMnhLSFZHM2pGenFJQ2xNRW04QW5tOFZqb05iVjFCMmtIRmFEMXhtLUl2Qk5EWk1EWEtoMmxXTEFkLW9VOEk0bU9qOGZZbk43endMM3RxVVBTRGFrTng1QWQtcGhyd1BRU3lfTHBuRjFjZ0RNeTVRNVpkTG8wcHFmb3dpZy1F?oc=5",
+          "date": "2026-12-08",
+          "source": "Business Standard",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "INVESCO INDIA BSE TOP 10 BANKS ETF Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPQWxmTlg1T0RrazJ5RjVNVU9QRHo4UHFtSUx6VDFPcldDSTNxdHYzdmdaUzQ5bU9KYTJXR3lEVERJT0IyYUV6bU1vZ0dxV05rR0NMNE1GTk5wbHFIdlZwRlJlRHZ2QVZTbU5tUHRUT282a0dXaFRqR3N6U3Z3eUhoSXJ2cnd3d1kzSGE5SDE3Wl92QXlTMmQ4WWNtb2ZyTWFGSXIwd2RGM003bXlDT1p3b1BOX3J3UUZpS2szVWxqbzhCUHZrelhvSDFjaDVJLWVqWm1YalZmbFZ5S3Zuem94OG5hOWtWaUM2LUhrbXloalpyT3B1NF8xTlh2TkJGWlpZMlVkQUFkYWFrUWt6RmdWbG9tUW5kLXBBSF9KUzdXbmJJWHFranhHYmZmWWtRdw?oc=5",
+          "date": "2026-12-08",
+          "source": "Equitymaster",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Nifty Pharma up 33% YTD; Dr Reddy's, Laurus, Aurobindo, Divi's at new highs - Business Standard",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY1V1ZVRYQW5VMXRHa1FQZG5SVG4xX3ZKQmFEdzJNVXRkaG5YOVM4Mno1Nk14b1dwSHJBMnU3V2JYRk1HNExLR1c0RnFsWHF1OWxmSDVLV3NGeDhDX0RDLWJjV1prLUx0TXBraHVvLXZmSDJwUlZIV2NLUVNMbGJrSE5vYk5TVktySV9mRGd0YS14a0s3eUFmMUhjMTU0NXFnTEJBeS1QUlpmQVJhOXJuZ2hhUW9FSDlYdVhGbC0zTWJkLWVGWWtVdkdCQ3BDUi1QMlZV0gHYAUFVX3lxTE1tVUhKVjJjVXlCWUV6RVBWWmZTNUx0amNoSmI0TXM2ckVJSXdaM0NKUjQyMlp4TGpKTndzRXJYemZOYnp2eWpHenJtSVFVaGUyY2RCXzVhd1lRWDZ4WUxQalJqWTlNNUJHM2xtY1FKV04xVDF3OTVVa29TS1NvdW9XWHhNN2pMWlZ5YUE1OFowUzVJUHozcDNTRElGX1NHczUxWTFWaUlaMW1nLV8wbFJ1OFJRMW8zT1NhaEJwVUFZXzRXc0daMW1DR2dFSWNlckdoS0xIbGpuaw?oc=5",
+          "date": "2026-12-07",
+          "source": "Business Standard",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Indegene (NSEI:INDGN) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMk9kSGpPaUpmUE01NXh4T1BaN1RlUjVvd0FlUUNFZUpiTWt1OVZESUpaYXp0Z3pHTHMtb0xQbkFqZ3VNQXhIRW9paU1lQVZaUHNkRTlPcGxaQlpBdmNGbjh5MFYzZFRab3ZJbkNybzVvdS1kVWhBRmVXVXY5a3FVLTJYaW1Cd0hfZjExQ1hRWFBfZw?oc=5",
+          "date": "2026-12-07",
+          "source": "Simply Wall St",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "NIRMITEE ROBOTICS INDIA Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPZlBTa1E1VkpYcEIySU15czdndFc3ZnpyYWNyRzByNFRpOFFOcnNqRGFiU3BWaGw5SURFbEFGeDRaODRTTWhxVEFSN1lXZjNOdnhMemN6Zk1OcDhwdThWaEpBdjAwMTVnb3JCUGRYYlZfTXdGRGVETUpyRS0tWm83OFNyeGZpVXFtQl9rdl9Bc2o3NFBaRkNPMzhYaXF2YVkwOW9TVXNYb2VGRlA4angxa3RtZmc4bWpSN1hzZWRLMXliS1F2cXNjV2NJclcyOHFmUFFPMW9CeXZNSWhBQjAzZkRqYWduLTFIaXZ5WWFEM0ZRa3g5anN4Uy1wX1NHM0FSLU4xWVRXTExHZWdTM09BVzFCYjZEcjJqUjI2dmVWRkxKYXNNUG5pZVg5MjRvVTNnU1dnSVE2alQyX1h2RDcxSmhpS0VnYkZpbmtZMGQ1bw?oc=5",
+          "date": "2026-12-06",
+          "source": "Equitymaster",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Acutaas Chemicals (NSEI:ACUTAAS) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0lER28yVjNQOVkyelA5TkJCU1ZraTh5Z2w5NHJ1YmFENkpZWURCNWJiTktqTGtpZWtQOHNoYi1WX3B4LXliTlJqMGZwUGxJYWdTR2dOSXFKbUo2OG03ZnQ1SWlUa0ItU0VvTDl0QS1NQWE5cEZ2ZnVUMWtVYzM4azJiYkFGWjlzVDZ3bEtVY3lPc2lYVjRGcnB5QjFDNnlo?oc=5",
+          "date": "2026-12-06",
+          "source": "Simply Wall St",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Shukra Medtech Ltd Peer Comparison – Compare with Others - Value Research",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSWZod3p6MUxmVFotbERKeGI1ZThFdjFySGxlLUkxV2Jic2Zja0FZYkZMNk80NWxmR0ljY1FianVfNDAwU2taalBRVmVWRHNUWnltU1h3Y1YxX054TlczeWVfRW1GTlFJSUR1WU9HajhVNFRvdjJhV0xxcDkyX04ybllBbnVOejlqTDl1Ng?oc=5",
+          "date": "2026-12-05",
+          "source": "Value Research",
+          "risk_words": [],
+          "good_words": []
+        }
+      ]
+    },
+    "KALYANKJIL": {
+      "summary": {
+        "headlines": 37,
+        "risk_flagged": 0,
+        "positive": 1
+      },
+      "flagged": [],
+      "headlines": [
+        {
+          "title": "SHANKESH JEWELLERS LTD Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3V2ZkZS1IcDk1OXdvRWM5YmVwTFdDeWlBR0JtOHQxWEVIVnh3b09XUnd3cGhYYWwwWl9XbVlPakZnUlk2OUNMU2NXbzRLZENEa0xWNGg5QWtBekVNeUxjOWpCbkJwb0NFaGp4ZjBn?oc=5",
+          "date": "2026-12-10",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Top 39 Gold Stocks To Buy In India December 2026 - Samco",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15R2dHNW1LcXE5aVVZTUFnbVhGX0YtZDg1cXNoeER4S2UzTXk1c2ZPVmRLaWdzSUJKYlNhOWN1SFV6UUNIVlNCdm11T1NFRU9PVHJlYmVyUzdiTEVaYWVwT1F3TnpfR2ZGdGxZ?oc=5",
+          "date": "2026-12-10",
+          "source": "Samco",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Gold and silver rate today (December 10, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJA, Malabar Gold & Diamonds, Joyalukkas, Kalyan Jewellers and Tanishq - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOZzhjZk9WMXVsa3VZVGxfTFFPZ1F3N0ZzWFRnMHhOZENTdW0ySWp6NU9udDRqcUpQYjB2NFNac3lQOGI2S1FYWW5DY1MzQmxfTUhwSUt0bHdsaDJVUkg2VU8zWHF6aTJnRTI2ZmVia0FvcWJMQ1cwYk1sc09aM04tT3dyZlB1bnlYNFFhVlNoMExEbTZ1TFBLSV9KRUc2Q0hVajZHZDJqazJScFo3YTlHVjJlVlpXTDRlYUQ1M2NrYTNtelA0OENqY3NKZExSMnNjRU5XSUdfc1VyQmo1X2xMNUhHX183ZXFFY2ZuX0o1RmMyTzZGem5Sdl9WSnd6NmhUSndxeHplTkVacTdObE9xLVZONVF3ckRrUWFHRU9GRUNZMnJzNmhSaWE3ZDVWQjItNUVSS3VVWFhUTko1a2czZUlBZDdwYmx3UzhuMnNB?oc=5",
+          "date": "2026-12-10",
+          "source": "The Economic Times",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "LALITHAA JEWELLERY MART L Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoOHdCMlVvaURHMXJ4c2hkbnBTRGttQjByX056NDFPZER4Z1FNVDhUSTlZeXA1WHBEajYtRzVCMHdCTTVYbmlyNkFuYnFqdzBxUE9rZnBuUVdJdloyVGFtYU4ydlk2LXpJNnFFbzVuWHU4dw?oc=5",
+          "date": "2026-12-09",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Jewellery Stocks Pare Early Gains as Gold Prices Ease; Titan and Thangamayil Fall While PC Jeweller Holds Gains - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYUtKSmxRX1hjZUtxSTJhNEJjYXlGZm1SNHctNXFVbDFDcmdqelVoal9HSk5JX1JmcDVSYnlfd3V2QjlMTEZPazVYQ2d6Y0J4dGNnT21VUEx2cERyLTVrSmRGV3JlMFlWbnltTVhkVTYxdllHOTlWekE3WXRfaDhHVXhET29oSWVDRlBtZmJpX1JMb0tIUktoZ21HQW1YMHpsSnR2TF9KdUE2SXdweHVFQkRXV19iRi1BSVVPUkV0VE5zMmhBcmp0TTU5emp5dy0yT0wySFV3Rmk2Qi1oNnBLaGcxdw?oc=5",
+          "date": "2026-12-09",
+          "source": "Kotak Neo",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "ADVIT JEWELS LIMITED Share Price - Live NSE: RAMBHAJO Stock Price & Chart - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tb19iZlhlcWJ5Mk51bUVYM05lMU1EbzB1czFOZWRrSEQydDFWZUVPS0R4YXZvMUJxUkpCSVVybktfZXpMU2lHa28xQjgtRmhzU0dFaTFIR01seVF0cnFHR2NEd2FEdk5PMEhr?oc=5",
+          "date": "2026-12-09",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "MK SONS FINE JEWELS LTD Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xMzc3OW1mMURXNFVOb2FuaEZ0TnROOVlLcXRQWlpMc0hWMy03NjdadzF5RUlCMmFRUXJnUDdDQ2dSaEx2X2FjZjUxeTk2eWE4UDktb09KM2V6U094WDdETlJsRG1IRzZGVmVHY255Yw?oc=5",
+          "date": "2026-12-09",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Titan Company Share Price - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLaEdJb1pERXM5Z3lpRHpvd0FueUNpN2V0VGsxc2p6bkhJVmpaaEFHUklFc1dOSUJiMkVBd1RkcmVXQW03aThSdktIMjgwaGtPUGRrWGJDMVN6c0tldTlSc09USm1sRjR0dFE1Ng?oc=5",
+          "date": "2026-12-09",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Senco Gold vs Kalyan Jewellers Share: P/E, ROE and Q2 FY27 - Univest",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tS3N0S050ekFEazBPQ1JCUGE0OHFLeVNURGY0UE9mZGlMUEh1akkwaWNlMm9TMEZmOUpNN3lPY2lBWnFVSmY4TTdGUkw1RjM5Y2JQM0hkemRGbGk3NVlua25rSGRmRHpQRE95U1B3?oc=5",
+          "date": "2026-12-09",
+          "source": "Univest",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Jewellery Stocks Rise As Gold, Silver Rates Edge Higher; Kalyan Jewellers, Titan Lead Gains - NDTV Profit",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEQ0Y3F2YnBUWFNoRmpFVUpUUjFOem8zaXFpMVdRQ2RyT3k5emhuMmtUdHJ2bGdGT3ZQNGw0LTRYVHFQTXpUaFA1dE9GV0h1dVlsX3k0RnZMZ3pJUWxyZ2tXN1U5XzJ2anVVVjZYR0hwRzBhOGg2bUJsVWFmc3FyTU0yZGhocVEwSXNGZWlxN0U3cFQ2QTZzbmRTcHo2aldVbEQyMl9CZkdmcU96Tjg5NdIBuAFBVV95cUxOTEZiRzctZUU2S3hRQ1hBdFk0SDNWaktPdzV0OEZ2RFlHdDdvd0NhWXlabzZiVThYNkNISjRuZlJWYUQyX3RfQUZXdVFsMVdycmZrX1A3bmR2bEp3LXJLM04xZFpIa3hQY0RGREtXS3hsb2JIajJObUFqX1lQOXVPZDl5Q3ZiUzAxS2dLcS1XSm9UMzVfeXdrN2dkSDhwTm9NVFJzR2xmQjBWSnpJeV9BUTZRQ0FyZ2tN?oc=5",
+          "date": "2026-12-09",
+          "source": "NDTV Profit",
+          "risk_words": [],
+          "good_words": []
+        }
+      ]
+    },
+    "MCX": {
+      "summary": {
+        "headlines": 40,
+        "risk_flagged": 0,
+        "positive": 0
+      },
+      "flagged": [],
+      "headlines": [
+        {
+          "title": "National Stock Exchange of Ind Share Price - Live NSE Stock Price & Chart - Upstox",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YampiQS1ZVEFBaF9PbU1mcGROYjRFQzBtVXY2M1FYY3U0Vm0xSmhrbjFfT1g0NXVuVC1FbDhZUVRNbWdiRUFqaHhOVm16dmxibHBINA?oc=5",
+          "date": "2026-12-10",
+          "source": "Upstox",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "India needs rupee-based commodity benchmarks to influence global price discovery: MCX CEO Praveena Rai - bfsi.economictimes.indiatimes.com",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRHpLem4yei1aaUdqcE9zLWc5YzFWOUdLbDU5c2l4RHZ5YUZMLTZMclUzSE1LMU9NTjBMemVuTTF6aUhkMDZIbjBabWhDR2s3TVRRUVdSbS1xWndxRDd3Wkh1TWFnWFNLRG04OEJ6Qi12SGxKY3M1VWozd2xwRmpDMXV5cnZndWpTd0w1VVhwalFlWENxU2xVaWw0SXN1NndNN012QWFKZkNXeHRqdnh5TGdfM0dsT3VsVjNrWVFCallBWlpEUUZOYm5pZ3RkQVNwdGF0WmVOWDBuN3NYQTZubXBHc2kza01WcmVnbHd3WlRrOFln?oc=5",
+          "date": "2026-12-10",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Closing Bell, 10 December 2026: Domestic and Global Headwinds Drag Benchmarks Down at the End of Today’s Trade - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWm1DWlRPNFZYdTFhWENZY2VIMFZNRGtNS2lTM2ViTXd0Y3dIRnNVR25JT3hJNnBOd24yYTZsSUFfLWM5OXE3UG1QaWdwQUU3RGtoZl9sVEMwUjI2cWJRVVp1UFNWMHNHTFJaNFFaYlRISmVVdlRKYjlucHRKR0g2eVRJaWhBOVlwSVNkZnV0WXFSY25lY2Nlal9zTWFuV01DRTl3TWE5OGtSTWhmcnluZmhsUzBPYnZWRUdiT0lMQU9Td1Y1THFfTHZ5T1Zkc1o1MXlLVXloblMyMmZ5N1k5a0trVEs?oc=5",
+          "date": "2026-12-10",
+          "source": "Kotak Neo",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Top Traded by Value Today 10-Dec-2026: Reliance Leads - Multibagg AI",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRHNBUl9CcDJjLVRsMm0wY1RoY2xCR1dUU3FVVFRHbUpsLWdWUzBwZnhaQmU3UFhVc1ZqNF93dlpJcGJIb28ybnlfeXZNREFraVdLU29wS1Q0WWN3N1k0eU80VTNabXdBMENERE4ybThkbUVWM0JnWHRSekNEb1pldkllR05jU0dVX0FRUHVxMnlzaGJFQjhYZVhB?oc=5",
+          "date": "2026-12-10",
+          "source": "Multibagg AI",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "US Fed Rate Hike Impact on Gold: Prices Fall Nearly 2% as Federal Reserve Signals Two More Rate Hikes in 2027 - Kotak Neo",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOTRMMmtxd01fVnhwamMyRTE0cFFyU0xxd0t6R3ExQXlUSzdjRDF6X0xpYTFrZnRYQlRqdXphZERBRnNBZ3RhUGF4YXZ2c3hxS3NiMko4bzBrMzRWV0VScVF3cVNSdFY4dFZnV1o4RnpTcXVRM0VJS2JTQXZqbUY5VzIwTjRkcUdkMmc2U1R5YU1WRHItRGFqR0UzNXE1aW5XYjFqOTBiNURZdTljRHhrYVlYUml3eTJFUjVTcUYwaUVzU0t4Mzd6ZmJJQnVrY1RHT2J4MzFJYWxHejlFMjcyelJ0S3p4bGJwc0ZVS1RQV1l3bTA?oc=5",
+          "date": "2026-12-10",
+          "source": "Kotak Neo",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Stock Market Holidays 2027: NSE, BSE and MCX List - Alice Blue",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BdmpLU3p4cElXOW5CUUUtZXNVTXgxUnVhWjBrVk93N0J0Nksyckhmb2RyamVxV0pud2dHUjdyS1czWV9xV0dIM19MenlhcGw4WU1YSjA0aUItMTFlTmpYSHo3VWk?oc=5",
+          "date": "2026-12-10",
+          "source": "Alice Blue",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "Crude Oil Futures Fall on Muted Demand in India - Rediff MoneyWiz",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeGdFeVM2eXRjTzJhVVpyTERNOVMtQ3l1aDVtaDZRRGRWLVNjTkVNRGp1NG5uT0NVd2pyMENBbTZBdm50SDNYWW1GamRGUXNOTDRNTXlFYlN3cTRzRmFaWS0zVlZfMDRPZ05TNzdWN3BUSEtvaWZ0cGRRTVczbHdBM2VXMnJCQURrWXFOOE9VLWlQN0JwdmdJNG5kcXBGcGxIZ1Y0UkdB0gGmAUFVX3lxTE94Z0V5UzZ5dGNPMmFVWnJMRE05Uy1DeXVoNW1oNlFEZFYtU2NORU1EanU0bm5PQ1V3anIwQ0FtNkF2bnRIM1hZbUZqZEZRc05MNE1NeUViU3dxNHNGYVpZLTNWVl8wNE9nTlM3N1Y3cFRIS29pZnRwZFFNVzNsd0EzZVcyckJBRGtZcU44T1UtaVA3QnB2Z0k0bmRxcEZwbEhnVjRSR0E?oc=5",
+          "date": "2026-12-10",
+          "source": "Rediff MoneyWiz",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "National Stock Exchange Of India Ltd Share Price - Business Today",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdExIaHU2NElmaTQxdkNYOEgxNWlfWlR3TV9IOVcyci1DUHFlaTkwWlZiRjhLZkJEYnZ5QXlEZEljYWRvbzJxLTcwUmpjSk9FTUhZTGZUTUYzdjJUcjd4MGN2V0NGVS04aktuLS1SanNEb0R5VENrMy1ZbjliLTlSRS16eWZval91QWE1QUVxYWY4Z3FFLVE?oc=5",
+          "date": "2026-12-10",
+          "source": "Business Today",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "BSE vs NSE vs MCX: Which exchange offers the best growth and risk-reward opportunity in 2027? - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOU3BmVXdrb19nSjVIQXJxM2ptUmF1M2RxcTdNUllBZ1pDdnhyYWh1SC1vS3BlQ3loUTBtaUFhLUFISzdrT3NYLVl1QU9lVGZFU0E5QWdqMGVLSlVEcF82ejBqUkxTdVJmWjlVWjZKckt0aUtXVjU4bzF6VTBYVXpObUFMX2REaUNfWVF0cWwzQmtLdF90c0ZFY2Z2RWg4QVJLYkdYZ3EtT29GVy01ai1GeUVVQjM5STJNUWlVeUFPRUVWYTd1UGM4NXVGazhaR3Q4dkZxbkdYTlNpMG5hNl9PS3lxVmZhcW5SeWdkZXEyZlBaaGRFZWdCTdIB_gFBVV95cUxPaWdnUWl6eU1pbjBoSzRBMmdEUDlJdE95dlI4NHdQNUQ2SVNhemkwZlVUcVFCM0s1SVZBVWE4TF90Zl95M1RPZkdzN0hwdzlNZUdwMEo5andjWmU5NmJoUW9Rd28zLTRQdnZtbVhlNkNJbTVNYXBZWU81R3FMWl9jaGdqODBReUdpdUR3NjUwc2tBdHJIRFJrU1NLX1BqOF9RdDA1VTNZc3d2RHFPcEI2N21MSDNpelpMQ3YxMFBZdTVfV0ZBeXNhV0xEMzNhaU1maXEwaGt4bFBZaUh4S1Z0TFFXcUFwVkwtNGJub2pTSnotZFpQd2NxX0xYeUQtQQ?oc=5",
+          "date": "2026-12-10",
+          "source": "The Economic Times",
+          "risk_words": [],
+          "good_words": []
+        },
+        {
+          "title": "NSE shares hit lifetime high, market value crosses Rs 6 lakh cr for the first time ever. More upside ahead - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYzV6b1p3NVVmQjlsQTNrVi1uUjFyWHJhbE1rdmw4aFVIU1RnYVBVSDg4dm50c0c4c05zMndrdUlXak5xNW5mWWdwdUVCWTlTWmdYbDBpeGh4bUNfODNtSGM5ZXNOMk5kRGl3R2ZyX2RVbEpkRnJLMHM1Qzd5LWdLYzlERGNnVGJTTFZKenh6anRYNmJmSENJbnlDZU5yVmJHRkdHdEFfc3U0bC1ZcTV5cHc5d0pFVzZNbDBzYVM0cEF1bE9hUjFtRWhCSnplVE1FY3R4YzJTVUVWS082c2hjcHlWazZhS2dveXV4R21VdTdRaFdBeWs5bkRKNE4zay04ZmdDc0NKQ2t0QdIBjwJBVV95cUxOY0pzOUhIeUVhRWRVVlh4YVl6bTBxMzlyY3lqVVdWNzgxX2hhZDBRUnFRcWNhZlVzODRnTldHYlpmdGViTG9lT1dxMVREY19fcllON3RNaHhOWHVvNmRESDQxVEIyY0xqMF9oQ3lRQmRLYzhPRFJUSW11Uzg1NEFmYThOcUxuODlCNzVQbW9Ma2draVE0dFBqbjBpS2JCdFBvX3RHUGdVTDdyR0o4d25oVm5yeTVRWjJxQ0tHT09OcDZtM0o5NkRjZ0hXQjM5eTh6bGZDaWxHaTRkazNiMXhXY1drOHZ6VEFERWVoRmZPZ3lwSFh6TkRLTEE1THNBSmhFYzMxODREYkVxYl9OaDdV?oc=5",
+          "date": "2026-12-10",
+          "source": "The Economic Times",
+          "risk_words": [],
+          "good_words": []
+        }
+      ]
+    }
+  }
+}

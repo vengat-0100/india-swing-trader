@@ -1,0 +1,8 @@
+{
+  "tool": "get_ltp_by_date",
+  "arguments": {
+    "symbol": "RELIANCE",
+    "date": "2026-12-10"
+  },
+  "reply": 1278.8
+}

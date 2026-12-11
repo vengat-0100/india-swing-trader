@@ -1,0 +1,9 @@
+date,symbol,side,qty,price,stop,sector,note
+2026-12-11,CASH,DEPOSIT,0,20000.0,,,by open access in the app
+2026-12-11,CASH,WITHDRAW,0,100000.0,,,by open access in the app
+2026-12-11,MOTILALOFS,BUY,4,1232.0,,,entered by open access in the app
+2026-11-26,NYKAA,BUY,17,359.95,,,entered by open access in the app
+2026-11-26,HONAS,BUY,10,495.0,,,entered by open access in the app
+2026-12-11,HONAS,STOP,0,1.0,,,stop moved
+2026-12-11,HONAS,SELL,10,495.0,,,by open access in the app
+2026-11-19,HONASA,BUY,10,495.0,,,entered by open access in the app

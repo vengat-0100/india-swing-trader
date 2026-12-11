@@ -1,0 +1,36 @@
+{
+  "capital0": 100000.0,
+  "capital": 20835.14,
+  "cash": 3956.94,
+  "mode": "paper",
+  "positions": [
+    {
+      "symbol": "MOTILALOFS",
+      "shares": 4,
+      "entry": 1232.0,
+      "stop": 1145.76,
+      "sector": "",
+      "entry_date": "2026-12-11",
+      "bought_shares": 4
+    },
+    {
+      "symbol": "NYKAA",
+      "shares": 17,
+      "entry": 359.95,
+      "stop": 334.75,
+      "sector": "",
+      "entry_date": "2026-11-26",
+      "bought_shares": 17
+    },
+    {
+      "symbol": "HONASA",
+      "shares": 10,
+      "entry": 495.0,
+      "stop": 460.35,
+      "sector": "",
+      "entry_date": "2026-11-19",
+      "bought_shares": 10
+    }
+  ],
+  "deployable": 1873.43
+}

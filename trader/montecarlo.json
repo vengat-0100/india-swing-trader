@@ -1,0 +1,17 @@
+{
+  "paths": 200,
+  "trades_per_path": 40,
+  "risk_per_trade_pct": 1.0,
+  "final_return_pct": {
+    "p5": -9.8,
+    "median": 1.6,
+    "p95": 18.0
+  },
+  "max_drawdown_pct": {
+    "median": -7.8,
+    "bad_case_p5": -15.8,
+    "worst": -21.5
+  },
+  "prob_losing_money_pct": 46.5,
+  "prob_drawdown_over_20pct": 0.5
+}

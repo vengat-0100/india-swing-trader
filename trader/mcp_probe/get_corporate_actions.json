@@ -1,0 +1,15 @@
+{
+  "tool": "get_corporate_actions",
+  "arguments": {
+    "symbol": "RELIANCE",
+    "fromDate": "2026-12-10",
+    "toDate": "2026-12-10"
+  },
+  "reply": {
+    "symbol": "RELIANCE",
+    "from": "2026-12-10",
+    "to": "2026-12-10",
+    "count": 0,
+    "actions": []
+  }
+}

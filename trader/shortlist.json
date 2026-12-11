@@ -1,0 +1,824 @@
+{
+  "picks": [
+    {
+      "symbol": "NYKAA",
+      "sector": "Consumer Services",
+      "name": "FSN E-Commerce Ventures Ltd.",
+      "rs_pct": 84.2,
+      "quality": 100.0,
+      "earnings": 100.0,
+      "setup_quality": 75,
+      "close": 370.1,
+      "pct_from_high": -3.8,
+      "pattern": {
+        "pattern": "base_breakout",
+        "state": "triggered_recent",
+        "entry": 370.1,
+        "pivot": 371.25,
+        "stop": 349.3,
+        "risk_pct": 5.6,
+        "risk_ok": true,
+        "quality": 75,
+        "vol_ratio": 0.79,
+        "notes": "triggered 1 session(s) ago; 40-day base 16% deep, pivot 371.25, volume 1.9x average",
+        "days_ago": 1
+      },
+      "plan": {
+        "entry": 370.1,
+        "entry_type": "buy near this price (confirm at the open)",
+        "stop": 349.3,
+        "risk_pct": 5.6,
+        "risk_per_share": 20.8,
+        "targets": [
+          {
+            "name": "T1",
+            "r": 1.0,
+            "price": 390.9,
+            "gain_pct": 5.6
+          },
+          {
+            "name": "T2",
+            "r": 2.0,
+            "price": 411.7,
+            "gain_pct": 11.2
+          },
+          {
+            "name": "T3",
+            "r": 3.0,
+            "price": 432.5,
+            "gain_pct": 16.9
+          }
+        ]
+      },
+      "fundamental_flags": [],
+      "composite": 85.3,
+      "results_date": null,
+      "results_date_unknown": false,
+      "delivery": null,
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "symbol": "HONASA",
+      "sector": "Fast Moving Consumer Goods",
+      "name": "Honasa Consumer Ltd.",
+      "rs_pct": 95.2,
+      "quality": 100.0,
+      "earnings": 100.0,
+      "setup_quality": 80,
+      "close": 545.45,
+      "pct_from_high": -2.8,
+      "pattern": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 561.56,
+        "pivot": 561.0,
+        "stop": 527.75,
+        "risk_pct": 6.0,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.26,
+        "notes": "cup 16% deep over 70 bars, handle 6 bars, pivot 561.00"
+      },
+      "plan": {
+        "entry": 561.6,
+        "entry_type": "buy only on a move above this price (strong close on volume)",
+        "stop": 527.75,
+        "risk_pct": 6.0,
+        "risk_per_share": 33.85,
+        "targets": [
+          {
+            "name": "T1",
+            "r": 1.0,
+            "price": 595.45,
+            "gain_pct": 6.0
+          },
+          {
+            "name": "T2",
+            "r": 2.0,
+            "price": 629.3,
+            "gain_pct": 12.1
+          },
+          {
+            "name": "T3",
+            "r": 3.0,
+            "price": 663.15,
+            "gain_pct": 18.1
+          }
+        ]
+      },
+      "fundamental_flags": [],
+      "composite": 83.6,
+      "results_date": null,
+      "results_date_unknown": false,
+      "delivery": null,
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "symbol": "ACE",
+      "sector": "Capital Goods",
+      "name": "Action Construction Equipment Ltd.",
+      "rs_pct": 88.1,
+      "quality": 100.0,
+      "earnings": 88.2,
+      "setup_quality": 80,
+      "close": 1337.9,
+      "pct_from_high": -2.2,
+      "pattern": {
+        "pattern": "high_tight_flag",
+        "state": "setup",
+        "entry": 1369.37,
+        "pivot": 1368.0,
+        "stop": 1277.78,
+        "risk_pct": 6.7,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.47,
+        "notes": "pole +32%, flag 6% tight, pivot 1368.00"
+      },
+      "plan": {
+        "entry": 1369.4,
+        "entry_type": "buy only on a move above this price (strong close on volume)",
+        "stop": 1277.75,
+        "risk_pct": 6.7,
+        "risk_per_share": 91.65,
+        "targets": [
+          {
+            "name": "T1",
+            "r": 1.0,
+            "price": 1461.05,
+            "gain_pct": 6.7
+          },
+          {
+            "name": "T2",
+            "r": 2.0,
+            "price": 1552.7,
+            "gain_pct": 13.4
+          },
+          {
+            "name": "T3",
+            "r": 3.0,
+            "price": 1644.35,
+            "gain_pct": 20.1
+          }
+        ]
+      },
+      "fundamental_flags": [],
+      "composite": 80.9,
+      "results_date": null,
+      "results_date_unknown": false,
+      "delivery": null,
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "symbol": "VIJAYA",
+      "sector": "Healthcare",
+      "name": "Vijaya Diagnostic Centre Ltd.",
+      "rs_pct": 88.9,
+      "quality": 100.0,
+      "earnings": 87.2,
+      "setup_quality": 80,
+      "close": 1581.6,
+      "pct_from_high": -4.9,
+      "pattern": {
+        "pattern": "double_bottom",
+        "state": "setup",
+        "entry": 1595.19,
+        "pivot": 1593.6,
+        "stop": 1451.46,
+        "risk_pct": 9.0,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.22,
+        "notes": "lows 1380.00 and 1381.40 (0.1% apart), middle peak 1593.60"
+      },
+      "plan": {
+        "entry": 1595.2,
+        "entry_type": "buy only on a move above this price (strong close on volume)",
+        "stop": 1451.45,
+        "risk_pct": 9.0,
+        "risk_per_share": 143.75,
+        "targets": [
+          {
+            "name": "T1",
+            "r": 1.0,
+            "price": 1738.95,
+            "gain_pct": 9.0
+          },
+          {
+            "name": "T2",
+            "r": 2.0,
+            "price": 1882.7,
+            "gain_pct": 18.0
+          },
+          {
+            "name": "T3",
+            "r": 3.0,
+            "price": 2026.45,
+            "gain_pct": 27.0
+          }
+        ]
+      },
+      "fundamental_flags": [],
+      "composite": 78.8,
+      "results_date": null,
+      "results_date_unknown": false,
+      "delivery": null,
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "symbol": "IGIL",
+      "sector": "Services",
+      "name": "International Gemological Institute Ltd.",
+      "rs_pct": 95.7,
+      "quality": 100.0,
+      "earnings": 93.1,
+      "setup_quality": 80,
+      "close": 462.7,
+      "pct_from_high": -8.8,
+      "pattern": {
+        "pattern": "pullback",
+        "state": "setup",
+        "entry": 491.39,
+        "pivot": 490.9,
+        "stop": 450.96,
+        "risk_pct": 8.2,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.98,
+        "notes": "pulled back to the 21 EMA in an uptrend, volume light"
+      },
+      "plan": {
+        "entry": 491.4,
+        "entry_type": "buy only on a move above this price (strong close on volume)",
+        "stop": 450.95,
+        "risk_pct": 8.2,
+        "risk_per_share": 40.45,
+        "targets": [
+          {
+            "name": "T1",
+            "r": 1.0,
+            "price": 531.85,
+            "gain_pct": 8.2
+          },
+          {
+            "name": "T2",
+            "r": 2.0,
+            "price": 572.3,
+            "gain_pct": 16.5
+          },
+          {
+            "name": "T3",
+            "r": 3.0,
+            "price": 612.75,
+            "gain_pct": 24.7
+          }
+        ]
+      },
+      "fundamental_flags": [],
+      "composite": 77.1,
+      "results_date": null,
+      "results_date_unknown": false,
+      "delivery": null,
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "symbol": "NAVINFLUOR",
+      "sector": "Chemicals",
+      "name": "Navin Fluorine International Ltd.",
+      "rs_pct": 97.0,
+      "quality": 100.0,
+      "earnings": 100.0,
+      "setup_quality": 75,
+      "close": 11450.0,
+      "pct_from_high": -3.5,
+      "pattern": {
+        "pattern": "cup_with_handle",
+        "state": "triggered_recent",
+        "entry": 11450.0,
+        "pivot": 11414.0,
+        "stop": 10585.07,
+        "risk_pct": 7.6,
+        "risk_ok": true,
+        "quality": 75,
+        "vol_ratio": 0.66,
+        "notes": "triggered 1 session(s) ago; cup 13% deep over 50 bars, handle 6 bars, pivot 11414.00",
+        "days_ago": 1
+      },
+      "plan": {
+        "entry": 11450.0,
+        "entry_type": "buy near this price (confirm at the open)",
+        "stop": 10585.05,
+        "risk_pct": 7.6,
+        "risk_per_share": 864.95,
+        "targets": [
+          {
+            "name": "T1",
+            "r": 1.0,
+            "price": 12314.95,
+            "gain_pct": 7.6
+          },
+          {
+            "name": "T2",
+            "r": 2.0,
+            "price": 13179.9,
+            "gain_pct": 15.1
+          },
+          {
+            "name": "T3",
+            "r": 3.0,
+            "price": 14044.85,
+            "gain_pct": 22.7
+          }
+        ]
+      },
+      "fundamental_flags": [],
+      "composite": 76.5,
+      "results_date": null,
+      "results_date_unknown": false,
+      "delivery": null,
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "symbol": "COFORGE",
+      "sector": "Information Technology",
+      "name": "Coforge Ltd.",
+      "rs_pct": 84.8,
+      "quality": 100.0,
+      "earnings": 92.4,
+      "setup_quality": 75,
+      "close": 2235.0,
+      "pct_from_high": -2.1,
+      "pattern": {
+        "pattern": "pullback",
+        "state": "triggered_recent",
+        "entry": 2235.0,
+        "pivot": 2252.0,
+        "stop": 2047.68,
+        "risk_pct": 8.4,
+        "risk_ok": true,
+        "quality": 75,
+        "vol_ratio": 0.76,
+        "notes": "triggered 2 session(s) ago; pulled back to the 21 EMA in an uptrend, volume light",
+        "days_ago": 2
+      },
+      "plan": {
+        "entry": 2235.0,
+        "entry_type": "buy near this price (confirm at the open)",
+        "stop": 2047.65,
+        "risk_pct": 8.4,
+        "risk_per_share": 187.35,
+        "targets": [
+          {
+            "name": "T1",
+            "r": 1.0,
+            "price": 2422.35,
+            "gain_pct": 8.4
+          },
+          {
+            "name": "T2",
+            "r": 2.0,
+            "price": 2609.7,
+            "gain_pct": 16.8
+          },
+          {
+            "name": "T3",
+            "r": 3.0,
+            "price": 2797.05,
+            "gain_pct": 25.1
+          }
+        ]
+      },
+      "fundamental_flags": [],
+      "composite": 75.7,
+      "results_date": null,
+      "results_date_unknown": false,
+      "delivery": null,
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "symbol": "RUBICON",
+      "sector": "Healthcare",
+      "name": "Rubicon Research Ltd.",
+      "rs_pct": 98.5,
+      "quality": 100.0,
+      "earnings": 100.0,
+      "setup_quality": 80,
+      "close": 1987.2,
+      "pct_from_high": -2.2,
+      "pattern": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 2033.33,
+        "pivot": 2031.3,
+        "stop": 1883.49,
+        "risk_pct": 7.4,
+        "risk_ok": true,
+        "quality": 80,
+        "vol_ratio": 0.51,
+        "notes": "cup 24% deep over 50 bars, handle 6 bars, pivot 2031.30"
+      },
+      "plan": {
+        "entry": 2033.35,
+        "entry_type": "buy only on a move above this price (strong close on volume)",
+        "stop": 1883.45,
+        "risk_pct": 7.4,
+        "risk_per_share": 149.9,
+        "targets": [
+          {
+            "name": "T1",
+            "r": 1.0,
+            "price": 2183.25,
+            "gain_pct": 7.4
+          },
+          {
+            "name": "T2",
+            "r": 2.0,
+            "price": 2333.15,
+            "gain_pct": 14.7
+          },
+          {
+            "name": "T3",
+            "r": 3.0,
+            "price": 2483.05,
+            "gain_pct": 22.1
+          }
+        ]
+      },
+      "fundamental_flags": [],
+      "composite": 75.1,
+      "results_date": null,
+      "results_date_unknown": false,
+      "delivery": null,
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "symbol": "KALYANKJIL",
+      "sector": "Consumer Durables",
+      "name": "Kalyan Jewellers India Ltd.",
+      "rs_pct": 93.3,
+      "quality": 100.0,
+      "earnings": 100.0,
+      "setup_quality": 70,
+      "close": 710.6,
+      "pct_from_high": -2.6,
+      "pattern": {
+        "pattern": "cup_with_handle",
+        "state": "setup",
+        "entry": 730.08,
+        "pivot": 729.35,
+        "stop": 661.49,
+        "risk_pct": 9.4,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.74,
+        "notes": "cup 23% deep over 70 bars, handle 6 bars, pivot 729.35"
+      },
+      "plan": {
+        "entry": 730.1,
+        "entry_type": "buy only on a move above this price (strong close on volume)",
+        "stop": 661.45,
+        "risk_pct": 9.4,
+        "risk_per_share": 68.65,
+        "targets": [
+          {
+            "name": "T1",
+            "r": 1.0,
+            "price": 798.75,
+            "gain_pct": 9.4
+          },
+          {
+            "name": "T2",
+            "r": 2.0,
+            "price": 867.4,
+            "gain_pct": 18.8
+          },
+          {
+            "name": "T3",
+            "r": 3.0,
+            "price": 936.05,
+            "gain_pct": 28.2
+          }
+        ]
+      },
+      "fundamental_flags": [],
+      "composite": 73.3,
+      "results_date": null,
+      "results_date_unknown": false,
+      "delivery": null,
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "symbol": "MCX",
+      "sector": "Financial Services",
+      "name": "Multi Commodity Exchange of India Ltd.",
+      "rs_pct": 96.5,
+      "quality": 100.0,
+      "earnings": 100.0,
+      "setup_quality": 70,
+      "close": 4100.0,
+      "pct_from_high": -1.9,
+      "pattern": {
+        "pattern": "base_breakout",
+        "state": "setup",
+        "entry": 4183.08,
+        "pivot": 4178.9,
+        "stop": 3836.2,
+        "risk_pct": 8.3,
+        "risk_ok": true,
+        "quality": 70,
+        "vol_ratio": 0.78,
+        "notes": "40-day base 29% deep, pivot 4178.90, volume 0.8x average"
+      },
+      "plan": {
+        "entry": 4183.1,
+        "entry_type": "buy only on a move above this price (strong close on volume)",
+        "stop": 3836.2,
+        "risk_pct": 8.3,
+        "risk_per_share": 346.9,
+        "targets": [
+          {
+            "name": "T1",
+            "r": 1.0,
+            "price": 4530.0,
+            "gain_pct": 8.3
+          },
+          {
+            "name": "T2",
+            "r": 2.0,
+            "price": 4876.9,
+            "gain_pct": 16.6
+          },
+          {
+            "name": "T3",
+            "r": 3.0,
+            "price": 5223.8,
+            "gain_pct": 24.9
+          }
+        ]
+      },
+      "fundamental_flags": [],
+      "composite": 70.3,
+      "results_date": null,
+      "results_date_unknown": false,
+      "delivery": null,
+      "events": [
+        {
+          "date": "2026-12-29",
+          "days": 18,
+          "sessions": 11,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        },
+        {
+          "date": "2027-01-25",
+          "days": 45,
+          "sessions": 30,
+          "kind": "market",
+          "type": "fo_expiry",
+          "name": "F&O monthly expiry (last Tuesday; previous session if a holiday)",
+          "severity": "medium",
+          "status": "computed",
+          "advice": "Monthly derivatives expiry. Expect swings and odd closes in F&O stocks; do not judge a breakout from an expiry-day candle.",
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "notes": [],
+  "considered": 39,
+  "scores_rank_normalised": true,
+  "fundamentals_checked": true,
+  "patterns_checked": true,
+  "season": null,
+  "generated": "2026-12-11T00:21:04+05:30"
+}

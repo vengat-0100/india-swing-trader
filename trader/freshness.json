@@ -1,0 +1,8 @@
+{
+  "as_of": "2026-12-10",
+  "expected": "2026-12-10",
+  "behind": 0,
+  "source": "benchmark",
+  "status": "OK",
+  "text": "Data is current (last session 2026-12-10)."
+}

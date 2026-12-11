@@ -1,0 +1,18 @@
+{
+  "tool": "search_symbols",
+  "arguments": {
+    "query": "reliance"
+  },
+  "reply": {
+    "query": "reliance",
+    "count": 1,
+    "results": [
+      {
+        "symbol": "RELIANCE",
+        "last_close": 1278.8,
+        "pct_change": -3.48,
+        "last_date": "2026-12-10"
+      }
+    ]
+  }
+}

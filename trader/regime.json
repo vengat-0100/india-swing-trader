@@ -1,0 +1,9 @@
+{
+  "status": "risk-on",
+  "close": 24111.9,
+  "sma50": 22924.11,
+  "sma200": 22840.58,
+  "sma200_rising": true,
+  "as_of": "2026-12-10",
+  "benchmark": "^CRSLDX"
+}

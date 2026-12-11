@@ -1,0 +1,7 @@
+{
+  "tool": "cm_get_live_market_data",
+  "arguments": {},
+  "reply": {
+    "error": "index is required. Valid values: gainers, loosers"
+  }
+}

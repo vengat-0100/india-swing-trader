@@ -1,0 +1,2 @@
+# No third-party packages: everything uses the Python standard library.
+# This file exists so hosts that run `pip install -r requirements.txt` (Render, Railway, ...) have something to read.
